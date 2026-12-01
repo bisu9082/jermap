@@ -7,4 +7,4 @@ search/screen_ta*.json
 *.fls
 *.fdb_latexmk
 *.out
-search/screen_validation_50_key.csv
+search/val2_set.json
