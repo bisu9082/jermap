@@ -1,0 +1,5 @@
+{
+ "R": "radon AND (map OR mapping OR \"priority area\" OR \"priority areas\" OR \"prone area\" OR \"prone areas\" OR \"radon potential\" OR \"hazard index\")",
+ "G": "(\"terrestrial gamma\" OR \"gamma dose rate\" OR \"ambient dose rate\" OR \"absorbed dose rate in air\" OR \"external dose rate\") AND (map OR mapping) AND NOT (Fukushima OR Chernobyl OR Chornobyl)",
+ "A": "(Fukushima OR Chernobyl OR Chornobyl) AND (caesium OR cesium OR radiocesium OR radiocaesium OR \"dose rate\" OR \"137Cs\") AND (map OR mapping OR interpolation OR kriging OR \"spatial distribution\")"
+}

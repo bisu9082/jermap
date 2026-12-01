@@ -1,0 +1,20 @@
+{
+ "R": {
+  "identified": 2253,
+  "jer": 130,
+  "with_abstract": 1558,
+  "with_doi": 1992
+ },
+ "G": {
+  "identified": 295,
+  "jer": 32,
+  "with_abstract": 208,
+  "with_doi": 270
+ },
+ "A": {
+  "identified": 425,
+  "jer": 80,
+  "with_abstract": 276,
+  "with_doi": 378
+ }
+}
