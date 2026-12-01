@@ -1,0 +1,195 @@
+\documentclass[review,12pt]{elsarticle}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath}
+\usepackage{booktabs,tabularx,array}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+\usepackage{lineno}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}\cfoot{\thepage}\renewcommand{\headrulewidth}{0pt}
+\newcommand{\Cs}{$^{137}$Cs}
+\newcommand{\pending}[1]{\textcolor{red}{\textbf{[PENDING: #1]}}}
+\journal{Journal of Environmental Radioactivity}
+\biboptions{numbers,sort&compress}
+
+\begin{document}
+\begin{frontmatter}
+
+\title{Estimation or classification? What post-accident contamination mapping can learn from radon priority-area delineation}
+
+\author[cdri]{Ku Kang\corref{cor1}}
+\ead{bisu9082@gmail.com}
+\cortext[cor1]{Corresponding author. ORCID 0000-0001-8739-218X}
+\affiliation[cdri]{organization={CBRN Defense Research Institute},
+            city={Seoul},
+            postcode={06796},
+            country={Republic of Korea}}
+
+\begin{abstract}
+Maps of environmental radioactivity are increasingly used to make threshold decisions: whether an area exceeds a radon reference level, whether an evacuation order can be lifted, and whether land should be remediated. Two mapping communities have developed largely apart. Radon mapping, driven by regulatory requirements to delineate priority areas, treats delineation as a classification problem, and recent work reports exceedance probabilities and spatially blocked validation. Post-accident radiocaesium mapping, built on much denser airborne, car-borne and walking surveys after Chernobyl and Fukushima, has mostly been evaluated as continuous estimation. This review tests the hypothesis that decision-oriented post-accident maps report misclassification near the decision threshold less often than radon maps do. We code about 90 mapping studies from the radon, terrestrial gamma and post-accident \Cs\ literatures against a pre-specified scheme. The scheme covers map purpose, stated threshold, metric type, uncertainty and exceedance-probability reporting, validation design, upstream measurement corrections and boundary-oriented sampling. \pending{coding results, one sentence with the observed difference and its 95\% confidence interval}. We then trace how upstream corrections, from detector response to dose-rate-to-deposition conversion, propagate into classification error near thresholds. We close with transfers in both directions and a reporting checklist for threshold-oriented maps.
+\end{abstract}
+
+\begin{highlights}
+\item Radon and post-accident caesium maps answer the same question: is this place above a threshold?
+\item Radon mapping evaluates maps as classifiers; accident mapping mostly as estimators.
+\item About 90 studies are coded against a scheme fixed before coding.
+\item Upstream measurement corrections become classification error near thresholds.
+\item A reporting checklist is proposed for threshold-oriented radioactivity maps.
+\end{highlights}
+
+\begin{keyword}
+Radon priority areas \sep Caesium-137 \sep Contamination mapping \sep Misclassification \sep Exceedance probability \sep Spatial cross-validation
+\end{keyword}
+\end{frontmatter}
+
+\linenumbers
+
+%==================================================================
+\section{Maps that decide}\label{sec:intro}
+%==================================================================
+A map of environmental radioactivity is rarely an end in itself. In radon protection, maps are used to designate radon priority areas, where prevention and remediation are required by regulation \cite{bossew2018,hughes2022}. After a nuclear accident, maps of ambient dose rate and \Cs\ deposition are used to decide where people may return, where remediation is needed and how exposure changes with time \cite{saito2019,sakuma2024,hirose2022}. In both settings the decisive question is binary at each location: is this place above the threshold that triggers an action?
+
+That shared question has been answered with different tools. Radon priority-area delineation has been framed explicitly as a classification problem whose reliability must be controlled statistically \cite{bossew2018}. Recent national radon maps report the probability that indoor concentrations exceed 100 or 300~Bq\,m$^{-3}$ \cite{petermann2021}, and use spatially blocked cross-validation to avoid optimistic performance estimates \cite{petermann2020}. Methods for delineating priority areas have been compared in a dedicated exercise \cite{gruber2021} and reviewed systematically \cite{rey2024}. Within that community, debate has moved on to whether hazard-based priority areas reduce collective risk at all \cite{petermann2022}, and to whether predictive maps overstate risk \cite{tejado2026}.
+
+Post-accident mapping has a different history. After Fukushima, airborne, car-borne and walking surveys produced dense, repeated measurements over a wide area \cite{andoh2015,andoh2018,sanada2016,sanada2023}. These have been fused with Bayesian geostatistics \cite{wainwright2017,sakuma2024}. Reported quality is mostly continuous: agreement between survey platforms, temporal decrease, or estimation error \cite{saito2019,ecohalf2020}. Comparisons framed around a threshold exist, for example between isodose lines derived from deposition and from airborne surveys \cite{unscear2018}. They are, however, rarely expressed as misclassification rates.
+
+This review asks whether that difference is real and whether it matters. We state a hypothesis, test it against the literature, and examine where error near the threshold comes from. As far as we could determine, no previous review has compared the two communities. Reviews within radon mapping \cite{bossew2018,bossew2020,gruber2021,rey2024}, within post-accident monitoring \cite{connor2016,hirose2022,sanada2023}, and of interpolation and validation in general \cite{li2014,roberts2017} each stay within their own field.
+
+%==================================================================
+\section{Review design}\label{sec:method}
+%==================================================================
+\subsection{Hypothesis and decision criterion}
+\textit{Hypothesis.} Among maps produced to support a threshold decision, post-accident contamination maps report classification error near the threshold less often than radon maps do. The hypothesis is supported if the share of decision-oriented studies reporting classification error (code K or B in Table~\ref{tab:coding}) is at least 20 percentage points higher for radon than for post-accident maps, with a 95\% confidence interval (Newcombe hybrid score) whose lower limit is above zero. It is not supported if the upper limit is below 20 percentage points; otherwise the result is reported as inconclusive. The criterion was communicated to the journal before coding began, and the full protocol (Supplementary S1) was frozen on 1 December 2026, before any study was coded. Pre-specified secondary analyses are: exceedance-probability maps (D3 = 3); Chernobyl versus Fukushima within the post-accident community; all map purposes pooled; and publication before versus after 2011.
+
+\subsection{Search and inclusion}
+Peer-reviewed studies published from 1990 to 2026 were identified in OpenAlex and Crossref, and supplemented by Scopus. Separate queries were used for (i) radon and geogenic radon potential mapping, (ii) terrestrial gamma dose-rate mapping and (iii) post-accident \Cs\ deposition and ambient dose-rate mapping. Studies were included if they produced a spatial map, either continuous or zonal, from measurements, or from measurements fused with models. Maps from dispersion models alone, lists of point measurements without spatial prediction, reviews and conference abstracts were excluded. Maps of marine sediment or seawater were also excluded. The decisions they support, such as fisheries restrictions, are not spatial zoning of land and would need a separate coding scheme. All papers in this journal that met the criteria were included. Other journals were sampled at random within decade strata (seed 20261201) until the radon and post-accident communities each contained at least 20 decision-oriented studies, with a minimum of 90 and a maximum of 150 studies in total. \pending{PRISMA counts}
+
+\subsection{Coding scheme}
+Each study was coded on the items in Table~\ref{tab:coding}. Item D0 separates maps made to support a threshold decision from maps made for dose assessment or for trend analysis. The primary comparison is restricted to D0 = decision, so that accident maps are not penalised for purposes they were never meant to serve. Code K requires that a classification error at a stated threshold be reported quantitatively. Displaying a zoned map, or reporting qualitative agreement between contours, is not enough. Contour comparisons are flagged separately (F1 in Supplementary S1) so that they can be credited in the discussion. A map counts as decision-oriented only when the authors state that it is used or intended for a decision; a numerical threshold alone is not sufficient.
+
+\begin{table}[t]
+\centering\small
+\caption{Coding scheme applied to each mapping study.}\label{tab:coding}
+\begin{tabularx}{\textwidth}{@{}l>{\raggedright\arraybackslash}X@{}}
+\toprule
+Item & Levels \\
+\midrule
+D0 Map purpose & decision (zoning, lifting, remediation) / dose assessment / trend / other \\
+D1 Threshold & 0 not mentioned; 1 decision mentioned; 2 numerical threshold stated \\
+D2 Evaluation metric & N none; C continuous only ($R^2$, RMSE); K classification only (misclassification, sensitivity, IoU); B both \\
+D3 Uncertainty display & 0 none; 1 global metric only; 2 per-location uncertainty map; 3 exceedance-probability map \\
+D4 Validation design & N none; R random; S spatial cross-validation; I independent data; T synthetic field with known truth \\
+D5 Upstream corrections & per layer: applied (Y/N), uncertainty propagated (Y/N); community-equivalent layers in Table~\ref{tab:layers} \\
+D6 Sampling design & 0 convenience; 1 regular or systematic; 2 boundary-oriented or adaptive \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Coder verification}
+First-pass coding was performed with the assistance of a large language model, as declared in the AI statement. The corresponding author verified a random 20\% of studies against the full text. A second, blind re-coding was performed independently by a separate AI agent. Agreement is reported as Cohen's $\kappa$ per item. Human verification and AI re-coding are reported separately. \pending{$\kappa$ per item}
+
+%==================================================================
+\section{Radon and terrestrial gamma: a classification culture}\label{sec:radon}
+%==================================================================
+Regulation shaped the radon maps. Once priority areas had to be designated, a map became an instrument that assigns each area to an action class, and its reliability became a question of correct classification \cite{bossew2018,hughes2022}. Three practices follow from that framing.
+
+First, uncertainty is expressed as exceedance probability. The probability that indoor radon exceeds a reference level has been estimated per municipality from geogenic predictors \cite{petermann2021}, and as a full predictive distribution from building and environmental covariates \cite{petermann2024ehp}. Geostatistical alternatives, including empirical Bayesian kriging regression \cite{giustini2019} and Lorenz-curve classification \cite{loffredo2021}, address the same question. A geogenic radon hazard index condenses several proxies into a single classification-ready quantity \cite{bossew2020,kaygorodov2026}.
+
+Second, validation respects spatial structure. Machine-learning maps of geogenic radon potential have been tuned and evaluated with spatially blocked folds \cite{petermann2020}, which counteracts the optimism of random cross-validation documented in other mapping fields \cite{roberts2017,ploton2020}. The pan-European indoor radon map compared four interpolators under cross-validation \cite{elio2019}. Priority-area methods have also been compared directly in an exercise \cite{gruber2021}.
+
+Third, the community criticises its own maps. Hazard-based priority areas may miss most affected buildings if hazard and exposure are distributed differently \cite{petermann2022}. Priority areas have also been defined from expected lung-cancer incidence instead of hazard \cite{elio2018}, and exposure mapping has been extended outdoors \cite{petermann2025}. Geogenic proxies correlate only partly with indoor concentrations \cite{friedmann2017}. Predictive maps can overstate risk locally \cite{tejado2026}, and survey designs often under-represent the population of interest \cite{pantelic2019,petermann2024ehp}. Radon mapping is therefore a reference community in this review, not an ideal one.
+
+Terrestrial gamma mapping sits between the two cultures. National and regional maps are built from harmonised networks and car-borne surveys \cite{cinelli2022,folly2021,korea2026}, decomposed into natural and artificial components \cite{bossew2017}, and increasingly up-scaled across platforms \cite{altfelder2024}. These maps share the measurement chain of accident mapping and the regulatory background of radon mapping. They are used here as a bridge.
+
+%==================================================================
+\section{Post-accident \Cs: an estimation culture, and where its error comes from}\label{sec:accident}
+%==================================================================
+\subsection{Survey platforms and fusion}
+After Fukushima, ambient dose rate was measured by aircraft and unmanned helicopters \cite{sanada2016,connor2016}, car-borne systems \cite{andoh2015,andoh2018,tanigaki2015}, walking surveys and fixed stations. Soil sampling established deposition densities \cite{mikami2015,yasunari2011}. Integration of these sources by Bayesian geostatistics corrected a known under-estimation in forests and extended maps in space and time \cite{wainwright2017,sakuma2024}. Long-term monitoring designs have been optimised \cite{optimize2020}, and decreasing trends and ecological half-lives estimated \cite{saito2019,ecohalf2020}. Mobile multi-sensor platforms validated against national networks extend this approach to routine monitoring \cite{you2026rpc}.
+
+\subsection{Forty years of Chernobyl maps}
+Chernobyl fallout was mapped across Europe at national and regional scales, from soil sampling and airborne surveys \cite{renaud2003,dubois2003,petropoulos2001,thorring2019}. It has since been reconstructed continent-wide with plutonium as a tracer of the original deposition \cite{meusburger2020}. In the near zone, maps of the fuel component and of $^{90}$Sr were compiled from dense soil sampling \cite{kashparov2001,kashparov2003}. These have been assembled into a database of the deposition \cite{evangeliou2016db} and re-surveyed by airborne gamma spectrometry \cite{muhr2026}. In affected territories, protective measures were assigned to zones defined by deposition density \pending{verified source for zoning classes}, and regions affected by residual contamination were identified with GIS models \cite{vanderperk1998}. Chernobyl maps were therefore used as classification instruments from the outset.
+
+The Chernobyl literature also produced some of the earliest work on mapping uncertainty for fallout. Neural networks were used for spatial estimation of the deposition \cite{kanevsky1996}, and Bayesian maximum entropy was used to assess its uncertainty \cite{savelieva2005}. Spatial correlation analysis of the Austrian deposition data \cite{dubois2003} preceded the spatial interpolation comparison exercises of the following decade. The estimation culture described here is therefore not a lack of statistical attention. It reflects which quantities have been reported as the measure of map quality.
+
+\subsection{Temporal change}
+Accident maps describe a field that changes. Physical decay is compounded by vertical migration in soil \cite{matsuda2015}, by erosion and redistribution \cite{evrard2015,hirose2022}, by remediation \cite{tomioka2020}, and in forests and after fires by resuspension \cite{evangeliou2016}. A map built for one date and used for a decision at another carries this change as an additional error.
+
+\subsection{Upstream corrections as sources of classification error}\label{sec:layers}
+Before any interpolation, each measured value has passed through a chain of corrections (Table~\ref{tab:layers}). Laboratory spectrometry requires geometry and self-attenuation corrections \cite{almaz2026,barbalobo2025}. In situ and mobile measurements depend on detector response and field of view \cite{beck1972,you2027ari}. Values from vehicles or aircraft must be converted to a reference height \cite{carborne2018,kim2026jer}. Deposition densities and dose rates are linked through assumptions about depth distribution \cite{matsuda2015}. Airborne deposition estimates are sensitive to survey design, including flight-line spacing \cite{flightline2020}. In a field comparison of in situ spectrometry with reference dose-rate measurements, for example, the mean ratio departed from unity by more than 10\% \cite{you2027ari}. Away from the threshold such shifts change little. Near the threshold they can change the class. \pending{worked numerical example: propagate a stated correction uncertainty through to the probability of misclassification at 0.23 and 3.8~$\mu$Sv\,h$^{-1}$}
+
+The same is true, with different layers, in radon mapping: seasonal correction, correction for measurement duration and floor level, and representativeness of sampled buildings \cite{petermann2024ehp,pantelic2019}. Table~\ref{tab:layers} aligns the two chains so that they can be coded with one scheme.
+
+\begin{table}[t]
+\centering\small
+\caption{Upstream correction layers in the two communities, aligned by function.}\label{tab:layers}
+\begin{tabularx}{\textwidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Function & Post-accident \Cs & Radon \\
+\midrule
+Sample or sensor response & Geometry, self-attenuation; detector response, field of view & Detector calibration; thoron interference \\
+Platform-to-reference conversion & Aircraft or vehicle to 1~m height; dose rate to deposition & Floor level; building type \\
+Temporal normalisation & Decay, migration, remediation & Seasonal correction; measurement duration \\
+Representativeness & Road, flight-line and access bias & Self-selected households; survey design \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+%==================================================================
+\section{Testing the hypothesis}\label{sec:results}
+%==================================================================
+\pending{Results of coding: counts by community and D0; share with D2 = K or B with 95\% CI; D3, D4, D5, D6 distributions; $\kappa$ per item. Figure: stacked bars by community. No values are reported until coding is complete.}
+
+\subsection*{Box 1. Does the ranking of mapping methods change with the criterion?}
+Public Fukushima survey data will be mapped with several interpolators. Each map will be evaluated by $R^2$ under spatially blocked cross-validation, and by misclassification at the 0.23 and 3.8~$\mu$Sv\,h$^{-1}$ thresholds. The question is whether the ranking of methods changes. Validation will follow design-based principles where possible \cite{brus2011,wadoux2021}. \pending{Box results}
+
+%==================================================================
+\section{Transfer in both directions}\label{sec:transfer}
+%==================================================================
+\subsection{From radon to accident mapping}
+Three tools transfer directly. The first is exceedance-probability mapping, which has long been available in geostatistics \cite{goovaerts2001,diggle1998} and is routine in radon work \cite{petermann2021}. The second is classification accuracy assessment with confusion matrices and design-based estimates of error, as practised in land-cover mapping \cite{stehman1997,olofsson2014}. The third is validation that respects spatial structure, together with checks of whether predictions extend beyond the data \cite{roberts2017,valavi2019,meyer2021}. Where the purpose is to locate the boundary, sampling can be directed at it: adaptive surveys that reallocate effort to uncertain areas improve detection of hot zones at lower cost \cite{choi2027ane}.
+
+\subsection{From accident to radon mapping}
+Accident mapping has more experience with fusing heterogeneous platforms \cite{wainwright2017,sakuma2024,altfelder2024} and with fields that change over time \cite{saito2019,ecohalf2020}. Radon maps combine indoor, soil-gas and geological data of very different support, and seasonal and long-term variation is usually treated as a correction rather than modelled. Multi-platform fusion and explicit temporal models could therefore be useful in radon mapping. Studies of deposition drivers such as meteorology and geology \cite{bae2025jer} point the same way.
+
+\subsection{Limits of spatial cross-validation}
+Spatial cross-validation is not a complete answer. When a probability sample is available, design-based validation estimates map accuracy without the assumptions of model-based or blocked approaches \cite{wadoux2021,brus2011}. The appropriate design depends on whether the map is meant to classify, to estimate, or to describe change \cite{heuvelink2022}.
+
+%==================================================================
+\section{A reporting checklist for threshold-oriented maps}\label{sec:checklist}
+%==================================================================
+\begin{table}[t]
+\centering\small
+\caption{Draft reporting checklist. Items are to be refined after coding.}\label{tab:checklist}
+\begin{tabularx}{\textwidth}{@{}rX@{}}
+\toprule
+\# & Item \\
+\midrule
+1 & State the decision the map supports and the numerical threshold. \\
+2 & Report classification error at that threshold (confusion matrix or equivalent), not only $R^2$ or RMSE. \\
+3 & Provide a per-location uncertainty map; for threshold decisions, an exceedance-probability map. \\
+4 & Describe the validation design and justify it for the map's purpose (spatial blocking, design-based sample or independent data). \\
+5 & List upstream corrections and propagate their uncertainty into the mapped quantity. \\
+6 & Describe how sampling locations were chosen and whether they target the boundary. \\
+7 & State the reference date and how temporal change was handled. \\
+8 & Deposit data and code needed to reproduce the map. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+%==================================================================
+\section{Outlook}\label{sec:outlook}
+%==================================================================
+Early-phase mapping after a release is the hardest case: data are sparse, the field changes quickly, and communications may be disrupted \cite{kang2026pne,kim2026jer}. Decisions on lifting protective measures continue for years after an accident \cite{sakuma2024,tomioka2020}. Machine-learning predictors are entering both communities \cite{petermann2020,petermann2024ehp}. They make the choice of validation design more, not less, important \cite{ploton2020,meyer2021}. \pending{concluding paragraph after results}
+
+\section*{Declaration of generative AI and AI-assisted technologies in the manuscript preparation process}
+\pending{AI statement: literature screening support, first-pass coding, language editing; human verification as described in Section~\ref{sec:method}}
+
+\section*{Data availability}
+The search log, coding sheet and Box 1 code will be deposited in a public repository. \pending{repository DOI}
+
+\bibliographystyle{elsarticle-num}
+\bibliography{refs}
+\end{document}

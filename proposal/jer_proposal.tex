@@ -1,0 +1,93 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{array,booktabs,tabularx}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+\setlist{nosep,leftmargin=1.4em}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\newcommand{\Cs}{$^{137}$Cs}
+\newcommand{\q}[2]{\vspace{6pt}\textbf{#1}\hfill{\small\color{gray}#2}\par\vspace{-2pt}\hrule\vspace{4pt}}
+\pagestyle{plain}
+
+\begin{document}
+
+{\Large\bfseries Review Proposal --- Journal of Environmental Radioactivity}\par
+\vspace{2pt}{\small Submitted for the Editor-in-Chief's consideration prior to full submission}\par
+\vspace{8pt}
+
+\begin{tabularx}{\textwidth}{@{}>{\bfseries}p{3.3cm}X@{}}
+Working title & Estimation or classification? What post-accident contamination mapping can learn from radon priority-area delineation \\[2pt]
+Article type & Review paper (hypothesis-testing review, as described in the JER Guide for Authors) \\[2pt]
+Corresponding author & Ku Kang, Ph.D. --- Head, Radiological Analysis Division, CBRN Defense Research Institute, Seoul 06796, Republic of Korea. \href{mailto:bisu9082@gmail.com}{bisu9082@gmail.com} $\cdot$ ORCID 0000-0001-8739-218X \\
+\end{tabularx}
+
+\q{Q1. Why is this review important and timely?}{94 words; max 100}
+Environmental radioactivity maps are increasingly used to make threshold decisions: which areas exceed a radon reference level, where evacuation orders can be lifted, and which land requires remediation. Two mapping communities have grown up largely apart. Radon mapping, driven by the EU Basic Safety Standards, treats priority-area delineation as a classification problem with explicit misclassification analysis. Post-accident \Cs\ mapping, built on far denser airborne, car-borne and walking surveys after Chernobyl and Fukushima, is mostly evaluated as continuous estimation. Forty years after Chernobyl and fifteen after Fukushima, we found no review that compares the two.
+
+\q{Q2. Hypothesis and how the review will test it}{100 words; max 100}
+\textit{Hypothesis:} post-accident contamination maps support threshold decisions but are validated as continuous estimators, so misclassification near the decision threshold, the error that matters, is rarely reported, whereas radon maps report it routinely. We test this by coding about 90 mapping studies (radon, terrestrial gamma, accidental \Cs; 1990--2026) against a pre-specified six-item scheme: stated threshold, metric type, uncertainty or exceedance-probability maps, validation design, upstream measurement corrections and boundary-oriented sampling. The hypothesis is supported if the share of studies reporting classification error is at least 20 percentage points higher for radon than for accident maps, with a 95\% confidence interval excluding zero.
+
+\q{Q3. Who will read it?}{31 words; max 60}
+Radioecologists and agencies producing post-accident contamination maps; radon programme managers and geostatisticians; gamma-spectrometry and airborne-survey specialists; remediation and emergency-preparedness planners; and regulators who use maps to set or lift protective measures.
+
+\q{Q4. Existing reviews, and why there is room for this one}{}
+\textbf{A. Radon mapping --- classification is already the frame.}
+\begin{enumerate}[label=A\arabic*]
+\item Bossew (2018) Radon priority areas: definition, estimation and uncertainty. \textit{Nucl.\ Technol.\ Radiat.\ Prot.} 33, 286. \href{https://doi.org/10.2298/NTRP180515011B}{\nolinkurl{10.2298/NTRP180515011B}}
+\item Bossew et al.\ (2020) Development of a geogenic radon hazard index: concept, history, experiences. \textit{IJERPH} 17, 4134. \href{https://doi.org/10.3390/ijerph17114134}{\nolinkurl{10.3390/ijerph17114134}}
+\item Gruber et al.\ (2021) Comparison of radon mapping methods for the delineation of radon priority areas: an exercise. \textit{J.\ Eur.\ Radon Assoc.} 2, 5755. \href{https://doi.org/10.35815/radon.v2.5755}{\nolinkurl{10.35815/radon.v2.5755}}
+\item Rey et al.\ (2024) Systematic review of statistical methods for the identification of buildings and areas with high radon levels. \textit{Front.\ Public Health} 12, 1460295. \href{https://doi.org/10.3389/fpubh.2024.1460295}{\nolinkurl{10.3389/fpubh.2024.1460295}}
+\end{enumerate}
+\textit{Comment:} these reviews stay inside radon. None asks whether their classification tools would change conclusions drawn from post-accident maps.
+
+\textbf{B. Post-accident mapping --- estimation is the frame.}
+\begin{enumerate}[label=B\arabic*]
+\item Connor et al.\ (2016) Airborne radiation mapping: overview and application of current and future aerial systems. \textit{Int.\ J.\ Remote Sens.} 37, 5953. \href{https://doi.org/10.1080/01431161.2016.1252474}{\nolinkurl{10.1080/01431161.2016.1252474}}
+\item Hirose \& Povinec (2022) Ten years of investigations of Fukushima radionuclides in the environment: a review on process studies in environmental compartments. \textit{J.\ Environ.\ Radioact.} 251--252, 106929. \href{https://doi.org/10.1016/j.jenvrad.2022.106929}{\nolinkurl{10.1016/j.jenvrad.2022.106929}}
+\item Sanada et al.\ (2023) Radiation distribution around Fukushima Daiichi Nuclear Power Station a decade after the accident. \textit{J.\ Nucl.\ Fuel Cycle Waste Technol.} 21, 95. \href{https://doi.org/10.7733/jnfcwt.2023.006}{\nolinkurl{10.7733/jnfcwt.2023.006}}
+\end{enumerate}
+\textit{Comment:} these describe survey platforms, data and temporal trends. Map quality is reported as agreement between surveys or as continuous error, not as decision error at protective-action thresholds.
+
+\textbf{C. Methods --- interpolation, validation and measurement correction.}
+\begin{enumerate}[label=C\arabic*]
+\item Li \& Heap (2014) Spatial interpolation methods applied in the environmental sciences: a review. \textit{Environ.\ Model.\ Softw.} 53, 173. \href{https://doi.org/10.1016/j.envsoft.2013.12.008}{\nolinkurl{10.1016/j.envsoft.2013.12.008}}
+\item Roberts et al.\ (2017) Cross-validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure. \textit{Ecography} 40, 913. \href{https://doi.org/10.1111/ecog.02881}{\nolinkurl{10.1111/ecog.02881}}
+\item Almaz \& Landsberger (2026) Self-attenuation in gamma-ray spectrometry: theory, correction methods, and applications. \textit{J.\ Environ.\ Radioact.} 291, 107855. \href{https://doi.org/10.1016/j.jenvrad.2025.107855}{\nolinkurl{10.1016/j.jenvrad.2025.107855}}
+\end{enumerate}
+\textit{Comment:} general and measurement-level reviews. They are not tied to the thresholds that environmental radioactivity maps serve.
+
+\textbf{What distinguishes the proposed review}
+\begin{enumerate}[label=(\roman*)]
+\item To our knowledge, it is the first to set the radon and post-accident mapping communities side by side, with terrestrial gamma mapping as a bridge.
+\item It is organised around the decision a map supports, not around the interpolation algorithm. Radon and \Cs\ differ in physics, but both maps answer the same question: is this place above the threshold?
+\item It tests a stated hypothesis quantitatively, through pre-specified coding of about 90 studies, as the Guide for Authors recommends for reviews.
+\item It treats upstream measurement corrections (detector response, dose-rate-to-deposition conversion, altitude and temporal normalisation; for radon, seasonal and duration corrections) as sources of classification error near the threshold.
+\item It works in both directions: classification tools from radon mapping to accident mapping, and multi-platform data fusion and temporal dynamics from accident mapping to radon mapping. It closes with a reporting checklist.
+\end{enumerate}
+
+\q{Q5. Proposed structure and key references}{}
+\begin{enumerate}[label=\arabic*.,leftmargin=1.6em]
+\item \textbf{Maps that decide.} Thresholds and decisions in radon, terrestrial gamma and post-accident mapping. \textit{Key refs:} Bossew 2018; Hughes et al.\ 2022 (\href{https://doi.org/10.35815/radon.v3.7586}{\nolinkurl{10.35815/radon.v3.7586}}).
+\item \textbf{Review method.} Search strategy (PRISMA), inclusion criteria, six-item coding scheme, coder verification and the pre-specified decision criterion.
+\item \textbf{Radon and terrestrial gamma: a classification culture.} Priority-area delineation, misclassification, exceedance probability, method-comparison exercises. \textit{Key refs:} Gruber et al.\ 2021; Loffredo et al.\ 2021 (\href{https://doi.org/10.1016/j.jenvrad.2021.106612}{\nolinkurl{10.1016/j.jenvrad.2021.106612}}); Folly et al.\ 2021 (\href{https://doi.org/10.1016/j.jenvrad.2021.106571}{\nolinkurl{10.1016/j.jenvrad.2021.106571}}); Cinelli et al.\ 2022 (\href{https://doi.org/10.1016/j.jenvrad.2022.106885}{\nolinkurl{10.1016/j.jenvrad.2022.106885}}); Petermann \& Hoffmann 2025 (\href{https://doi.org/10.1016/j.jenvrad.2024.107583}{\nolinkurl{10.1016/j.jenvrad.2024.107583}}); Tejado-Ramos et al.\ 2026 (\href{https://doi.org/10.1016/j.jenvrad.2025.107846}{\nolinkurl{10.1016/j.jenvrad.2025.107846}}).
+\item \textbf{Post-accident \Cs: an estimation culture, and where its error comes from.} Airborne, car-borne and walking surveys; Bayesian data fusion; temporal change from vertical migration and decontamination; upstream corrections as error sources. \textit{Key refs:} Andoh et al.\ 2015 (\href{https://doi.org/10.1016/j.jenvrad.2014.05.014}{\nolinkurl{10.1016/j.jenvrad.2014.05.014}}); Wainwright et al.\ 2017 (\href{https://doi.org/10.1016/j.jenvrad.2016.11.033}{\nolinkurl{10.1016/j.jenvrad.2016.11.033}}); Sakuma et al.\ 2024 (\href{https://doi.org/10.1016/j.jenvrad.2024.107554}{\nolinkurl{10.1016/j.jenvrad.2024.107554}}); Altfelder et al.\ 2024 (\href{https://doi.org/10.1016/j.jenvrad.2024.107382}{\nolinkurl{10.1016/j.jenvrad.2024.107382}}).
+\item \textbf{Testing the hypothesis.} Coding results across the three communities, with confidence intervals.
+\item[] \textbf{Box.} Re-analysis of public Fukushima survey data: does the ranking of mapping methods change when judged by misclassification at protective-action thresholds (0.23 and 3.8~$\mu$Sv\,h$^{-1}$) rather than by $R^2$?
+\item \textbf{Transfer in both directions.} Exceedance-probability maps, spatial cross-validation and boundary-oriented sampling for accident mapping; multi-platform fusion and temporal dynamics for radon mapping. \textit{Key refs:} Roberts et al.\ 2017; Kaygorodov et al.\ 2026 (\href{https://doi.org/10.1016/j.jenvrad.2025.107882}{\nolinkurl{10.1016/j.jenvrad.2025.107882}}).
+\item \textbf{A reporting checklist for threshold-oriented maps.}
+\item \textbf{Outlook.} Early-phase emergency mapping, decisions on lifting protective measures, and machine-learning predictors.
+\end{enumerate}
+
+\q{Scope, length and timeline}{}
+About 9{,}000 words, 7--8 figures and tables, about 120 references, all DOI-verified. The coding sheet, search log and Box re-analysis code will be deposited in a public repository (JER data policy, Option~C). The full manuscript can be submitted within four months of a positive response.
+
+\q{Author qualification}{full CV attached}
+The corresponding author leads a radiological analysis division whose recent work spans the measurement chain that this review examines. This includes in situ NaI(Tl) spectrometry for ambient dose rate and \Cs\ screening (\textit{Appl.\ Radiat.\ Isot.}\ 2027) and mobile gamma dose-rate monitoring validated against a national network (\textit{Radiat.\ Phys.\ Chem.}\ 2026). It also includes adaptive hot-zone survey design with field validation (\textit{Ann.\ Nucl.\ Energy} 2027) and contamination mapping with spatial cross-validation (\textit{J.\ Environ.\ Radioact.}\ 300, 108185, 2026), and environmental radionuclide deposition (\textit{J.\ Environ.\ Radioact.}\ 288, 107725, 2025). The author's own work will be cited only where it illustrates a point. It is not the evidence base of the review.
+
+\end{document}

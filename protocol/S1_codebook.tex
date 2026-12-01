@@ -1,0 +1,98 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage{booktabs,tabularx,array,enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}\cfoot{S\thepage}\rhead{\small Supplementary S1 --- Codebook v2.0 (frozen)}\renewcommand{\headrulewidth}{0.3pt}
+\setlist{nosep,leftmargin=1.4em}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcommand{\Cs}{$^{137}$Cs}
+
+\begin{document}
+{\Large\bfseries Supplementary S1. Coding protocol and analysis plan}\par
+\vspace{2pt}
+Review: \textit{Estimation or classification? What post-accident contamination mapping can learn from radon priority-area delineation}\par
+Version 2.0, frozen 1 December 2026, before any study was coded. Changes after this date are recorded in the deviation log (Section~\ref{sec:dev}).
+
+\section{Scope and unit of analysis}
+\begin{itemize}
+\item \textbf{Communities.} R: radon (indoor, soil gas, geogenic radon potential or hazard index). G: terrestrial gamma dose rate. A: post-accident \Cs, as deposition density or ambient dose rate. A is subdivided into A-CH (Chernobyl), A-FK (Fukushima) and A-OT (other releases).
+\item \textbf{Inclusion.} Peer-reviewed article, 1990--2026; produces a spatial map (continuous surface or zones) from measurements, or from measurements fused with a model.
+\item \textbf{Exclusion.} Dispersion-model maps without measurements; point listings without spatial prediction; reviews; conference abstracts; marine sediment or seawater maps.
+\item \textbf{Unit.} One map product per study. If a study presents several maps, code the map named in the abstract as the main result. If none is named, code the map closest to a decision use. Record the number of maps as \texttt{n\_maps}.
+\end{itemize}
+
+\section{Items and decision rules}
+\begin{tabularx}{\textwidth}{@{}p{2.6cm}L@{}}
+\toprule
+Item & Levels and rules \\
+\midrule
+D0 Map purpose & \textbf{decision}: the authors state that the map is used, or intended, to designate, zone, prioritise, lift or remediate. \textbf{dose}: exposure or dose assessment. \textbf{trend}: temporal change, ecological half-life. \textbf{process}: inventory, migration, redistribution research. \textbf{other}. Code the purpose stated by the authors in the abstract or introduction. A numerical threshold alone does not make a map decision-oriented. If several purposes are stated, \emph{decision} takes precedence only when stated explicitly. \\
+D1 Threshold & 0 not mentioned; 1 decision mentioned without a number; 2 numerical threshold stated (value and unit). \\
+D2 Evaluation metric & N none; C continuous only ($R^2$, RMSE, ME, correlation, platform agreement); K classification only; B both. \textbf{K requires a quantitative classification error at a stated threshold}: misclassification rate, confusion matrix, sensitivity or specificity, class-wise $\kappa$, IoU or misassigned area. A zoned map, or qualitative agreement between contours, is \emph{not} K. \\
+F1 Contour flag & Y if the study compares threshold contours or isolines between maps without a classification error rate. Recorded so that such work is credited in the discussion; it does not change D2. \\
+D3 Uncertainty display & 0 none; 1 global metric only; 2 per-location uncertainty map (kriging variance, posterior SD, prediction interval); 3 exceedance-probability map or per-unit exceedance probability. \\
+D4 Validation design & Multi-select: N none; R random hold-out or random $k$-fold; S spatially blocked or buffered cross-validation; I independent data set; T synthetic field with known truth. Report the set, and the strongest by I $>$ S $>$ T $>$ R $>$ N. \\
+D5 Upstream corrections & For each layer in Table~\ref{tab:layers}: applied (Y / N / NR = not reported) and uncertainty propagated into the mapped quantity (Y / N / NR). Summary \texttt{D5u} = number of layers with propagated uncertainty. NR is distinct from N. \\
+D6 Sampling design & 0 convenience or opportunistic; 1 regular, systematic or probability sample; 2 boundary-oriented or adaptive. \\
+Metadata & year, journal, country, number of measurement locations, method family (IDW, kriging, Bayesian, machine learning, other), platform (soil, in situ, car-borne, airborne, UAV, indoor detector, mixed). \\
+\bottomrule
+\end{tabularx}
+
+\begin{table}[h]
+\centering\small
+\caption{Upstream correction layers, aligned by function (D5).}\label{tab:layers}
+\begin{tabularx}{\textwidth}{@{}p{3.6cm}LL@{}}
+\toprule
+Function & A (and G) & R \\
+\midrule
+L1 Sample or sensor response & Geometry, self-attenuation; detector response, field of view & Detector calibration; thoron interference \\
+L2 Platform-to-reference conversion & Aircraft or vehicle to 1~m; dose rate $\leftrightarrow$ deposition & Floor level; building type \\
+L3 Temporal normalisation & Decay, migration, remediation & Seasonal correction; measurement duration \\
+L4 Representativeness & Road, flight-line and access bias & Self-selected households; survey design \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Sampling of studies}
+\begin{itemize}
+\item All eligible studies in the \textit{Journal of Environmental Radioactivity} are included (census).
+\item Other journals are sampled at random within decade strata (1990s, 2000s, 2010s, 2020s), seed \texttt{20261201}.
+\item \textbf{Stopping rule.} Sampling continues until each of R and A contains at least 20 studies with D0 = decision, or until the eligible pool is exhausted. Minimum total 90, maximum 150. G is sampled to at least 15 studies.
+\item Screening counts are reported in a PRISMA flow diagram.
+\end{itemize}
+
+\section{Analysis plan}
+\textbf{Primary.} Among studies with D0 = decision, the difference $\Delta = p_R - p_A$ in the share with D2 $\in\{$K, B$\}$. 95\% confidence interval by the Newcombe hybrid score method. The hypothesis is \emph{supported} if $\Delta \ge 0.20$ and the lower confidence limit is above zero. It is \emph{not supported} if the upper confidence limit is below 0.20. Otherwise the result is reported as \emph{inconclusive}.
+
+\textbf{Secondary (pre-specified).}
+\begin{enumerate}
+\item The same comparison for D3 = 3 (exceedance probability).
+\item Within A: A-CH versus A-FK on D2 and D3.
+\item All D0 classes pooled, as a sensitivity analysis.
+\item Distributions of D4, D5u and D6 by community; G is reported descriptively as a bridge.
+\item Publication period before and after 2011.
+\end{enumerate}
+No other comparisons are treated as confirmatory.
+
+\section{Coding and verification}
+\begin{enumerate}
+\item First-pass coding is performed with the assistance of a large language model from the full text, with a quoted passage recorded for each item.
+\item The corresponding author verifies a random 20\% of studies against the full text (human verification).
+\item A separate AI agent re-codes all studies blind to the first pass (AI re-coding).
+\item Agreement is reported as Cohen's $\kappa$ per item, separately for human verification and AI re-coding. Disagreements are resolved by the corresponding author with reference to the quoted passage.
+\end{enumerate}
+Human verification and AI re-coding are never pooled or described as independent human coders.
+
+\section{Deviation log}\label{sec:dev}
+\begin{tabularx}{\textwidth}{@{}p{2.4cm}L@{}}
+\toprule
+Date & Change and reason \\
+\midrule
+--- & None at freezing. \\
+\bottomrule
+\end{tabularx}
+\end{document}
