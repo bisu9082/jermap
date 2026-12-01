@@ -1,0 +1,10 @@
+# Licensed/copyrighted content: never publish
+search/scopus/
+search/raw_*.jsonl
+search/screen_ta*.json
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.out
+search/screen_validation_50_key.csv
