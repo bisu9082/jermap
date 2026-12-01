@@ -9,3 +9,5 @@ search/screen_ta*.json
 *.out
 search/val2_set.json
 search/jer_pool.json
+search/nonjer_A_pool.json
+search/nonjer_R_order.json
