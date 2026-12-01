@@ -1,97 +1,97 @@
-set,id,doi,year,d0_prov
-JER-A,30,10.1016/j.jenvrad.2014.06.002,2014,dec?
-JER-A,45,10.1016/j.jenvrad.2016.07.024,2016,dec?
-JER-A,48,10.1016/j.jenvrad.2017.06.005,2017,dec?
-JER-A,77,10.1016/j.jenvrad.2020.106465,2020,dec
-JER-A,85,10.1016/j.jenvrad.2024.107554,2024,dec?
-JER-A,87,10.1016/j.jenvrad.2025.107789,2025,dec?
-JER-A,92,10.1016/j.jenvrad.2026.108185,2026,dec?
-JER-A,93,10.1016/j.jenvrad.2026.108047,2026,dec
-JER-R,124,10.1016/s0265-931x(01)00133-3,2002,dec?
-JER-R,129,10.1016/j.jenvrad.2004.12.004,2005,dec
-JER-R,133,10.1016/j.jenvrad.2006.02.002,2006,dec?
-JER-R,136,10.1016/j.jenvrad.2007.07.013,2007,dec?
-JER-R,142,10.1016/j.jenvrad.2009.11.008,2009,dec
-JER-R,143,10.1016/j.jenvrad.2009.06.002,2009,dec?
-JER-R,144,10.1016/j.jenvrad.2009.11.009,2009,dec?
-JER-R,147,10.1016/j.jenvrad.2010.04.006,2010,dec
-JER-R,157,10.1016/j.jenvrad.2013.08.006,2013,dec?
-JER-R,158,10.1016/j.jenvrad.2013.04.006,2013,dec
-JER-R,163,10.1016/j.jenvrad.2012.06.011,2013,dec?
-JER-R,164,10.1016/j.jenvrad.2013.12.015,2014,dec
-JER-R,166,10.1016/j.jenvrad.2014.11.020,2014,dec
-JER-R,168,10.1016/j.jenvrad.2014.09.003,2014,dec
-JER-R,178,10.1016/j.jenvrad.2016.06.014,2016,dec
-JER-R,179,10.1016/j.jenvrad.2016.05.031,2016,dec
-JER-R,183,10.1016/j.jenvrad.2016.04.006,2016,dec?
-JER-R,186,10.1016/j.jenvrad.2016.06.007,2016,dec?
-JER-R,187,10.1016/j.jenvrad.2016.08.004,2016,dec?
-JER-R,188,10.1016/j.jenvrad.2016.08.011,2016,dec
-JER-R,190,10.1016/j.jenvrad.2016.07.008,2016,dec
-JER-R,192,10.1016/j.jenvrad.2016.07.007,2016,dec?
-JER-R,200,10.1016/j.jenvrad.2017.11.022,2017,dec
-JER-R,205,10.1016/j.jenvrad.2018.02.009,2018,dec
-JER-R,207,10.1016/j.jenvrad.2018.06.017,2018,dec?
-JER-R,211,10.1016/j.jenvrad.2019.106044,2019,dec?
-JER-R,217,10.1016/j.jenvrad.2021.106612,2021,dec?
-JER-R,218,10.1016/j.jenvrad.2021.106618,2021,dec
-JER-R,219,10.1016/j.jenvrad.2021.106647,2021,dec?
-JER-R,222,10.1016/j.jenvrad.2022.106833,2022,dec
-JER-R,223,10.1016/j.jenvrad.2022.106956,2022,dec
-JER-R,224,10.1016/j.jenvrad.2022.107046,2022,dec?
-JER-R,225,10.1016/j.jenvrad.2023.107120,2023,dec
-JER-R,232,10.1016/j.jenvrad.2025.107846,2025,dec
-JER-R,236,10.1016/j.jenvrad.2026.108081,2026,dec?
-JER-R,238,10.1016/j.jenvrad.2026.108141,2026,dec?
-nonJER-A,12,10.31073/agrovisnyk202607-06,2026,dec?
-nonJER-A,15,10.1093/rpd/ncs224,2012,dec?
-nonJER-A,26,,2000,dec?
-nonJER-A,30,10.1016/s0961-9534(01)00035-6,2001,dec?
-nonJER-A,44,10.1097/hp.0000000000001413,2021,dec?
-nonJER-A,45,,1992,dec
-nonJER-A,50,10.1016/j.cageo.2008.10.011,2009,dec
-nonJER-A,54,10.1016/s0961-9534(03)00034-5,2003,dec?
-nonJER-A,61,,1994,dec?
-nonJER-A,62,10.1097/01.hp.0000285092.10598.41,2007,dec?
-nonJER-A,72,10.1088/1361-6498/abfbc1,2021,dec?
-nonJER-A,98,10.1007/s11069-004-5206-7,2005,dec?
-nonJER-A,104,10.15407/jnpae2022.01.047,2022,dec?
-nonJER-A,159,10.1073/pnas.1112058108,2011,dec
-nonJER-A,161,10.1016/0169-2046(93)90036-d,1993,dec?
-nonJER-A,168,10.1080/13658810010005552,2001,dec
-nonJER-A,171,10.1016/j.jenvman.2004.05.001,2004,dec?
-nonJER-A,178,10.3390/ijerph14080926,2017,dec?
-nonJER-A,193,,2013,dec?
-nonJER-A,194,10.31073/agrovisnyk202511-07,2025,dec
-nonJER-A,202,10.1088/1361-6498/ad4b26,2024,dec
-nonJER-A,224,10.20965/jdr.2024.p0429,2024,dec
-nonJER-A,243,10.1080/00223131.2017.1365659,2017,dec?
-nonJER-A,256,10.33730/2077-4893.2.2026.359688,2026,dec
-nonJER-A,267,10.1016/j.jher.2017.09.003,2017,dec?
-nonJER-A,272,10.3327/taesj.j26.001,2026,dec
-nonJER-A,294,10.1007/s10967-020-07399-9,2020,dec?
-nonJER-A,304,10.46646/2521-683x/2026-1-46-54,2025,dec
-nonJER-A,306,10.31717/2311-8253.23.2.8,2023,dec?
-nonJER-A,324,10.3103/s1068373910120058,2010,dec?
-nonJER-A,355,,2013,dec
-nonJER-A,372,10.1080/00380768.2013.879528,2014,dec
-nonJER-R-rand,1,10.1007/s10653-026-03109-8,2026,dec?
-nonJER-R-rand,5,10.1016/j.scitotenv.2017.07.022,2017,proc
-nonJER-R-rand,7,10.1007/978-3-642-32408-6_115,2014,dec?
-nonJER-R-rand,10,10.17269/cjph.104.3794,2013,dec?
-nonJER-R-rand,11,10.15167/2421-4248/jpmh2020.61.1.1343,2020,oth
-nonJER-R-rand,15,10.3327/jnst.48.751,2011,oth
-nonJER-R-rand,16,10.1179/037174503225003152,2003,oth
-nonJER-R-rand,20,10.17269/s41997-024-00895-5,2024,dec?
-nonJER-R-rand,23,,1999,dec?
-nonJER-R-rand,31,10.18821/0016-9900-2017-96-3-211-216,2019,dec
-nonJER-R-rand,42,10.1177/1420326x14528190,2014,oth
-nonJER-R-rand,44,10.1016/j.scitotenv.2014.09.064,2014,proc
-nonJER-R-rand,45,10.1093/rpd/ncv216,2015,oth
-nonJER-R-rand,50,10.1016/j.scitotenv.2019.02.257,2019,oth
-nonJER-R-rand,56,10.35815/radon.v3.7554,2022,proc
-nonJER-R-rand,57,10.1016/j.scitotenv.2023.169569,2023,dec?
-nonJER-R-rand,59,10.2478/nuka-2020-0022,2020,dec?
-nonJER-R-rand,61,10.63620/mkwjsnr.2025.1013,2025,proc
-nonJER-R-rand,67,10.1016/j.apgeochem.2013.05.005,2013,oth
-nonJER-R-rand,81,10.1029/2021eo161039,2021,dec?
+﻿no,set,id,year,journal,title,doi,url,d0_prov,pdf_filename
+1,JER-A,30,2014,Journal of Environmental Radioactivity,Soil sampling and analytical strategies for mapping fallout in nuclear emergencies based on the Fukushima Dai-ichi Nuclear Power Plant accident,10.1016/j.jenvrad.2014.06.002,https://doi.org/10.1016/j.jenvrad.2014.06.002,dec?,JER-A_30.pdf
+2,JER-A,45,2016,Journal of Environmental Radioactivity,Evaluation of forest decontamination using radiometric measurements,10.1016/j.jenvrad.2016.07.024,https://doi.org/10.1016/j.jenvrad.2016.07.024,dec?,JER-A_45.pdf
+3,JER-A,48,2017,Journal of Environmental Radioactivity,"Radiocesium decontamination of a riverside in Fukushima, Japan",10.1016/j.jenvrad.2017.06.005,https://doi.org/10.1016/j.jenvrad.2017.06.005,dec?,JER-A_48.pdf
+4,JER-A,77,2020,Journal of Environmental Radioactivity,Assessment of potentially reusable edible wild plant and mushroom gathering sites in eastern Fukushima based on external radiation dose,10.1016/j.jenvrad.2020.106465,https://doi.org/10.1016/j.jenvrad.2020.106465,dec,JER-A_77.pdf
+5,JER-A,85,2024,Journal of Environmental Radioactivity,Integrated radiation air dose rate maps over the 80 km radius of the Fukushima Daiichi Nuclear Power Plant and the entire Fukushima Prefecture during 2011–2022,10.1016/j.jenvrad.2024.107554,https://doi.org/10.1016/j.jenvrad.2024.107554,dec?,JER-A_85.pdf
+6,JER-A,87,2025,Journal of Environmental Radioactivity,KURAMA vs. Safecast: Radiation data comparison in Fukushima following whole-area decontamination,10.1016/j.jenvrad.2025.107789,https://doi.org/10.1016/j.jenvrad.2025.107789,dec?,JER-A_87.pdf
+7,JER-A,92,2026,Journal of Environmental Radioactivity,A spatiotemporally corrected radiological contamination mapping platform for multi-scenario nuclear and radiological emergencies,10.1016/j.jenvrad.2026.108185,https://doi.org/10.1016/j.jenvrad.2026.108185,dec?,JER-A_92.pdf
+8,JER-A,93,2026,Journal of Environmental Radioactivity,From zonal containment to spot recovery: Multi-platform geostatistical reassessment of radiation risk boundaries in Fukushima (2019–2024),10.1016/j.jenvrad.2026.108047,https://doi.org/10.1016/j.jenvrad.2026.108047,dec,JER-A_93.pdf
+9,JER-R,124,2002,Journal of Environmental Radioactivity,Study of a predictive methodology for quantification and mapping of the radon-222 exhalation rate,10.1016/s0265-931x(01)00133-3,https://doi.org/10.1016/s0265-931x(01)00133-3,dec?,JER-R_124.pdf
+10,JER-R,129,2005,Journal of Environmental Radioactivity,Radon-prone areas in the Lombard plain,10.1016/j.jenvrad.2004.12.004,https://doi.org/10.1016/j.jenvrad.2004.12.004,dec,JER-R_129.pdf
+11,JER-R,133,2006,Journal of Environmental Radioactivity,Evaluation of indoor radon measurements in Hungary,10.1016/j.jenvrad.2006.02.002,https://doi.org/10.1016/j.jenvrad.2006.02.002,dec?,JER-R_133.pdf
+12,JER-R,136,2007,Journal of Environmental Radioactivity,An approach to assessing the probability of unsatisfactory radon in air-conditioned offices of Hong Kong,10.1016/j.jenvrad.2007.07.013,https://doi.org/10.1016/j.jenvrad.2007.07.013,dec?,JER-R_136.pdf
+13,JER-R,142,2009,Journal of Environmental Radioactivity,An approach to improve the Austrian Radon Potential Map by Bayesian statistics,10.1016/j.jenvrad.2009.11.008,https://doi.org/10.1016/j.jenvrad.2009.11.008,dec,JER-R_142.pdf
+14,JER-R,143,2009,Journal of Environmental Radioactivity,A statistical evaluation of the geogenic controls on indoor radon concentrations and radon risk,10.1016/j.jenvrad.2009.06.002,https://doi.org/10.1016/j.jenvrad.2009.06.002,dec?,JER-R_143.pdf
+15,JER-R,144,2009,Journal of Environmental Radioactivity,Cross-border radon index map 1:100 000 Lausitz – Jizera – Karkonosze – Region (northern part of the Bohemian Massif),10.1016/j.jenvrad.2009.11.009,https://doi.org/10.1016/j.jenvrad.2009.11.009,dec?,JER-R_144.pdf
+16,JER-R,147,2010,Journal of Environmental Radioactivity,Mapping of the geogenic radon potential in France to improve radon risk management: methodology and first application to region Bourgogne,10.1016/j.jenvrad.2010.04.006,https://doi.org/10.1016/j.jenvrad.2010.04.006,dec,JER-R_147.pdf
+17,JER-R,157,2013,Journal of Environmental Radioactivity,A statistical evaluation of the influence of housing characteristics and geogenic radon potential on indoor radon concentrations in France,10.1016/j.jenvrad.2013.08.006,https://doi.org/10.1016/j.jenvrad.2013.08.006,dec?,JER-R_157.pdf
+18,JER-R,158,2013,Journal of Environmental Radioactivity,An approach to define potential radon emission level maps using indoor radon concentration measurements and radiogeochemical data positive proportion relationships,10.1016/j.jenvrad.2013.04.006,https://doi.org/10.1016/j.jenvrad.2013.04.006,dec,JER-R_158.pdf
+19,JER-R,163,2013,Journal of Environmental Radioactivity,Radioecological assessment and remediation planning at the former uranium milling facilities at the Pridnieprovsky Chemical Plant in Ukraine,10.1016/j.jenvrad.2012.06.011,https://doi.org/10.1016/j.jenvrad.2012.06.011,dec?,JER-R_163.pdf
+20,JER-R,164,2014,Journal of Environmental Radioactivity,Determination of radon prone areas by optimized binary classification,10.1016/j.jenvrad.2013.12.015,https://doi.org/10.1016/j.jenvrad.2013.12.015,dec,JER-R_164.pdf
+21,JER-R,166,2014,Journal of Environmental Radioactivity,"Estimation of radon prone areas through binary classification, part 2: radon prone geologies",10.1016/j.jenvrad.2014.11.020,https://doi.org/10.1016/j.jenvrad.2014.11.020,dec,JER-R_166.pdf
+22,JER-R,168,2014,Journal of Environmental Radioactivity,"Definition of radon prone areas in Friuli Venezia Giulia region, Italy, using geostatistical tools",10.1016/j.jenvrad.2014.09.003,https://doi.org/10.1016/j.jenvrad.2014.09.003,dec,JER-R_168.pdf
+23,JER-R,178,2016,Journal of Environmental Radioactivity,Quantile regression and Bayesian cluster detection to identify radon prone areas,10.1016/j.jenvrad.2016.06.014,https://doi.org/10.1016/j.jenvrad.2016.06.014,dec,JER-R_178.pdf
+24,JER-R,179,2016,Journal of Environmental Radioactivity,The use of mapped geology as a predictor of radon potential in Norway,10.1016/j.jenvrad.2016.05.031,https://doi.org/10.1016/j.jenvrad.2016.05.031,dec,JER-R_179.pdf
+25,JER-R,183,2016,Journal of Environmental Radioactivity,The predictive power of airborne gamma ray survey data on the locations of domestic radon hazards in Norway: A strong case for utilizing airborne data in large-scale radon potential mapping,10.1016/j.jenvrad.2016.04.006,https://doi.org/10.1016/j.jenvrad.2016.04.006,dec?,JER-R_183.pdf
+26,JER-R,186,2016,Journal of Environmental Radioactivity,Modeling of geogenic radon in Switzerland based on ordered logistic regression,10.1016/j.jenvrad.2016.06.007,https://doi.org/10.1016/j.jenvrad.2016.06.007,dec?,JER-R_186.pdf
+27,JER-R,187,2016,Journal of Environmental Radioactivity,Radon in the soil air of Estonia,10.1016/j.jenvrad.2016.08.004,https://doi.org/10.1016/j.jenvrad.2016.08.004,dec?,JER-R_187.pdf
+28,JER-R,188,2016,Journal of Environmental Radioactivity,The uncertainty in the radon hazard classification of areas as a function of the number of measurements,10.1016/j.jenvrad.2016.08.011,https://doi.org/10.1016/j.jenvrad.2016.08.011,dec,JER-R_188.pdf
+29,JER-R,190,2016,Journal of Environmental Radioactivity,Bagged neural network model for prediction of the mean indoor radon concentration in the municipalities in Czech Republic,10.1016/j.jenvrad.2016.07.008,https://doi.org/10.1016/j.jenvrad.2016.07.008,dec,JER-R_190.pdf
+30,JER-R,192,2016,Journal of Environmental Radioactivity,Spanish experience on the design of radon surveys based on the use of geogenic information,10.1016/j.jenvrad.2016.07.007,https://doi.org/10.1016/j.jenvrad.2016.07.007,dec?,JER-R_192.pdf
+31,JER-R,200,2017,Journal of Environmental Radioactivity,Identifying radon priority areas and dwellings with radon exceedances in Bulgaria using stored CD/DVDs,10.1016/j.jenvrad.2017.11.022,https://doi.org/10.1016/j.jenvrad.2017.11.022,dec,JER-R_200.pdf
+32,JER-R,205,2018,Journal of Environmental Radioactivity,Radon survey in Montenegro – A base to set national radon reference and “urgent action” level,10.1016/j.jenvrad.2018.02.009,https://doi.org/10.1016/j.jenvrad.2018.02.009,dec,JER-R_205.pdf
+33,JER-R,207,2018,Journal of Environmental Radioactivity,An assessment of the effectiveness of UK building regulations for new homes in Radon Affected Areas,10.1016/j.jenvrad.2018.06.017,https://doi.org/10.1016/j.jenvrad.2018.06.017,dec?,JER-R_207.pdf
+34,JER-R,211,2019,Journal of Environmental Radioactivity,County-level indoor radon concentration mapping and uncertainty assessment in South Korea using geostatistical simulation and environmental factors,10.1016/j.jenvrad.2019.106044,https://doi.org/10.1016/j.jenvrad.2019.106044,dec?,JER-R_211.pdf
+35,JER-R,217,2021,Journal of Environmental Radioactivity,Radon risk mapping: A new geostatistical method based on Lorenz Curve and Gini index,10.1016/j.jenvrad.2021.106612,https://doi.org/10.1016/j.jenvrad.2021.106612,dec?,JER-R_217.pdf
+36,JER-R,218,2021,Journal of Environmental Radioactivity,"The new Austrian indoor radon survey (ÖNRAP 2, 2013–2019): Design, implementation, results",10.1016/j.jenvrad.2021.106618,https://doi.org/10.1016/j.jenvrad.2021.106618,dec,JER-R_218.pdf
+37,JER-R,219,2021,Journal of Environmental Radioactivity,Estimating indoor radon concentrations based on the uranium content of geological units in South Africa,10.1016/j.jenvrad.2021.106647,https://doi.org/10.1016/j.jenvrad.2021.106647,dec?,JER-R_219.pdf
+38,JER-R,222,2022,Journal of Environmental Radioactivity,Radon hazard vs. radon risk - On the effectiveness of radon priority areas,10.1016/j.jenvrad.2022.106833,https://doi.org/10.1016/j.jenvrad.2022.106833,dec,JER-R_222.pdf
+39,JER-R,223,2022,Journal of Environmental Radioactivity,"Using geogenic radon potential to assess radon priority area designation, a case study around Castleisland, Co. Kerry, Ireland",10.1016/j.jenvrad.2022.106956,https://doi.org/10.1016/j.jenvrad.2022.106956,dec,JER-R_223.pdf
+40,JER-R,224,2022,Journal of Environmental Radioactivity,"Patterns of indoor radon concentrations, radon-hazard potential, and radon testing on a small geographic scale in Utah",10.1016/j.jenvrad.2022.107046,https://doi.org/10.1016/j.jenvrad.2022.107046,dec?,JER-R_224.pdf
+41,JER-R,225,2023,Journal of Environmental Radioactivity,Parametrization identification and characterization of the radon priority areas for indoor radon risk management,10.1016/j.jenvrad.2023.107120,https://doi.org/10.1016/j.jenvrad.2023.107120,dec,JER-R_225.pdf
+42,JER-R,232,2025,Journal of Environmental Radioactivity,Evaluating overestimated radon risk in predictive maps: A case study of cáceres municipality,10.1016/j.jenvrad.2025.107846,https://doi.org/10.1016/j.jenvrad.2025.107846,dec,JER-R_232.pdf
+43,JER-R,236,2026,Journal of Environmental Radioactivity,Factors influencing radon risk in mining areas: In Situ verification of multi-criteria tool,10.1016/j.jenvrad.2026.108081,https://doi.org/10.1016/j.jenvrad.2026.108081,dec?,JER-R_236.pdf
+44,JER-R,238,2026,Journal of Environmental Radioactivity,High-resolution modeling of indoor radon exposure with uncertainty quantification in Utah,10.1016/j.jenvrad.2026.108141,https://doi.org/10.1016/j.jenvrad.2026.108141,dec?,JER-R_238.pdf
+45,nonJER-A,12,2026,Visnyk agrarnoi nauky,Scientific principles of restoration and management of radioactively contaminated agricultural landscapes of Ukrainian Polissia and their management,10.31073/agrovisnyk202607-06,https://doi.org/10.31073/agrovisnyk202607-06,dec?,nonJER-A_12.pdf
+46,nonJER-A,15,2012,Radiation Protection Dosimetry,Measures against increased environmental radiation dose by the TEPCO Fukushima Dai-ichi NPP accident in some local governments in the Tokyo metropolitan area: focusing on examples of both Kashiwa and Nagareyama cities in Chiba prefecture,10.1093/rpd/ncs224,https://doi.org/10.1093/rpd/ncs224,dec?,nonJER-A_15.pdf
+47,nonJER-A,26,2000,Russian Meteorology and Hydrology,Radioactive contamination of Russia by cesium-137 at the turn of the century,,,dec?,nonJER-A_26.pdf
+48,nonJER-A,30,2001,Biomass and Bioenergy,Assessment of the potential of willow SRC plants for energy production in areas contaminated by radionuclide deposits: methodology and perspectives,10.1016/s0961-9534(01)00035-6,https://doi.org/10.1016/s0961-9534(01)00035-6,dec?,nonJER-A_30.pdf
+49,nonJER-A,44,2021,Health Physics,The Effect and Effectiveness of Decontaminating a Pond in a Residential Area of Fukushima,10.1097/hp.0000000000001413,https://doi.org/10.1097/hp.0000000000001413,dec?,nonJER-A_44.pdf
+50,nonJER-A,45,1992,Soviet Meteorology & Hydrology,Radiation circumstances in the European part of the CIS and in the Ural region in 1991,,,dec,nonJER-A_45.pdf
+51,nonJER-A,50,2009,Computers & Geosciences,Real-time automatic interpolation of ambient gamma dose rates from the Dutch radioactivity monitoring network,10.1016/j.cageo.2008.10.011,https://doi.org/10.1016/j.cageo.2008.10.011,dec,nonJER-A_50.pdf
+52,nonJER-A,54,2003,Biomass and Bioenergy,"GIS-based methodology for Chernobyl contaminated land management through biomass conversion into energy—a case study for Polessie, Ukraine",10.1016/s0961-9534(03)00034-5,https://doi.org/10.1016/s0961-9534(03)00034-5,dec?,nonJER-A_54.pdf
+53,nonJER-A,61,1994,Russian Meteorology & Hydrology,Global and regional radioactive contamination of the European territory of the former USSR with cesium-137,,,dec?,nonJER-A_61.pdf
+54,nonJER-A,62,2007,Health Physics,CHERNOBYL RADIONUCLIDE DISTRIBUTION AND MIGRATION,10.1097/01.hp.0000285092.10598.41,https://doi.org/10.1097/01.hp.0000285092.10598.41,dec?,nonJER-A_62.pdf
+55,nonJER-A,72,2021,Journal of Radiological Protection,Current status of the environmental monitoring database on the accident at Fukushima Daiichi Nuclear Power Plant,10.1088/1361-6498/abfbc1,https://doi.org/10.1088/1361-6498/abfbc1,dec?,nonJER-A_72.pdf
+56,nonJER-A,98,2005,Natural Hazards,Geographical Information Systems and Geostatistics for Modelling Radioactively Contaminated Land Areas,10.1007/s11069-004-5206-7,https://doi.org/10.1007/s11069-004-5206-7,dec?,nonJER-A_98.pdf
+57,nonJER-A,104,2022,Nuclear Physics and Atomic Energy,Assessment of the possibility of a return to the original use of pastures and hayfields abandoned after the Chornobyl accident,10.15407/jnpae2022.01.047,https://doi.org/10.15407/jnpae2022.01.047,dec?,nonJER-A_104.pdf
+58,nonJER-A,159,2011,Proceedings of the National Academy of Sciences,Cesium-137 deposition and contamination of Japanese soils due to the Fukushima nuclear accident,10.1073/pnas.1112058108,https://doi.org/10.1073/pnas.1112058108,dec,nonJER-A_159.pdf
+59,nonJER-A,161,1993,Landscape and Urban Planning,Geochemical landscape strategy in monitoring the areas contaminated by the Chernobyl radionuclides,10.1016/0169-2046(93)90036-d,https://doi.org/10.1016/0169-2046(93)90036-d,dec?,nonJER-A_161.pdf
+60,nonJER-A,168,2001,International Journal of Geographical Information Science,A GIS-based environmental decision support system to assess the transfer of long-lived radiocaesium through food chains in areas contaminated by the Chernobyl accident,10.1080/13658810010005552,https://doi.org/10.1080/13658810010005552,dec,nonJER-A_168.pdf
+61,nonJER-A,171,2004,Journal of Environmental Management,"Spatial assessment of economic feasibility of short rotation coppice on radioactively contaminated land in Belarus, Ukraine, and Russia. II. Monte Carlo analysis",10.1016/j.jenvman.2004.05.001,https://doi.org/10.1016/j.jenvman.2004.05.001,dec?,nonJER-A_171.pdf
+62,nonJER-A,178,2017,International Journal of Environmental Research and Public Health,Estimation of the Vertical Distribution of Radiocesium in Soil on the Basis of the Characteristics of Gamma-Ray Spectra Obtained via Aerial Radiation Monitoring Using an Unmanned Helicopter,10.3390/ijerph14080926,https://doi.org/10.3390/ijerph14080926,dec?,nonJER-A_178.pdf
+63,nonJER-A,193,2013,,Dose Rate Measurement and Evaluation Methods for Decontamination in the Fukushima Daiichi Nuclear Power Plant:(3) Dose Evaluation Inside Reactor Buildings Using RaF-MAP,,,dec?,nonJER-A_193.pdf
+64,nonJER-A,194,2025,Visnyk agrarnoi nauky,Radioecological and landscape complex zoning of Ukrainian Polissia as the basis for the post-war revival of the region,10.31073/agrovisnyk202511-07,https://doi.org/10.31073/agrovisnyk202511-07,dec,nonJER-A_194.pdf
+65,nonJER-A,202,2024,Journal of Radiological Protection,Statistical evaluation of individual external exposure dose of outdoor worker and ambient dose rate at evacuation ordered zones after the Fukushima Daiichi Nuclear Power Station accident,10.1088/1361-6498/ad4b26,https://doi.org/10.1088/1361-6498/ad4b26,dec,nonJER-A_202.pdf
+66,nonJER-A,224,2024,Journal of Disaster Research,Comparative Study of Radiation Mapping Technologies for Nuclear Disaster Assessment,10.20965/jdr.2024.p0429,https://doi.org/10.20965/jdr.2024.p0429,dec,nonJER-A_224.pdf
+67,nonJER-A,243,2017,Journal of Nuclear Science and Technology,Long-term predictions of ambient dose equivalent rates after the Fukushima Daiichi nuclear power plant accident,10.1080/00223131.2017.1365659,https://doi.org/10.1080/00223131.2017.1365659,dec?,nonJER-A_243.pdf
+68,nonJER-A,256,2026,Agroecological journal,Spatial planning of radionuclide-contaminated lands as a component of the crisis environmental management system,10.33730/2077-4893.2.2026.359688,https://doi.org/10.33730/2077-4893.2.2026.359688,dec,nonJER-A_256.pdf
+69,nonJER-A,267,2017,Journal of Hydro-environment Research,Soil erosion and transport simulation and critical erosion area identification in a headwater catchment contaminated by the Fukushima nuclear accident,10.1016/j.jher.2017.09.003,https://doi.org/10.1016/j.jher.2017.09.003,dec?,nonJER-A_267.pdf
+70,nonJER-A,272,2026,Transactions of the Atomic Energy Society of Japan,High-resolution Radiation Measurement Using an Unmanned Helicopter in Mountainous Forests,10.3327/taesj.j26.001,https://doi.org/10.3327/taesj.j26.001,dec,nonJER-A_272.pdf
+71,nonJER-A,294,2020,Journal of Radioanalytical and Nuclear Chemistry,Statistical analysis for 134Cs and 137Cs radioactivity risk levels modeling,10.1007/s10967-020-07399-9,https://doi.org/10.1007/s10967-020-07399-9,dec?,nonJER-A_294.pdf
+72,nonJER-A,304,2025,Journal of the Belarusian State University Ecology,Radiation situation in the forest fund territory: radioactive contamination monitoring results,10.46646/2521-683x/2026-1-46-54,https://doi.org/10.46646/2521-683x/2026-1-46-54,dec,nonJER-A_304.pdf
+73,nonJER-A,306,2023,Nuclear Power and the Environment,A Systematic Approach to the Development of a Methodology for Comparative Analysis of Scenarios for the Shelter Object Transformation into an Ecologically Safe System,10.31717/2311-8253.23.2.8,https://doi.org/10.31717/2311-8253.23.2.8,dec?,nonJER-A_306.pdf
+74,nonJER-A,324,2010,Russian Meteorology and Hydrology,Prognostic mapping of radioactive contamination fields formed in the past,10.3103/s1068373910120058,https://doi.org/10.3103/s1068373910120058,dec?,nonJER-A_324.pdf
+75,nonJER-A,355,2013,Boreal Environment Research,Dose rate mapping and quantitative analysis of radioactive deposition with simple monitoring instruments in Finland after the Chernobyl accident,,,dec,nonJER-A_355.pdf
+76,nonJER-A,372,2014,Soil Science & Plant Nutrition,Spatial prediction of radioactive Cs concentration in agricultural soil in eastern Japan,10.1080/00380768.2013.879528,https://doi.org/10.1080/00380768.2013.879528,dec,nonJER-A_372.pdf
+77,nonJER-R-rand,1,2026,Environmental Geochemistry and Health,"Predictive modeling of soil gas radon and multi-depth profiling of radionuclides in geologically complex city (Yerevan, Armenia)",10.1007/s10653-026-03109-8,https://doi.org/10.1007/s10653-026-03109-8,dec?,nonJER-R-rand_1.pdf
+78,nonJER-R-rand,5,2017,The Science of The Total Environment,The use of gamma-survey measurements to better understand radon potential in urban areas,10.1016/j.scitotenv.2017.07.022,https://doi.org/10.1016/j.scitotenv.2017.07.022,proc,nonJER-R-rand_5.pdf
+79,nonJER-R-rand,7,2014,Lecture Notes in Earth System Sciences,A radon risk map of Germany based on the geogenic radon potential,10.1007/978-3-642-32408-6_115,https://doi.org/10.1007/978-3-642-32408-6_115,dec?,nonJER-R-rand_7.pdf
+80,nonJER-R-rand,10,2013,Canadian Journal of Public Health,A Comparison of Two Methods for Ecologic Classification of Radon Exposure in British Columbia: Residential Observations and the Radon Potential Map of Canada,10.17269/cjph.104.3794,https://doi.org/10.17269/cjph.104.3794,dec?,nonJER-R-rand_10.pdf
+81,nonJER-R-rand,11,2020,Journal of preventive medicine and hygiene,Evaluation of Radon Exposure Risk and Lung Cancer Incidence/Mortality in South-Eastern Italy,10.15167/2421-4248/jpmh2020.61.1.1343,https://doi.org/10.15167/2421-4248/jpmh2020.61.1.1343,oth,nonJER-R-rand_11.pdf
+82,nonJER-R-rand,15,2011,Journal of Nuclear Science and Technology,Distribution and characteristics of radon gas in soil from a high-background-radiation city in China,10.3327/jnst.48.751,https://doi.org/10.3327/jnst.48.751,oth,nonJER-R-rand_15.pdf
+83,nonJER-R-rand,16,2003,Applied Earth Science Transactions of the Institutions of Mining and Metallurgy Section B,The distribution of uranium over Europe: geological and environmental significance,10.1179/037174503225003152,https://doi.org/10.1179/037174503225003152,oth,nonJER-R-rand_16.pdf
+84,nonJER-R-rand,20,2024,Canadian Journal of Public Health,The BC Radon Data Repository (BCRDR) and BC Radon Map: Integrating disparate data sources for improved public health communication,10.17269/s41997-024-00895-5,https://doi.org/10.17269/s41997-024-00895-5,dec?,nonJER-R-rand_20.pdf
+85,nonJER-R-rand,23,1999,,RADON MAPPING IN CLUJ-NAPOCA CITY-A RADON PRONE AREA FROM ROMANIA,,,dec?,nonJER-R-rand_23.pdf
+86,nonJER-R-rand,31,2019,Hygiene and Sanitation,RANKING OF THE TERRITORY OF THE CITY OF MOSCOW FOR POTENTIAL RADON DANGER,10.18821/0016-9900-2017-96-3-211-216,https://doi.org/10.18821/0016-9900-2017-96-3-211-216,dec,nonJER-R-rand_31.pdf
+87,nonJER-R-rand,42,2014,Indoor and Built Environment,Characterization of 222 Rn and meteorological parameters in Uro houses at South Kordofan state,10.1177/1420326x14528190,https://doi.org/10.1177/1420326x14528190,oth,nonJER-R-rand_42.pdf
+88,nonJER-R-rand,44,2014,The Science of The Total Environment,Predictive analysis and mapping of indoor radon concentrations in a complex environment using kernel estimation: An application to Switzerland,10.1016/j.scitotenv.2014.09.064,https://doi.org/10.1016/j.scitotenv.2014.09.064,proc,nonJER-R-rand_44.pdf
+89,nonJER-R-rand,45,2015,Radiation Protection Dosimetry,Status of the European Atlas of Natural Radiation,10.1093/rpd/ncv216,https://doi.org/10.1093/rpd/ncv216,oth,nonJER-R-rand_45.pdf
+90,nonJER-R-rand,50,2019,The Science of The Total Environment,"Confluent impact of housing and geology on indoor radon concentrations in Atlanta, Georgia, United States",10.1016/j.scitotenv.2019.02.257,https://doi.org/10.1016/j.scitotenv.2019.02.257,oth,nonJER-R-rand_50.pdf
+91,nonJER-R-rand,56,2022,Journal of the European Radon Association,On harmonization of radon maps,10.35815/radon.v3.7554,https://doi.org/10.35815/radon.v3.7554,proc,nonJER-R-rand_56.pdf
+92,nonJER-R-rand,57,2023,The Science of The Total Environment,A new perspective in radon risk assessment: Mapping the geological hazard as a first step to define the collective radon risk exposure,10.1016/j.scitotenv.2023.169569,https://doi.org/10.1016/j.scitotenv.2023.169569,dec?,nonJER-R-rand_57.pdf
+93,nonJER-R-rand,59,2020,Nukleonika,Radon soil-gas measurement campaign in Hessen: an approach to identifying areas with enhanced geogenic radon,10.2478/nuka-2020-0022,https://doi.org/10.2478/nuka-2020-0022,dec?,nonJER-R-rand_59.pdf
+94,nonJER-R-rand,61,2025,,"Proposal for the Creation of National Radon Activity Monitoring Networks Based on the National Pre-university School Network. Information, Education, Research",10.63620/mkwjsnr.2025.1013,https://doi.org/10.63620/mkwjsnr.2025.1013,proc,nonJER-R-rand_61.pdf
+95,nonJER-R-rand,67,2013,Applied Geochemistry,Geostatistical techniques application to dissolved radon hazard mapping: An example from the western sector of the Sabatini Volcanic District and the Tolfa Mountains (central Italy),10.1016/j.apgeochem.2013.05.005,https://doi.org/10.1016/j.apgeochem.2013.05.005,oth,nonJER-R-rand_67.pdf
+96,nonJER-R-rand,81,2021,Eos,Detailed Geologic Mapping Helps Identify Health Hazards,10.1029/2021eo161039,https://doi.org/10.1029/2021eo161039,dec?,nonJER-R-rand_81.pdf
