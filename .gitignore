@@ -8,3 +8,4 @@ search/screen_ta*.json
 *.fdb_latexmk
 *.out
 search/val2_set.json
+search/jer_pool.json
