@@ -1,4 +1,4 @@
-study_id,set,doi,year,journal,community,accident_sub,n_maps,D0_purpose,D1_threshold,D1_value_unit,D2_metric,F1_contour,D3_uncert,D4_set,D4_strongest,D5_L1,D5_L2,D5_L3,D5_L4,D5u,D6_sampling,method_family,platform,coder,human_verified,elig_check,d0_flag,notes,elig_final
+﻿study_id,set,doi,year,journal,community,accident_sub,n_maps,D0_purpose,D1_threshold,D1_value_unit,D2_metric,F1_contour,D3_uncert,D4_set,D4_strongest,D5_L1,D5_L2,D5_L3,D5_L4,D5u,D6_sampling,method_family,platform,coder,human_verified,elig_check,d0_flag,notes,elig_final
 4,JER-A,10.1016/j.jenvrad.2020.106465,2020,Journal of Environmental Radioactivity,A,FK,1,decision,2,additional 1 mSv/y,N,N,0,N,N,NR/NR,Y/N,NR/NR,NR/NR,0,1,GIS multicriteria (AHP),airborne (secondary),Claude-1st,,,,,INCLUDE
 7,JER-A,10.1016/j.jenvrad.2026.108185,2026,Journal of Environmental Radioactivity,A,FK,1,decision,1,zoning thresholds (scenario),C,N,1,"R,S",S,Y/N,Y/N,Y/N,NR/NR,0,1,OK/UK/IDW/TPS comparison,airborne+ground,Claude-1st,,,,"cites ~5% contaminated-area classification error from sampling-density analysis; check whether own result -> possible K; ~5% classification error is cited from Masoudi et al. (2020), not own result -> D2 stays C",INCLUDE
 8,JER-A,10.1016/j.jenvrad.2026.108047,2026,Journal of Environmental Radioactivity,A,FK,1,decision,2,3.8 uSv/h; 20 mSv/y,B,N,0,I,I,NR/NR,Y/N,Y/N,Y/N,0,1,EBK multi-platform fusion,airborne+car+walk,Claude-1st,,,,"spatial confusion matrix DTRZ vs 3.8 uSv/h; FN=0, over-restriction 96.2%",INCLUDE
@@ -62,3 +62,12 @@ S32,JER-A,10.1016/j.jenvrad.2016.11.033,2016,Journal of Environmental Radioactiv
 J06,JER-A,,,Journal of Environmental Radioactivity,A,CH,1,decision,2,5; 40 kBq/m2 levels,N,N,3,N,N,NR/NR,NR/NR,NR/NR,NR/NR,0,1,indicator kriging + fractal analysis,soil sampling (national),Claude-1st,,,JER census full-text D0 (A3),,INCLUDE
 J14,JER-A,,,Journal of Environmental Radioactivity,A,FK,1,decision,0,,C,N,0,I,I,NR/NR,NR/NR,NR/NR,NR/NR,0,1,large-scale soil sampling deposition maps,soil sampling + in-situ,Claude-1st,,,JER census full-text D0 (A3),,INCLUDE
 J15,JER-A,,,Journal of Environmental Radioactivity,A,FK,1,decision,0,,N,N,0,N,N,NR/NR,NR/NR,NR/NR,NR/NR,0,1,air dose rate maps (MEXT survey),survey meters,Claude-1st,,,JER census full-text D0 (A3),,INCLUDE
+J22,JER-A,,2018,Journal of Environmental Radioactivity,A,FK,1,decision,2,3.8 µSv/h (≈20 mSv/y),C,N,2,,,,,,,,,,,Claude-1st,,,Y,JER census full-text D0 (A3); D0-D3 only (A2),INCLUDE
+J45,JER-R,,2012,Journal of Environmental Radioactivity,R,,1,decision,1,,N,N,0,,,,,,,,,,,Claude-1st,,,,JER census full-text D0 (A3); D0-D3 only (A2),INCLUDE
+J46,JER-R,,2013,Journal of Environmental Radioactivity,R,,1,decision,2,100/200/400 Bq/m3,N,N,3,,,,,,,,,,,Claude-1st,,,Y,JER census full-text D0 (A3); D0-D3 only (A2),INCLUDE
+J49,JER-R,,2014,Journal of Environmental Radioactivity,R,,1,decision,2,>1% dwellings above 400 Bq/m3,N,N,1,,,,,,,,,,,Claude-1st,,,,JER census full-text D0 (A3); D0-D3 only (A2),INCLUDE
+J50,JER-R,,2014,Journal of Environmental Radioactivity,R,,1,decision,0,,N,N,1,,,,,,,,,,,Claude-1st,,,Y,JER census full-text D0 (A3); D0-D3 only (A2),INCLUDE
+J51,JER-R,,2015,Journal of Environmental Radioactivity,R,,1,decision,2,200 Bq/m3,N,N,0,,,,,,,,,,,Claude-1st,,,Y,JER census full-text D0 (A3); D0-D3 only (A2),INCLUDE
+J58,JER-R,,2016,Journal of Environmental Radioactivity,R,,1,decision,1,,C,N,1,,,,,,,,,,,Claude-1st,,,,JER census full-text D0 (A3); D0-D3 only (A2),INCLUDE
+J68,JER-R,,2026,Journal of Environmental Radioactivity,R,,1,decision,1,,N,N,0,,,,,,,,,,,Claude-1st,,,Y,JER census full-text D0 (A3); D0-D3 only (A2),INCLUDE
+J69,JER-R,,2026,Journal of Environmental Radioactivity,R,,1,decision,1,,N,N,0,,,,,,,,,,,Claude-1st,,,Y,JER census full-text D0 (A3); D0-D3 only (A2),INCLUDE

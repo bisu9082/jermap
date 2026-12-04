@@ -733,3 +733,12 @@
 - 결정 세트(잠정): R 35, A 25 · K/B R 6, A 1 · D3=3 R 10, A 4
 - X2: 사고 쪽은 초록에 결정 용도를 안 쓰고 본문 서론에 "대책 수립용"을 한 줄 넣는 유형이 많음 — 위음성의 주된 원천. J14·J15처럼 국가 지도 사업 논문이 대표적.
 - E1: 추가된 사고 결정 지도도 K/B 없음 → 1차 추정치 방향 유지.
+
+## 2026-12-05 — A3 step 2: JER full-text D0 census complete (J01–J70)
+- Full texts J20–J70 retrieved by the PI; all 70 titles matched to list.
+- Result: 12 decision maps (A 4: J06, J14, J15, J22; R 8: J45, J46, J49, J50, J51, J58, J68, J69); 57 nd; 1 ineligible (J70, regulatory comparison).
+- 17 flagged for human verification priority.
+- New decision maps coded D0–D3 (A2 scope). No new K/B.
+- Tally: R 43 (K/B 6), A 26 (K/B 1). Δ = 0.10 [−0.07, 0.24] → inconclusive (unchanged). D3=3: R 11/43, A 4/26, Δ = 0.10 [−0.11, 0.28].
+- Panel: E1 census closes A3-2, accept; E2 flags first in human 20%; E3 R-side RPA statements often hedged ("may help identify") — keep flag; X1 radon census adds decisions but no classification-error reporting, strengthens R-side "estimation framing" observation; X2 J22 borderline, keep with flag.
+- Sequencing consensus: (1) human 20% verification incl. 17 flags → (2) blind AI recode/κ → (3) non-JER FN sensitivity scenario → (4) Methods/PRISMA update.

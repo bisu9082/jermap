@@ -1,4 +1,4 @@
-no,community,jid,year,d0_fulltext,flag,note
+﻿no,community,jid,year,d0_fulltext,flag,note
 J01,사고,2,1993,nd,,
 J02,사고,4,1997,nd,,
 J03,사고,8,2001,nd,,
@@ -18,54 +18,54 @@ J16,사고,37,2015,nd,,
 J17,사고,36,2015,nd,,
 J18,사고,39,2015,nd,,
 J19,사고,40,2016,nd,,
-J20,사고,49,2017,PENDING,,awaiting full text
-J21,사고,56,2018,PENDING,,awaiting full text
-J22,사고,54,2018,PENDING,,awaiting full text
-J23,사고,58,2018,PENDING,,awaiting full text
-J24,사고,63,2019,PENDING,,awaiting full text
-J25,사고,64,2019,PENDING,,awaiting full text
-J26,사고,76,2020,PENDING,,awaiting full text
-J27,사고,69,2020,PENDING,,awaiting full text
-J28,사고,78,2020,PENDING,,awaiting full text
-J29,사고,74,2020,PENDING,,awaiting full text
-J30,사고,72,2020,PENDING,,awaiting full text
-J31,사고,80,2021,PENDING,,awaiting full text
-J32,사고,81,2022,PENDING,,awaiting full text
-J33,사고,89,2026,PENDING,,awaiting full text
-J34,라돈,128,2004,PENDING,,awaiting full text
-J35,라돈,130,2005,PENDING,,awaiting full text
-J36,라돈,135,2007,PENDING,,awaiting full text
-J37,라돈,134,2007,PENDING,,awaiting full text
-J38,라돈,140,2008,PENDING,,awaiting full text
-J39,라돈,139,2008,PENDING,,awaiting full text
-J40,라돈,137,2008,PENDING,,awaiting full text
-J41,라돈,145,2009,PENDING,,awaiting full text
-J42,라돈,153,2010,PENDING,,awaiting full text
-J43,라돈,151,2010,PENDING,,awaiting full text
-J44,라돈,148,2010,PENDING,,awaiting full text
-J45,라돈,156,2012,PENDING,,awaiting full text
-J46,라돈,160,2013,PENDING,,awaiting full text
-J47,라돈,159,2013,PENDING,,awaiting full text
-J48,라돈,172,2014,PENDING,,awaiting full text
-J49,라돈,170,2014,PENDING,,awaiting full text
-J50,라돈,167,2014,PENDING,,awaiting full text
-J51,라돈,175,2015,PENDING,,awaiting full text
-J52,라돈,174,2015,PENDING,,awaiting full text
-J53,라돈,173,2015,PENDING,,awaiting full text
-J54,라돈,180,2016,PENDING,,awaiting full text
-J55,라돈,199,2016,PENDING,,awaiting full text
-J56,라돈,193,2016,PENDING,,awaiting full text
-J57,라돈,195,2016,PENDING,,awaiting full text
-J58,라돈,182,2016,PENDING,,awaiting full text
-J59,라돈,198,2016,PENDING,,awaiting full text
-J60,라돈,196,2016,PENDING,,awaiting full text
-J61,라돈,203,2017,PENDING,,awaiting full text
-J62,라돈,209,2018,PENDING,,awaiting full text
-J63,라돈,208,2018,PENDING,,awaiting full text
-J64,라돈,213,2019,PENDING,,awaiting full text
-J65,라돈,214,2020,PENDING,,awaiting full text
-J66,라돈,229,2024,PENDING,,awaiting full text
-J67,라돈,227,2024,PENDING,,awaiting full text
-J68,라돈,239,2026,PENDING,,awaiting full text
-J69,라돈,237,2026,PENDING,,awaiting full text
-J70,라돈,235,2026,PENDING,,awaiting full text
+J20,사고,49,2017,nd,,
+J21,사고,56,2018,nd,,"calibration; generic ""decision making"""
+J22,사고,54,2018,dec,Y,states maps intended to inform return/decontamination planning in evacuation-designated area; 3.8 µSv/h
+J23,사고,58,2018,nd,,describes zones; no designation use
+J24,사고,63,2019,nd,,
+J25,사고,64,2019,nd,,
+J26,사고,76,2020,nd,Y,regulatory soil suitability discussed; map not used to designate
+J27,사고,69,2020,nd,,
+J28,사고,78,2020,nd,,
+J29,사고,74,2020,nd,Y,generic mention of decontamination planning
+J30,사고,72,2020,nd,,
+J31,사고,80,2021,nd,,
+J32,사고,81,2022,nd,,
+J33,사고,89,2026,nd,,
+J34,라돈,128,2004,nd,Y,"recommends area be treated as high radon area; measurement survey, no map designation"
+J35,라돈,130,2005,nd,,
+J36,라돈,135,2007,nd,,
+J37,라돈,134,2007,nd,,method (geology as covariate)
+J38,라돈,140,2008,nd,,
+J39,라돈,139,2008,nd,,
+J40,라돈,137,2008,nd,Y,pilot of Tellus data for radon probability; designation use not stated
+J41,라돈,145,2009,nd,,European map methodology
+J42,라돈,153,2010,nd,,school survey
+J43,라돈,151,2010,nd,,
+J44,라돈,148,2010,nd,,
+J45,라돈,156,2012,dec,,map approach for identifying regions above reference level; grounds for protection in new buildings
+J46,라돈,160,2013,dec,Y,school map allows identification of radon-prone areas; exceedance probabilities
+J47,라돈,159,2013,nd,Y,exceedance map produced; no stated designation use
+J48,라돈,172,2014,nd,,
+J49,라돈,170,2014,dec,,affected-area (>1% above 400 Bq/m3) risk mapping by geological unit
+J50,라돈,167,2014,dec,Y,GRP map motivated by regulation and mitigation needs
+J51,라돈,175,2015,dec,Y,highlight radon-prone areas; improve provincial radon potential map
+J52,라돈,174,2015,nd,,risk communication; lithology classification
+J53,라돈,173,2015,nd,,uses existing radon maps (epidemiology)
+J54,라돈,180,2016,nd,Y,hedged: may be useful for prioritising; correlation study
+J55,라돈,199,2016,nd,,
+J56,라돈,193,2016,nd,Y,RPA mentioned in intro only
+J57,라돈,195,2016,nd,Y,input data for national GRP map; indirect
+J58,라돈,182,2016,dec,,GRP maps to identify RPAs and target regulation in priority areas
+J59,라돈,198,2016,nd,,
+J60,라돈,196,2016,nd,,
+J61,라돈,203,2017,nd,,uses existing HRA map (epidemiology)
+J62,라돈,209,2018,nd,,Atlas classes not tied to reference levels
+J63,라돈,208,2018,nd,,
+J64,라돈,213,2019,nd,,uses existing maps
+J65,라돈,214,2020,nd,,
+J66,라돈,229,2024,nd,Y,recommends mitigation where >200 Bq/m3; designation use not stated
+J67,라돈,227,2024,nd,,
+J68,라돈,239,2026,dec,Y,preliminary identification of radon-prone areas
+J69,라돈,237,2026,dec,Y,support national radon potential map; define high-risk zones
+J70,라돈,235,2026,inelig,,"regulatory comparative analysis, not a mapping study"
