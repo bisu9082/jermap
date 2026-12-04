@@ -749,3 +749,9 @@
 - Track B: 52 (B1 K/B 7, B2 eligibility 13, B3 D0 boundary 32). #8 adjudicated by co-author (COI). 11 overlap with Track A.
 - Panel: X1 blind Track A, no first-pass codes in sheet; E3 D1–D3 entered only where verifier codes D0=decision; X2 B1 first; E2 overlap papers coded in A before B; E1 log as clarification.
 - Sequencing: B1 → Track A → B2/B3 → κ + reconciliation; AI blind recode runs in parallel.
+
+## 2026-12-05 — Deviation: human verifiers are co-authors (신명식, 이지희), not the corresponding author
+- PI decision: the corresponding author does not verify; Track A (39) and Track B (52) split between two co-authors (seed 2026120503; overlap papers kept with the same verifier; #8 to 이지희 for COI). Assignment: search/verification_assignment.csv.
+- Codebook §Coding and verification item 2 deviates ("corresponding author verifies") → record in S1 deviation log; disagreements still resolved by the corresponding author.
+- Blinding caveat: both verifiers received the S01–S40 and J01–J70 lists (first-pass D0) before verification; instructed not to consult them during Track A. To be reported as a limitation for D0 κ on S/J items.
+- Panel: X1 report κ by verifier and pooled; E1 deviation log entry mandatory; E2 balanced split 20/19 and 26/26; X2 B1 first; E3 no double-coding (workload), noted as limitation.
