@@ -1,6 +1,6 @@
-# Protocol amendment A3 — PROPOSED (awaiting approval)
+# Protocol amendment A3 (approved)
 
-- Date proposed: 2026-12-05 06:0x KST
+- Date proposed: 2026-12-05; approved by Ku Kang 2026-12-05 05:52 KST
 - Trigger: full-text audit of abstract-level D0 judgements (search/sensitivity_fulltext_d0.csv)
 
 ## Findings that motivate A3
