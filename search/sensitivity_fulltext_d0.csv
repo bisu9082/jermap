@@ -1,0 +1,41 @@
+no,type,set,id,doi,d0_abs,d0_fulltext,flag,note
+S01,targeted,JER-A,65,10.1016/j.jenvrad.2018.11.014,oth,nd,,
+S02,targeted,JER-A,41,10.1016/j.jenvrad.2016.04.020,proc,nd,,
+S03,targeted,JER-A,44,10.1016/j.jenvrad.2016.06.025,proc,nd,,
+S04,targeted,JER-A,70,10.1016/j.jenvrad.2020.106318,oth,nd,flag,proc; quantifies classification error at P75 threshold (D2=B) — enters pooled sensitivity analysis
+S05,targeted,JER-A,91,10.1016/j.jenvrad.2026.108102,proc,nd,,
+S06,targeted,nonJER-A,2,10.1016/s0048-9697(03)00049-4,oth,nd,,
+S07,targeted,nonJER-A,64,10.1016/j.chemosphere.2020.129058,trend,nd,,
+S08,targeted,nonJER-A,96,10.1093/rpd/ncaf086,trend,nd,,
+S09,targeted,nonJER-A,105,,oth,NOTRETRIEVED,,
+S10,targeted,nonJER-A,160,10.1088/1748-0221/20/04/p04027,proc,nd,,
+S11,targeted,nonJER-A,164,10.26565/2312-4334-2021-2-14,oth,nd,,
+S12,targeted,nonJER-A,199,10.1038/srep41972,proc,nd,,
+S13,targeted,nonJER-A,209,10.1080/00223131.2015.1071721,proc,nd,,
+S14,targeted,nonJER-A,284,10.71367/3034-4638-2026-3-3-81-97,trend,NOTRETRIEVED,,
+S15,targeted,nonJER-A,302,10.7733/jnfcwt.2023.041,proc,NOTRETRIEVED,,
+S16,random_audit,JER-R,122,10.1016/s0265-931x(98)00068-x,dose,nd,,
+S17,random_audit,JER-R,185,10.1016/j.jenvrad.2016.04.026,oth,nd,flag,uranium map for European atlas; RPA context only
+S18,random_audit,JER-R,220,10.1016/j.jenvrad.2021.106594,trend,dec,flag,states aim of developing priority areas for radon mitigation
+S19,random_audit,JER-R,123,10.1016/s0265-931x(00)00106-5,proc,nd,,
+S20,random_audit,JER-R,231,10.1016/j.jenvrad.2025.107882,proc,dec,,mapping geogenic hazard to identify radon priority areas (EURATOM BSS)
+S21,random_audit,JER-R,226,10.1016/j.jenvrad.2023.107224,proc,nd,,
+S22,random_audit,JER-R,184,10.1016/j.jenvrad.2016.04.028,proc,nd,flag,"radon risk of areas vs reference level, no designation purpose"
+S23,random_audit,JER-R,194,10.1016/j.jenvrad.2016.10.003,oth,nd,,
+S24,random_audit,JER-R,210,10.1016/j.jenvrad.2019.02.004,dose,nd,,
+S25,random_audit,JER-R,149,10.1016/j.jenvrad.2010.03.007,oth,nd,,
+S26,random_audit,JER-A,67,10.1016/j.jenvrad.2019.03.017,trend,nd,,
+S27,random_audit,nonJER-A,216,10.1093/rpd/ncac020,proc,nd,flag,robot tool 'toward countermeasures'
+S28,random_audit,nonJER-A,371,10.1080/13416979.2018.1448566,oth,nd,,
+S29,random_audit,nonJER-A,231,10.3390/ijerph16214094,oth,nd,inelig,marine coastal — excluded by codebook
+S30,random_audit,nonJER-A,277,,oth,NOTRETRIEVED,,
+S31,random_audit,nonJER-A,290,10.1007/s11270-023-06781-z,oth,nd,,
+S32,random_audit,JER-A,42,10.1016/j.jenvrad.2016.11.033,dose,dec,flag,confidence intervals for decision-making / planning return to evacuation zones
+S33,random_audit,nonJER-A,264,10.3389/frobt.2019.00149,proc,nd,,
+S34,random_audit,nonJER-A,291,,trend,NOTRETRIEVED,,
+S35,random_audit,nonJER-A,68,10.1016/j.aeaoa.2020.100072,proc,nd,inelig?,atmospheric deposition modelling
+S36,citation_track,other-source,Masoudi2020,10.1080/01431160701268970,,nd,elig?,flight-line spacing; Kappa on thresholded features (K) — not post-accident? Solway Firth
+S37,citation_track,other-source,Masoudi2019,10.3390/ijgi10120822,,nd,,
+S38,citation_track,other-source,Yasmint2026(#8),10.1080/00223131.2020.1789008,,nd,,
+S39,citation_track,other-source,Yasmint2026(#8),10.1088/1361-6498/ab4e5a,,nd,flag,"dose conversion relevant to lifting, purpose is dose evaluation"
+S40,citation_track,other-source,Yasmint2026(#8),10.14407/jrpr.2021.00171,,nd,,
