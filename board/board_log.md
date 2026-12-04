@@ -742,3 +742,10 @@
 - Tally: R 43 (K/B 6), A 26 (K/B 1). Δ = 0.10 [−0.07, 0.24] → inconclusive (unchanged). D3=3: R 11/43, A 4/26, Δ = 0.10 [−0.11, 0.28].
 - Panel: E1 census closes A3-2, accept; E2 flags first in human 20%; E3 R-side RPA statements often hedged ("may help identify") — keep flag; X1 radon census adds decisions but no classification-error reporting, strengthens R-side "estimation framing" observation; X2 J22 borderline, keep with flag.
 - Sequencing consensus: (1) human 20% verification incl. 17 flags → (2) blind AI recode/κ → (3) non-JER FN sensitivity scenario → (4) Methods/PRISMA update.
+
+## 2026-12-05 — Human verification set-up (D0–D3, A2)
+- Clarification (not an amendment): A2 "random 20%, flagged cases first" implemented as two tracks. Track A = stratified random 20% coded blind to first pass (κ); Track B = adjudication of K/B, eligibility and D0-boundary cases (final codes, excluded from κ).
+- Track A frame: 192 full-text D0 judgements (87 candidates + 35 audit + 70 JER). Strata: included decision maps 69 → 14 (A5/R9); other 123 → 25 (A12/R13). Seed 2026120502. Key: search/verification_trackA_key.csv.
+- Track B: 52 (B1 K/B 7, B2 eligibility 13, B3 D0 boundary 32). #8 adjudicated by co-author (COI). 11 overlap with Track A.
+- Panel: X1 blind Track A, no first-pass codes in sheet; E3 D1–D3 entered only where verifier codes D0=decision; X2 B1 first; E2 overlap papers coded in A before B; E1 log as clarification.
+- Sequencing: B1 → Track A → B2/B3 → κ + reconciliation; AI blind recode runs in parallel.
