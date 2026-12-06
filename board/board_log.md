@@ -785,3 +785,8 @@
 - K-missing rescan of included decision maps outside the verified set: no new K (#7 cites Masoudi 2020's ~5% classification error — not its own; #44 "exposure misclassification" unrelated).
 - Interim tally (verifier 2 pending; A4 re-screen exclusions applied; majority where final): R 5/37 (20, 21, 24, 25, J50), A 1/22 (#8), Δ 0.09 [−0.10, 0.24] → inconclusive. Pending verifier 2: #30 (K?), #8 (COI), and 8 papers where first pass and blind recoder disagree on D0/eligibility.
 - Panel: wait for verifier 2; no further rule changes; next tasks that do not depend on verifier 2 = Methods (A1–A4) text and PRISMA counts draft.
+
+## 2026-12-06 — Verifier 1 completed S04 (V18); blind recode of S04 redone
+- Error found and fixed: the blind recoder's S04 text was the duplicate PDF (S03 content). Correct S04 text (journal HTML export) staged; S04 recoded by a fresh blind agent: include, process, D2 = B.
+- S04 three coders: D0 fp not (process) / verifier 1 decision (borderline; zonation for decontamination planning mentioned as application) / blind not (process); D2 = B by all. Majority: not decision → stays in A3 item 4 pooled set; not in primary estimand. (If decision: A K/B 2/23.)
+- Verifier 1 Track A now complete (n=20); agreement table updated (search/agreement_trackA_verifier1_interim.csv).
