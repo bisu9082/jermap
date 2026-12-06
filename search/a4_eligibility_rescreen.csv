@@ -1,0 +1,15 @@
+﻿study_id,community,first_pass,a4_first_pass,reason
+28,R,INCLUDE,exclude→A3-4,no spatial map; sample statistics for 3 municipalities (verifier 1 + Claude)
+43,R,INCLUDE,exclude→A3-4,"point classification of buildings, no spatial prediction (verifier 1 + Claude)"
+11,R,INCLUDE,exclude,"survey statistics, no map (verifier 1 Track A + Claude)"
+93,R,INCLUDE,exclude,measurement-campaign design; geology map from others (verifier 1 Track A + Claude)
+17,R,INCLUDE,exclude,"uses existing national GRP map as predictor; statistical evaluation, no own map (Claude)"
+J51,R,INCLUDE,exclude,fault-distance statistics; no own map (Claude)
+90,R,INCLUDE,exclude,risk-factor statistics; no own radon map (Claude)
+65,A,INCLUDE,exclude,uses existing dose-rate maps to derive conversion coefficients; no own map (Claude)
+72,A,INCLUDE,exclude,monitoring statistics by contamination zone; no own map in paper (Claude)
+10,R,INCLUDE,hold,village sample + geology zones; own spatial product unclear (human check)
+36,R,INCLUDE,hold,survey design paper; spatial distribution figure may be point display (human check)
+45,A,INCLUDE,hold,"overview article; own map unclear (verifier 2, Track B2)"
+32,R,INCLUDE,include,own municipality map of % homes above 300 Bq/m3 (Fig. 5)
+(other 56 included decision maps),,INCLUDE,include,own map product present (caption/method screen)

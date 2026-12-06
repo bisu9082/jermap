@@ -763,3 +763,10 @@
 - Track B changes proposed: #15, #37, #59, J54 nd→decision; J15 decision→trend; J06 (Track A) decision→process; J50 D1 0→2; #96 exclude (news article, not peer-reviewed); #28, #43 eligibility doubtful (no spatial map; codebook exclusion "point listings without spatial prediction").
 - Interim Δ scenarios (verifier-1 changes only): keep #28/#43 0.086 [−0.088, 0.215] inconclusive; exclude #28/#43 0.047 [−0.122, 0.171] → upper bound < 0.20 = "not supported".
 - Panel: proposes A4 operational D0 rule and codebook-based eligibility calls be decided by the PI before verifier 2 returns; verifier 2 instructions unchanged; κ reported against original codebook, A4 applied at reconciliation.
+
+## 2026-12-06 — A4 approved; eligibility re-screen of all 69 included decision maps (Claude first pass)
+- A4 committed (protocol/amendment_A4.md).
+- Own-map re-screen (search/a4_eligibility_rescreen.csv): exclude 9 (#28, #43 → A3-4 set; #11, #93, #17, J51, #90, #65, #72); hold 3 for human check (#10, #36, #45); #32 confirmed include (own municipality map).
+- Clause-(ii) scan of 118 non-decision full texts: one new decision candidate, S01 (zones prioritised for contamination prospecting = named action; A side; provisional D1=1, D2=C, D3=0; no classification-error metric) → human check.
+- Interim (verifier 1 + A4 first pass; verifier 2 pending): R 4/39, A 1/23, Δ = 0.06 [−0.10, 0.19] → upper bound < 0.20 ("not supported"), not final.
+- Panel: E3 hold items go to verifier 2 where already assigned (#45) and to the PI for #10/#36; X1 strict-rule sensitivity and κ after verifier 2; X2 S04 result can move A-side K/B; E1 no further rule changes before verifier 2 returns; E2 sequencing unchanged.
