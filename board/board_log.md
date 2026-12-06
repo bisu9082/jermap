@@ -770,3 +770,12 @@
 - Clause-(ii) scan of 118 non-decision full texts: one new decision candidate, S01 (zones prioritised for contamination prospecting = named action; A side; provisional D1=1, D2=C, D3=0; no classification-error metric) → human check.
 - Interim (verifier 1 + A4 first pass; verifier 2 pending): R 4/39, A 1/23, Δ = 0.06 [−0.10, 0.19] → upper bound < 0.20 ("not supported"), not final.
 - Panel: E3 hold items go to verifier 2 where already assigned (#45) and to the PI for #10/#36; X1 strict-rule sensitivity and κ after verifier 2; X2 S04 result can move A-side K/B; E1 no further rule changes before verifier 2 returns; E2 sequencing unchanged.
+
+## 2026-12-06 — Blind AI recode (80 papers) complete; verifier-1 three-coder results (interim)
+- Blind recoder: 2 fresh agents, anonymised RIDs, texts + S1/A4 only. ELIG include 40 / exclude 40 (strict on own-map and mapped-quantity criteria).
+- Track A verifier 1 (n=19), D0 binary: fp–hu 68% agree, κ 0.32, AC1 0.41; fp–ai κ 0.17, AC1 0.53; hu–ai κ 0.17, AC1 0.53; Fleiss 0.19, Krippendorff α 0.20. Without breached items (n=16): fp–hu κ 0.31, hu–ai κ 0.26. D2 fp–hu 4/4. (search/agreement_trackA_verifier1_interim.csv)
+- Most disagreement is eligibility (own map / mapped quantity) and clause-(ii) reading, not purpose of clearly eligible maps.
+- K/B items for PI: #28, #43 (eligibility; fp include, ai exclude, verifier 1 advises re-review); J50 (fp N, hu N, ai K — text reports local misclassification probability 31%/42% for GRP categories); #30 (fp N, ai K — 88% of >300 Bq/m3 cells inside RPA units; verifier 2 pending).
+- Interim Δ hinges on these: J50+#30 as K and #28/#43 excluded → 6/39 vs 1/23, Δ 0.11 [−0.08, 0.26] inconclusive; neither K → 0.06 [−0.12, 0.20).
+- Where fp = ai on D0 and K/B, verifier 2 cannot change the majority; verifier 2 is decisive for ~10 papers only.
+- Panel: tie fallback for non-K/B two-coder ties = human verifier's code (human primacy); X1 report D0 reliability as low and treat adjudicated codes as primary; E3 decomposition ELIG vs D0-among-eligible reported as post hoc.
