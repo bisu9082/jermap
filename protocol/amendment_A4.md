@@ -62,3 +62,38 @@ The criterion is applied to **all** included decision maps, not only to verified
 ## 5. Deviation log
 
 The human verifiers are two co-authors (신명식, 이지희), not the corresponding author (S1 §Coding and verification, item 2). This decision was recorded on 2026-12-05.
+
+## 6. Addendum A4.1 — adjudication by majority (approved 2026-12-06)
+
+- Three coders per verified paper: first pass (Claude), human verifier (co-author), blind AI recoder. The blind AI recoder is a separate agent with no access to earlier codes; it codes from the full text only, under S1 + A4.
+- **Rule:** a code agreed by ≥ 2 of 3 coders is final.
+- The corresponding author decides only:
+  - three-way splits;
+  - every disagreement on D2 ∈ {K, B} (the primary-estimand numerator);
+  - the COI study (#8), decided by verifier 2 and confirmed by the corresponding author, outside the majority rule.
+- Low-stakes AI-only calls (#10, #36, S01; no K/B impact) are resolved by first pass + blind AI recoder agreement. If the two disagree, the corresponding author decides.
+
+## 7. Agreement statistics (pre-specified before verifier 2 and blind recode results)
+
+For D0 (binary decision vs not), D1 (ordinal), D2 (nominal; K/B vs C/N also binary), F1 and D3 (ordinal), the following are reported.
+
+**Pairwise** (first pass–human, first pass–AI, human–AI):
+- percent agreement with Wilson 95% CI;
+- Cohen's κ (weighted quadratic κ for D1 and D3) with bootstrap 95% CI (2000 resamples, seed 20261206);
+- Gwet's AC1 (robust to skewed prevalence);
+- PABAK for binary items.
+
+**All three coders:**
+- Fleiss' κ;
+- Krippendorff's α (nominal for D0/D2/F1; ordinal for D1/D3) with bootstrap CI.
+
+**Reporting conditions:**
+- κ against the original codebook (first pass vs human), before A4 adjudication.
+- κ with and without V04, V17, V39 (blinding breach).
+- Per verifier and pooled.
+
+**Interpretation bands** (Landis & Koch), quoted as descriptive only:
+- < 0.40 poor–fair;
+- 0.41–0.60 moderate;
+- 0.61–0.80 substantial;
+- > 0.80 almost perfect.
