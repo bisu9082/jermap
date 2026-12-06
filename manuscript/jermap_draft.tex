@@ -61,25 +61,54 @@ This review asks whether that difference is real and whether it matters. We stat
 \section{Review design}\label{sec:method}
 %==================================================================
 \subsection{Hypothesis and decision criterion}
-\textit{Hypothesis.} Among maps produced to support a threshold decision, post-accident contamination maps report classification error near the threshold less often than radon maps do. The hypothesis is supported if the share of decision-oriented studies reporting classification error (code K or B in Table~\ref{tab:coding}) is at least 20 percentage points higher for radon than for post-accident maps, with a 95\% confidence interval (Newcombe hybrid score) whose lower limit is above zero. It is not supported if the upper limit is below 20 percentage points; otherwise the result is reported as inconclusive. The criterion was communicated to the journal before coding began, and the full protocol (Supplementary S1) was frozen on 1 December 2026, before any study was coded. Pre-specified secondary analyses are: exceedance-probability maps (D3 = 3); Chernobyl versus Fukushima within the post-accident community; all map purposes pooled; and publication before versus after 2011.
+\textit{Hypothesis.} Among maps produced to support a threshold decision, post-accident contamination maps report classification error near the threshold less often than radon maps do. The hypothesis is supported if the share of decision-oriented studies reporting classification error (code K or B in Table~\ref{tab:coding}) is at least 20 percentage points higher for radon than for post-accident maps, with a 95\% confidence interval (Newcombe hybrid score) whose lower limit is above zero. It is not supported if the upper limit is below 20 percentage points; otherwise the result is reported as inconclusive. The criterion was communicated to the journal before coding began, and the full protocol (Supplementary S1) was frozen on 1 December 2026, before any study was coded. Pre-specified secondary analyses are: exceedance-probability maps (D3 = 3); Chernobyl versus Fukushima within the post-accident community; all map purposes pooled; and publication before versus after 2011. Sensitivity analyses added by amendment are: journal (this journal versus others), the false-negative scenario for other journals, and the strict D0 rule.
 
 \subsection{Search and inclusion}
-Peer-reviewed studies published from 1990 to 2026 were identified in OpenAlex and Crossref, and supplemented by Scopus. Separate queries were used for (i) radon and geogenic radon potential mapping, (ii) terrestrial gamma dose-rate mapping and (iii) post-accident \Cs\ deposition and ambient dose-rate mapping. Studies were included if they produced a spatial map, either continuous or zonal, from measurements, or from measurements fused with models. Maps from dispersion models alone, lists of point measurements without spatial prediction, reviews and conference abstracts were excluded. Maps of marine sediment or seawater were also excluded. The decisions they support, such as fisheries restrictions, are not spatial zoning of land and would need a separate coding scheme. All papers in this journal that met the criteria were included. Other journals were sampled at random within decade strata (seed 20261201) until the radon and post-accident communities each contained at least 20 decision-oriented studies, with a minimum of 90 and a maximum of 150 studies in total. \pending{PRISMA counts}
+Peer-reviewed studies published from 1990 to 2026 were identified in OpenAlex and Crossref, and supplemented by Scopus. Separate queries were used for (i) radon and geogenic radon potential mapping, (ii) terrestrial gamma dose-rate mapping and (iii) post-accident \Cs\ deposition and ambient dose-rate mapping. A study was included if it produced its own spatial map, continuous or zonal, from measurements or from measurements fused with a model. The following were excluded:
+\begin{itemize}
+\item studies that used an existing map only as input, exposure surrogate or sampling frame;
+\item statistical or methodological studies without a map product;
+\item point classifications or lists of point measurements without spatial prediction;
+\item maps from dispersion models alone;
+\item reviews, conference abstracts and items that are not peer-reviewed articles.
+\end{itemize}
+Maps of marine sediment or seawater were also excluded. The decisions they support, such as fisheries restrictions, are not spatial zoning of land and would need a separate coding scheme.
+
+All records in this journal were screened as a census. Map purpose (item D0, below) was first judged from title and abstract. Every record judged non-decision at that stage was then re-judged from the full text. Records from other journals were triaged in seeded random order within decade strata (seed 20261201). The aim was to reach at least 20 decision-oriented studies in each of the radon and post-accident communities. A random sample of 20 further radon records from other journals was added.
+
+To estimate how often abstract-level screening missed decision-oriented maps, a full-text audit was run on 40 records:
+\begin{itemize}
+\item 15 records targeted by strong cue words;
+\item 20 records drawn at random;
+\item 5 records from citation tracking.
+\end{itemize}
+The resulting false-negative rate is reported for each community. The primary contrast is re-estimated under a scenario in which the maps missed in other journals carry the share of classification-error reporting observed among audited maps. Studies that quantify classification error at a threshold but produce no map of their own are not part of the primary estimand. They are reported in the pooled analysis and discussed in Section~\ref{sec:results}. \pending{PRISMA counts}
 
 \subsection{Coding scheme}
-Each study was coded on the items in Table~\ref{tab:coding}. Item D0 separates maps made to support a threshold decision from maps made for dose assessment or for trend analysis. The primary comparison is restricted to D0 = decision, so that accident maps are not penalised for purposes they were never meant to serve. Code K requires that a classification error at a stated threshold be reported quantitatively. Displaying a zoned map, or reporting qualitative agreement between contours, is not enough. Contour comparisons are flagged separately (F1 in Supplementary S1) so that they can be credited in the discussion. A map counts as decision-oriented only when the authors state that it is used or intended for a decision; a numerical threshold alone is not sufficient.
+Each study was coded on the items in Table~\ref{tab:coding}. Item D0 separates maps made to support a threshold decision from maps made for dose assessment, trend analysis or process studies. The primary comparison is restricted to D0 = decision, so that accident maps are not penalised for purposes they were never meant to serve.
+
+A map counts as decision-oriented when the authors state, about their own map, either of the following:
+\begin{itemize}
+\item (i) that it is used or intended to designate, zone, prioritise, lift or remediate;
+\item (ii) that it identifies or delineates areas of a named decision category. Examples are radon-prone or radon priority areas, evacuation, restriction or decontamination zones, and land-use suitability against a stated limit. A map that ranks areas for a named action also qualifies under (ii).
+\end{itemize}
+Generic statements of usefulness, risk communication, use as input to another map, and recommendations for further study do not qualify. A numerical threshold alone is not sufficient. The clause used was recorded for each study. A sensitivity analysis restricts the decision set to clause (i).
+
+Code K requires a quantitative classification error at a stated threshold. Examples are a misclassification rate, a confusion matrix, sensitivity and specificity, a class-wise $\kappa$ or a misassigned area. Displaying a zoned map, or reporting qualitative agreement between contours, is not enough. Contour comparisons are flagged separately (F1 in Supplementary S1) so that they can be credited in the discussion. Relationship statistics between a predictor and the mapped quantity are not counted as map validation (code C).
+
+Items D0--D3 carry the hypothesis and were verified (Section~\ref{sec:verif}). Items D4--D6 were coded once and are reported as unverified descriptive data.
 
 \begin{table}[t]
 \centering\small
-\caption{Coding scheme applied to each mapping study.}\label{tab:coding}
+\caption{Coding scheme applied to each mapping study. Operational rules are given in Supplementary S1 and amendment A4.}\label{tab:coding}
 \begin{tabularx}{\textwidth}{@{}l>{\raggedright\arraybackslash}X@{}}
 \toprule
 Item & Levels \\
 \midrule
-D0 Map purpose & decision (zoning, lifting, remediation) / dose assessment / trend / other \\
-D1 Threshold & 0 not mentioned; 1 decision mentioned; 2 numerical threshold stated \\
-D2 Evaluation metric & N none; C continuous only ($R^2$, RMSE); K classification only (misclassification, sensitivity, IoU); B both \\
-D3 Uncertainty display & 0 none; 1 global metric only; 2 per-location uncertainty map; 3 exceedance-probability map \\
+D0 Map purpose & decision (clause i: stated use; clause ii: named decision category or action) / dose assessment / trend / process / other \\
+D1 Threshold & 0 not mentioned; 1 decision mentioned; 2 numerical threshold applied to the map's classes \\
+D2 Evaluation metric & N none; C continuous map validation only ($R^2$, RMSE); K classification error at a stated threshold only; B both \\
+D3 Uncertainty display & 0 none; 1 global metric only; 2 per-location uncertainty; 3 exceedance probability, including per-unit fraction above a reference level \\
 D4 Validation design & N none; R random; S spatial cross-validation; I independent data; T synthetic field with known truth \\
 D5 Upstream corrections & per layer: applied (Y/N), uncertainty propagated (Y/N); community-equivalent layers in Table~\ref{tab:layers} \\
 D6 Sampling design & 0 convenience; 1 regular or systematic; 2 boundary-oriented or adaptive \\
@@ -87,8 +116,54 @@ D6 Sampling design & 0 convenience; 1 regular or systematic; 2 boundary-oriented
 \end{tabularx}
 \end{table}
 
-\subsection{Coder verification}
-First-pass coding was performed with the assistance of a large language model, as declared in the AI statement. The corresponding author verified a random 20\% of studies against the full text. A second, blind re-coding was performed independently by a separate AI agent. Agreement is reported as Cohen's $\kappa$ per item. Human verification and AI re-coding are reported separately. \pending{$\kappa$ per item}
+\subsection{Coder verification and adjudication}\label{sec:verif}
+First-pass coding was performed with the assistance of a large language model, as declared in the AI statement. It was then checked by three further steps.
+
+\textit{Human verification.} A stratified random 20\% of full-text D0 judgements ($n = 39$; seed 2026120502) was re-coded by two co-authors. The sample was stratified by first-pass decision status and community. The verifiers did not see the first-pass codes (Track A). They also adjudicated, with first-pass codes visible, three groups of studies (Track B):
+\begin{itemize}
+\item all studies coded K or B;
+\item all studies with doubtful eligibility;
+\item all studies with borderline D0 statements.
+\end{itemize}
+The two verifiers worked independently and each coded about half of each track.
+
+\textit{Blind re-coding.} All Track A and Track B studies ($n = 80$) were re-coded by a separate AI agent. The agent had no access to earlier codes and coded from the full text and the written rules only. Study identifiers were replaced by random codes.
+
+\textit{Adjudication.} For each item, a code given by at least two of the three coders (first pass, human verifier, blind re-coder) was accepted. The corresponding author decided the cases that the majority rule leaves open:
+\begin{itemize}
+\item three-way splits;
+\item every disagreement on whether a study reports classification error (K or B), because these codes form the numerator of the primary estimand;
+\item the eligibility of studies coded K or B.
+\end{itemize}
+Where only two coders reached an item and disagreed on a code other than K or B, the human verifier's code was kept. One study is linked to the corresponding author's own work. It was adjudicated by a co-author and is identified in Supplementary S2.
+
+\textit{Agreement statistics.} Agreement was specified before the second verifier's and the blind re-coder's results were seen. It is reported pairwise for D0 to D3 as:
+\begin{itemize}
+\item percentage agreement with Wilson 95\% intervals;
+\item Cohen's $\kappa$ (quadratic-weighted for D1 and D3) with bootstrap intervals;
+\item Gwet's AC1, which is less sensitive to skewed prevalence.
+\end{itemize}
+Across the three coders it is reported as Fleiss' $\kappa$ and Krippendorff's $\alpha$. Agreement between the first pass and the human verifiers is computed against the original codebook, before adjudication.
+
+In three Track A studies the first-pass codes were visible to a verifier through the Track B sheet. Agreement is reported with and without these three studies. \pending{agreement table}
+
+\subsection{Protocol amendments}
+Four dated amendments were made after the protocol was frozen. Each was approved by the corresponding author and committed to the project repository before the results it could affect were computed (Table~\ref{tab:amend}). Amendment A4 was approved after the first verifier's results were available. To guard against outcome-driven choices, the primary contrast is also reported under the strict D0 rule (clause i only), and agreement is reported against the original codebook.
+
+\begin{table}[t]
+\centering\small
+\caption{Protocol amendments after the protocol was frozen (1 December 2026).}\label{tab:amend}
+\begin{tabularx}{\textwidth}{@{}l l >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X@{}}
+\toprule
+ID & Date & Trigger & Change \\
+\midrule
+A1 & 1 Dec & Abstract triage of the census exceeded the coding cap; post-accident decision maps scarce & D0 screened as a census; cap applies to full coding only; seeded triage of other journals; random radon sample; journal sensitivity analysis \\
+A2 & 5 Dec & Effort concentrated on items carrying the hypothesis & Verification restricted to D0--D3; D4--D6 reported as unverified \\
+A3 & 5 Dec & Full-text audit found decision maps missed at abstract level & Audit-found maps added; full-text D0 census of this journal; false-negative scenario for other journals; methods studies reported in pooled analysis \\
+A4 & 6 Dec & Low first-pass/verifier agreement on D0; included studies without own map & Operational D0 rule (clauses i/ii); D1--D3 clarifications; own-map eligibility applied to all decision maps; majority adjudication (A4.1); verifiers are co-authors \\
+\bottomrule
+\end{tabularx}
+\end{table}
 
 %==================================================================
 \section{Radon and terrestrial gamma: a classification culture}\label{sec:radon}
