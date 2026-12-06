@@ -779,3 +779,9 @@
 - Interim Δ hinges on these: J50+#30 as K and #28/#43 excluded → 6/39 vs 1/23, Δ 0.11 [−0.08, 0.26] inconclusive; neither K → 0.06 [−0.12, 0.20).
 - Where fp = ai on D0 and K/B, verifier 2 cannot change the majority; verifier 2 is decisive for ~10 papers only.
 - Panel: tie fallback for non-K/B two-coder ties = human verifier's code (human primacy); X1 report D0 reliability as low and treat adjudicated codes as primary; E3 decomposition ELIG vs D0-among-eligible reported as post hoc.
+
+## 2026-12-06 — PI decisions on K/B items
+- #28 EXCLUDE, #43 EXCLUDE (no own spatial map) → A3 item 4 set (pooled/§4). J50 D2 N→K (local misclassification 31%/42%, GRP classes 10/35).
+- K-missing rescan of included decision maps outside the verified set: no new K (#7 cites Masoudi 2020's ~5% classification error — not its own; #44 "exposure misclassification" unrelated).
+- Interim tally (verifier 2 pending; A4 re-screen exclusions applied; majority where final): R 5/37 (20, 21, 24, 25, J50), A 1/22 (#8), Δ 0.09 [−0.10, 0.24] → inconclusive. Pending verifier 2: #30 (K?), #8 (COI), and 8 papers where first pass and blind recoder disagree on D0/eligibility.
+- Panel: wait for verifier 2; no further rule changes; next tasks that do not depend on verifier 2 = Methods (A1–A4) text and PRISMA counts draft.
