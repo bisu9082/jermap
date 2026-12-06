@@ -755,3 +755,11 @@
 - Codebook §Coding and verification item 2 deviates ("corresponding author verifies") → record in S1 deviation log; disagreements still resolved by the corresponding author.
 - Blinding caveat: both verifiers received the S01–S40 and J01–J70 lists (first-pass D0) before verification; instructed not to consult them during Track A. To be reported as a limitation for D0 κ on S/J items.
 - Panel: X1 report κ by verifier and pooled; E1 deviation log entry mandatory; E2 balanced split 20/19 and 26/26; X2 B1 first; E3 no double-coding (workload), noted as limitation.
+
+## 2026-12-06 — Verifier 1 (신명식) sheet returned (interim, verifier 2 pending)
+- Completed 45/46 (S04/V18 pending: wrong PDF). Formulas/dropdowns intact. Returned file kept privately (contains quotes).
+- Track A (n=19): D0 binary agreement 13/19, κ = 0.32 (approx. CI −0.13–0.77); 3 disagreements each direction. D1 0/4 agree (verifier codes 2 when any numeric threshold appears), D2 4/4, D3 2/4. 15/19 marked ambiguous.
+- Blinding breach: V04, V17, V39 also in verifier's Track B sheet (first-pass codes visible) — design error in sheet construction; report κ with and without.
+- Track B changes proposed: #15, #37, #59, J54 nd→decision; J15 decision→trend; J06 (Track A) decision→process; J50 D1 0→2; #96 exclude (news article, not peer-reviewed); #28, #43 eligibility doubtful (no spatial map; codebook exclusion "point listings without spatial prediction").
+- Interim Δ scenarios (verifier-1 changes only): keep #28/#43 0.086 [−0.088, 0.215] inconclusive; exclude #28/#43 0.047 [−0.122, 0.171] → upper bound < 0.20 = "not supported".
+- Panel: proposes A4 operational D0 rule and codebook-based eligibility calls be decided by the PI before verifier 2 returns; verifier 2 instructions unchanged; κ reported against original codebook, A4 applied at reconciliation.
