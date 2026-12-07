@@ -14,8 +14,8 @@ R = pd.read_csv('box1_results.csv', index_col=[0, 1])
 Bt = json.load(open('box1_bootstrap.json'))
 INK, MUTED, GRID = '#222222', '#666666', '#dddddd'
 
-fig = plt.figure(figsize=(190 / 25.4, 125 / 25.4))
-G = fig.add_gridspec(2, 2, width_ratios=[1.0, 1.25], height_ratios=[1, 1], wspace=0.28, hspace=0.62, left=0.075, right=0.985, top=0.93, bottom=0.1)
+fig = plt.figure(figsize=(190 / 25.4, 118 / 25.4))
+G = fig.add_gridspec(2, 2, width_ratios=[1.31, 1.0], height_ratios=[1, 1.1], wspace=0.24, hspace=0.5, left=0.085, right=0.985, top=0.95, bottom=0.08)
 gs = [G[:, 0], G[0, 1], G[1, 1]]
 
 # (a) map of measured classes
@@ -28,12 +28,12 @@ for g in np.arange(-200, 210, 10):
 for m, c, lab, mk, s in cls:
     ax.scatter(X[m, 0], X[m, 1], s=s, c=c, marker=mk, lw=0.25, edgecolors='white', label=f'{lab} (n = {m.sum()})', zorder=2)
 ax.plot(0, 0, marker='*', ms=9, color='white', mec=INK, mew=0.8, zorder=3)
-ax.annotate('FDNPP', (0, 0), (6, -14), fontsize=6.5, color=INK)
-ax.set_aspect('equal'); ax.set_xlim(X[:,0].min()-4, 8); ax.set_ylim(X[:,1].min()-4, X[:,1].max()+4)
+ax.annotate('FDNPP', (0, 0), (7, -3), textcoords='offset points', fontsize=6.5, color=INK, ha='left', va='center')
+ax.set_aspect('equal'); ax.set_anchor('N'); ax.set_xlim(X[:,0].min()-4, 22); ax.set_ylim(X[:,1].min()-4, X[:,1].max()+4)
 ax.set_xlabel('Easting from FDNPP (km)'); ax.set_ylabel('Northing from FDNPP (km)')
 ax.legend(title='Measured, µSv h$^{-1}$', loc='lower left', fontsize=6, title_fontsize=6.2, frameon=True,
           framealpha=0.9, edgecolor='none', handletextpad=0.2, borderpad=0.3, markerscale=1.6)
-ax.text(-0.2, 1.01, 'a', transform=ax.transAxes, fontweight='bold', fontsize=9)
+ax.text(-0.16, 1.01, 'a', transform=ax.transAxes, fontweight='bold', fontsize=9)
 ax.text(0.0, 1.01, 'n = %d; 10 km grid = CV blocks' % len(z), transform=ax.transAxes, fontsize=6.3, color=MUTED)
 
 # (b) three criteria, same methods
@@ -51,14 +51,14 @@ for j, (k, lab, bk, xl) in enumerate(crit):
         rk = int(R.loc[('blocked', m), 'rank_R2' if k == 'R2' else 'rank_' + k.replace('mis', 'mis')])
         a.text(xl[1], yb - 0.02, f'{rk}', ha='right', va='center', fontsize=6.3, color=MUTED)
     a.set_xlim(*xl); a.set_ylim(-0.6, 3.7)
-    a.set_yticks([3, 2, 1, 0]); a.set_yticklabels([NAME[m] for m in M] if j == 0 else [])
+    a.set_yticks([3, 2, 1, 0]); a.set_yticklabels(M if j == 0 else [])
     a.tick_params(axis='y', length=0)
     a.grid(axis='x', color=GRID, lw=0.4); a.set_axisbelow(True)
     a.set_xlabel(lab, fontsize=6.8)
     a.locator_params(axis='x', nbins=3)
     if j == 0:
-        a.text(-0.95, 1.06, 'b', transform=a.transAxes, fontweight='bold', fontsize=9)
-        a.text(-0.6, 1.06, 'Filled: blocked CV, 95% CI · open: random CV · number: rank',
+        a.text(-0.42, 1.08, 'b', transform=a.transAxes, fontweight='bold', fontsize=9)
+        a.text(-0.15, 1.08, '● blocked CV, 95% CI   ○ random CV   number = rank',
                transform=a.transAxes, fontsize=6.3, color=MUTED)
 
 # (c) misclassification vs distance to the 0.23 threshold
@@ -77,7 +77,7 @@ ax.set_xlabel('Measured / 0.23 µSv h$^{-1}$'); ax.set_ylabel('Share misclassifi
 ax.grid(axis='y', color=GRID, lw=0.4); ax.set_axisbelow(True)
 ax.legend(fontsize=6.2, frameon=False, ncol=2, loc='upper right', handlelength=1.4, columnspacing=0.8)
 cnt = [((d >= edges[i]) & (d < edges[i + 1])).sum() for i in range(len(mid))]
-ax.text(-0.16, 1.04, 'c', transform=ax.transAxes, fontweight='bold', fontsize=9)
+ax.text(-0.13, 1.04, 'c', transform=ax.transAxes, fontweight='bold', fontsize=9)
 ax.text(0.0, 1.04, 'Threshold 0.23 µSv h$^{-1}$; %d–%d locations per bin' % (min(cnt), max(cnt)), transform=ax.transAxes, fontsize=6.3, color=MUTED)
 
 fig.savefig('../manuscript/figs/box1.pdf'); fig.savefig('box1.png', dpi=200)
