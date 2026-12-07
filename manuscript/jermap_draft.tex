@@ -3,6 +3,8 @@
 \usepackage{lmodern}
 \usepackage{amsmath}
 \usepackage{graphicx}
+\usepackage{etoolbox}
+\AtBeginEnvironment{table}{\linespread{1.1}\selectfont}
 \usepackage{booktabs,tabularx,array}
 \usepackage{xurl}
 \usepackage[hidelinks]{hyperref}
@@ -91,10 +93,10 @@ To estimate how often abstract-level screening missed decision-oriented maps, a 
 \end{itemize}
 The resulting false-negative rate is reported for each community. The primary contrast is re-estimated under a scenario in which the maps missed in other journals carry the share of classification-error reporting observed among audited maps. Studies that quantify classification error at a threshold but produce no map of their own are not part of the primary estimand. They are reported in the pooled analysis and discussed in Section~\ref{sec:results}. Figure~\ref{fig:prisma} shows the flow of records.
 
-\begin{figure}[t]
+\begin{figure}[p]
 \centering
-\includegraphics[width=\textwidth]{figs/prisma.pdf}
-\caption{Flow of records (PRISMA 2020). R, radon; A, post-accident. Records were screened at title and abstract level by a rule-based tool validated on 50 records, then sampled in three streams under amendment A1: a census of this journal, seeded triage of post-accident records from other journals, and a random sample of radon records from other journals. Map purpose (D0) was judged in full text for all decision candidates, for all of this journal's records judged non-decision from the abstract (A3), and for an audit of 40 non-decision records. After three-coder verification and adjudication (A4), 58 decision-oriented maps formed the primary analysis set. Amendments A1--A4 are summarised in Table~\ref{tab:amend}. $^{a}$Terrestrial gamma records are a descriptive bridge and do not enter the primary contrast.}\label{fig:prisma}
+\includegraphics[width=\textwidth,height=0.72\textheight,keepaspectratio]{figs/prisma.pdf}
+\caption{Flow of records (PRISMA 2020). R, radon; A, post-accident. The abstract-level sampling streams (amendment A1), the full-text census and audit (A3) and the three-coder adjudication (A4) are described in Section~\ref{sec:method} and Table~\ref{tab:amend}. $^{a}$Terrestrial gamma records are a descriptive bridge and do not enter the primary contrast.}\label{fig:prisma}
 \end{figure}
 
 \subsection{Coding scheme}
@@ -351,21 +353,27 @@ Spatial cross-validation is not a complete answer. When a probability sample is 
 %==================================================================
 \section{A reporting checklist for threshold-oriented maps}\label{sec:checklist}
 %==================================================================
+The gaps found in Section~\ref{sec:results} lie in reporting more than in method, and the methods to close them already exist in both communities. Table~\ref{tab:checklist} turns them into eight items. The first three carry the hypothesis tested here. A threshold-oriented map should state the decision and the threshold, report how often it misclassifies at that threshold, and show where the classification is uncertain.
+
+Items 4--6 address the sources of that error: validation design, upstream corrections and sampling. Each was rarely reported in either community. Items 7 and 8 were not coded in this review. They follow from the time dependence of accident maps (Section~\ref{sec:accident}) and from reproducibility.
+
+The checklist is meant for both communities. Radon decision maps meet items 1 and 3 more often than post-accident maps, but items 2 and 4--6 are no better reported. Post-accident maps lead only on the application of upstream corrections.
+
 \begin{table}[t]
 \centering\small
-\caption{Draft reporting checklist. Items are to be refined after coding.}\label{tab:checklist}
-\begin{tabularx}{\textwidth}{@{}rX@{}}
+\caption{Reporting checklist for threshold-oriented maps. The right-hand column gives the reporting observed in the 58 decision-oriented maps of this review (R, radon, $n = 36$; A, post-accident, $n = 22$). Validation, corrections and sampling are from the subset coded for those items (R 27, A 20). Items 7 and 8 were not coded.}\label{tab:checklist}
+\begin{tabularx}{\textwidth}{@{}r>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{4.6cm}@{}}
 \toprule
-\# & Item \\
+\# & Item & Observed in decision maps \\
 \midrule
-1 & State the decision the map supports and the numerical threshold. \\
-2 & Report classification error at that threshold (confusion matrix or equivalent), not only $R^2$ or RMSE. \\
-3 & Provide a per-location uncertainty map; for threshold decisions, an exceedance-probability map. \\
-4 & Describe the validation design and justify it for the map's purpose (spatial blocking, design-based sample or independent data). \\
-5 & List upstream corrections and propagate their uncertainty into the mapped quantity. \\
-6 & Describe how sampling locations were chosen and whether they target the boundary. \\
-7 & State the reference date and how temporal change was handled. \\
-8 & Deposit data and code needed to reproduce the map. \\
+1 & State the decision the map supports and the numerical threshold applied to its classes. & Decision use stated outright: 20 of 58. Threshold stated: R 27/36, A 10/22. \\
+2 & Report classification error at that threshold (confusion matrix, misclassification rate, sensitivity and specificity or misassigned area), not only $R^2$ or RMSE. & R 6/36, A 1/22. \\
+3 & Show an exceedance-probability map, or the per-unit probability of exceeding the threshold. & R 11/36, A 3/22 (Fukushima 0/11). \\
+4 & Validate with a design suited to the map's use (spatially blocked cross-validation, design-based sample or independent data) and justify it. & No validation: R 16/27, A 9/20. Spatial cross-validation: one map in each. \\
+5 & List upstream corrections and propagate their uncertainty into the mapped quantity. & Correction applied: R 9/27, A 11/20. Propagated: R 0, A 1. \\
+6 & Describe how sampling locations were chosen and whether they target the decision boundary. & Boundary-oriented sampling: R 0, A 0. \\
+7 & State the reference date and how temporal change was handled. & Not coded. \\
+8 & Deposit the data and code needed to reproduce the map and its classification. & Not coded. \\
 \bottomrule
 \end{tabularx}
 \end{table}

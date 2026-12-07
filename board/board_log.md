@@ -858,3 +858,11 @@
 - Bug fixed: duplicate BibTeX key friedmann2017 (correlation paper vs classification-uncertainty paper) → new key friedmann2017unc; §5 citation corrected.
 - R1: X2 M "were used for … decisions" overstates clause-(ii) maps → "made to support"; X1 m "about half" → "11 of 20"; E1 m duplication with §5 acceptable if brief and cross-referenced; E3 A; E2 A.
 - R2: all A/R1 → accepted.
+
+## 2026-12-07 — Fig. 1 caption overflow (PI) + checklist §7, rounds 1–2
+- Fig. 1 problem: 154 × 197 mm figure at \textwidth plus a 9-line caption exceeded \textheight in the review layout; caption ran past page.
+- Panel options: (a) float page [p] with height cap; (b) shorten caption, move procedure to §2.2; (c) compact figure vertically; (d) rotate/landscape. E2: (d) rejected (production reformats; landscape figures are discouraged); X1/E3: (b) acceptable because §2.2 already carries the procedure; E1: caption must stay self-sufficient for abbreviations. Consensus a+b+c.
+- Applied: node spacing 10→5.5 mm (figure 197→188 mm tall), [p] float, height ≤ 0.72 \textheight, caption 9→4 lines (defines R/A, points to §2 and Table 2, keeps gamma footnote). Checked: page 8, caption complete.
+- Checklist (Table 5): items finalised with an "observed in decision maps" column; §7 prose added (gaps are reporting, not method; checklist for both communities). Table line spacing reduced (etoolbox) so tables fit.
+- R1: E2 M overflow → fixed; X1 m denominators for D4–D6 subset in caption → added; E3 m item 3 wording "or per-unit probability" → added; X2 A; E1 R1.
+- R2: all A/R1 → accepted.

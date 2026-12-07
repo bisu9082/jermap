@@ -16,12 +16,12 @@
 \node[hd=6.2cm,right=7mm of h1] (h2) {Identification via other methods};
 \node[box,below=3mm of h1] (id) {Records identified\\OpenAlex \n2,973 \quad Scopus \n2,801};
 \node[box=6.2cm,below=3mm of h2] (oth) {Citation searching \n5};
-\node[box,below=12mm of id] (scr) {Records screened \n3,660\\radon 2,801 \textperiodcentered{} gamma 282 \textperiodcentered{} post-accident 577};
+\node[box,below=8mm of id] (scr) {Records screened \n3,660\\radon 2,801 \textperiodcentered{} gamma 282 \textperiodcentered{} post-accident 577};
 \coordinate (mid) at ($(id.south)!0.5!(scr.north)$);
 \node[ex,anchor=west] (dup) at ($(mid)+(4.0cm,0)$) {Duplicates removed before screening \n2,114};
 \node[box,below=of scr] (ret) {Records retained \n2,407\\(2,274 with abstract; 133 without)};
 \node[ex,right=of ret] (auto) {Marked ineligible by automation tool \n1,253 (rule-based; validated on 50 records)\\radon transform or imaging 445; no map 374; non-English 192; radon in water only 131; marine 56; review 27; model only 26; other 2};
-\node[box=13.8cm,below=of ret.south west,anchor=north west] (samp) {\textbf{Assessed from abstract (eligibility, map purpose) \n632} (A1) \quad\textperiodcentered\quad not sampled (stopping rule) \n1,775\\[2pt]
+\node[box=13.8cm,below=10mm of ret.south west,anchor=north west] (samp) {\textbf{Assessed from abstract (eligibility, map purpose) \n632} (A1) \quad\textperiodcentered\quad not sampled (stopping rule) \n1,775\\[2pt]
 \begin{tabular}{@{}>{\raggedright}p{3.0cm}>{\centering}p{2.9cm}>{\centering}p{3.4cm}>{\centering\arraybackslash}p{3.2cm}@{}}
  & This journal (census) & Other journals, post-accident & Other journals, radon\\
 \hline
@@ -36,7 +36,7 @@ Non-decision & 87 (+ 21 gamma$^{a}$) & 185 & 11\\
 \node[ex,right=of asd] (nd) {Not decision-oriented \n120 (R 56; A 64)\\dose, trend, process or other purpose};
 \node[box,below=of asd] (dec1) {Decision-oriented, first pass \n72\\radon 44 \textperiodcentered{} post-accident 28};
 \node[ex,right=of dec1] (ex1) {Excluded at coding \n3 (R 1; A 2): no radioactivity map of their own};
-\node[box,below=12mm of dec1] (dec2) {After first-pass coding \n69\\radon 43 \textperiodcentered{} post-accident 26};
+\node[box,below=7mm of dec1] (dec2) {After first-pass coding \n69\\radon 43 \textperiodcentered{} post-accident 26};
 \node[ex,right=of dec2] (ex2) {Three-coder adjudication (A4)\\
 no own map product $-$10 (R 8; A 2)\\
 purpose re-classified $-$5 (R 2; A 3)\\
