@@ -1,15 +1,35 @@
 \documentclass[10pt]{article}
 \usepackage[utf8]{inputenc}\usepackage[T1]{fontenc}\usepackage{lmodern}
-\usepackage[a4paper,landscape,margin=18mm]{geometry}
-\usepackage{longtable,booktabs,array,url}
+\usepackage[a4paper,margin=22mm]{geometry}
+\usepackage{pdflscape}
+\usepackage{longtable,booktabs,array,url,tabularx,pdfpages,newunicodechar}
+\newunicodechar{κ}{$\kappa$}\newunicodechar{Δ}{$\Delta$}\newunicodechar{α}{$\alpha$}\newunicodechar{≥}{$\geq$}\newunicodechar{∈}{$\in$}\newunicodechar{²}{\textsuperscript{2}}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
 \usepackage[hidelinks]{hyperref}\setlength\LTcapwidth{\textwidth}
 \renewcommand{\thetable}{S\arabic{table}}
 \begin{document}
 \begin{center}\Large Supplementary material\\[2pt]\large Estimation or classification? What post-accident contamination mapping can learn from radon priority-area delineation\end{center}
-\section*{Supplementary S1 and S2}
-To be added (codebook v2.0; search strings and screening log).
+\setcounter{secnumdepth}{0}
+\tableofcontents
+\vspace{8mm}
+\section*{Supplementary S1. Coding protocol (codebook v2.0, frozen)}
+\addcontentsline{toc}{section}{S1. Coding protocol (codebook v2.0, frozen 1 December 2026)}
+The codebook below is reproduced unchanged from the version frozen on 1 December 2026, before any study was coded (source SHA-256 \texttt{e557c04e\ldots 2c03d3}). Changes made after freezing are given in Section S1A.
+\includepdf[pages=-,scale=0.92,pagecommand={}]{../protocol/S1_codebook.pdf}
+\section*{Supplementary S1A. Protocol amendments A1--A4}
+\addcontentsline{toc}{section}{S1A. Protocol amendments A1--A4 (full text)}
+Each amendment is dated and was approved by the corresponding author. A summary is given in Table~2 of the main text.
+\input{supp/amendment_A1.tex}
+\input{supp/amendment_A2.tex}
+\input{supp/amendment_A3.tex}
+\input{supp/amendment_A4.tex}
+\clearpage
+\input{supp/S2.tex}
+\clearpage
 \setcounter{table}{2}
+\begin{landscape}
 \section*{Supplementary Table S3}
+\addcontentsline{toc}{section}{Table S3. Ineligible records in the pooled non-decision sample}
 \small
 \begin{longtable}{@{}l l l >{\raggedright\arraybackslash}p{95mm} >{\raggedright\arraybackslash}p{55mm} >{\raggedright\arraybackslash}p{50mm}@{}}
 \caption{Records in the pooled non-decision sample ($n = 77$) found ineligible on full-text reading ($n = 38$; radon, R, 19; post-accident, A, 19). All exclusions were unanimous between the two AI coders. Reason categories: no map of its own, 29 (point or transect data without spatial prediction, use of an existing map, correlation or method study); quantity or medium out of scope, 5; model-only map without measurements, 2; not a peer-reviewed research article, 2. Record IDs refer to the coding files in the repository.}\label{tab:S3}\\
@@ -19,4 +39,5 @@ ID & Com. & Year & Title & Reason & DOI\\\midrule\endfirsthead
 \bottomrule\endfoot
 %%ROWS%%
 \end{longtable}
+\end{landscape}
 \end{document}

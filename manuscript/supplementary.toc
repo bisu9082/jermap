@@ -1,0 +1,21 @@
+\contentsline {section}{S1. Coding protocol (codebook v2.0, frozen 1 December 2026)}{1}{section*.2}%
+\contentsline {section}{S1A. Protocol amendments A1--A4 (full text)}{5}{section*.3}%
+\contentsline {subsection}{Protocol amendment A1 (pre-coding)}{5}{section*.4}%
+\contentsline {subsubsection}{Reason}{5}{section*.5}%
+\contentsline {subsubsection}{Changes}{5}{section*.6}%
+\contentsline {subsection}{Protocol amendment A2 (verification scope)}{5}{section*.7}%
+\contentsline {subsubsection}{Reason}{5}{section*.8}%
+\contentsline {subsubsection}{Changes}{5}{section*.9}%
+\contentsline {subsection}{Protocol amendment A3 (approved)}{5}{section*.10}%
+\contentsline {subsubsection}{Findings that motivate A3}{6}{section*.11}%
+\contentsline {subsubsection}{Proposed changes}{6}{section*.12}%
+\contentsline {subsection}{Amendment A4: operational rules for D0, D1--D3 and eligibility}{6}{section*.13}%
+\contentsline {subsubsection}{1. D0 = decision}{6}{section*.14}%
+\contentsline {subsubsection}{2. D1--D3 clarifications}{7}{section*.15}%
+\contentsline {subsubsection}{3. Eligibility (application of S1 ``Inclusion / Exclusion'')}{7}{section*.16}%
+\contentsline {subsubsection}{4. Verification}{7}{section*.17}%
+\contentsline {subsubsection}{5. Deviation log}{7}{section*.18}%
+\contentsline {subsubsection}{6. Addendum A4.1 --- adjudication by majority (approved 2026-12-06)}{7}{section*.19}%
+\contentsline {subsubsection}{7. Agreement statistics (pre-specified before verifier 2 and blind recode results)}{7}{section*.20}%
+\contentsline {section}{S2. Search strategy, screening and sampling}{9}{section*.21}%
+\contentsline {section}{Table S3. Ineligible records in the pooled non-decision sample}{11}{section*.27}%

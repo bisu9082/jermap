@@ -1,0 +1,56 @@
+\hypertarget{protocol-amendment-a3-approved}{%
+\subsection{Protocol amendment A3
+(approved)}\label{protocol-amendment-a3-approved}}
+
+\begin{itemize}
+\tightlist
+\item
+  Date proposed: 2026-12-05; approved by Ku Kang 2026-12-05 05:52 KST
+\item
+  Trigger: full-text audit of abstract-level D0 judgements
+  (search/sensitivity\_fulltext\_d0.csv)
+\end{itemize}
+
+\hypertarget{findings-that-motivate-a3}{%
+\subsubsection{Findings that motivate
+A3}\label{findings-that-motivate-a3}}
+
+\begin{itemize}
+\tightlist
+\item
+  Targeted audit (15; 12 retrieved): 0 decision-oriented maps; 1 method
+  paper (Masoudi et al.~2020) reports a classification error at a
+  threshold.
+\item
+  Random audit (20; 18 retrieved): abstract ``non-decision'' turned out
+  decision-oriented in 2/10 R and 1/8 A (false-negative rate R 0.20
+  {[}0.06, 0.51{]}, A 0.13 {[}0.02, 0.47{]}, Wilson).
+\item
+  Citation tracking (5): 0 decision-oriented maps; one off-pool paper
+  uses Kappa on thresholded features (eligibility unresolved).
+\end{itemize}
+
+\hypertarget{proposed-changes}{%
+\subsubsection{Proposed changes}\label{proposed-changes}}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  The three decision-oriented maps found by the audit (S18, S20, S32)
+  join the decision set and are coded like the others.
+\item
+  \textbf{JER census completed at full-text level for D0}: all remaining
+  JER records judged non-decision from the abstract (70 unaudited: R
+  \textasciitilde37, A \textasciitilde33) are checked in full text for
+  D0, honouring the JER census.
+\item
+  Non-JER records: no further full-text D0 screening; the false-negative
+  rate is reported, and the primary contrast is re-estimated under a
+  sensitivity scenario in which missed decision maps carry the K/B share
+  observed among audited non-decision maps.
+\item
+  Methods papers that quantify classification error without a stated
+  decision use (e.g., Masoudi 2020) are reported in the pooled all-D0
+  analysis and discussed in §4; they do not enter the primary estimand.
+\end{enumerate}

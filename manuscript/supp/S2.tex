@@ -1,0 +1,76 @@
+\section*{Supplementary S2. Search strategy, screening and sampling}
+\addcontentsline{toc}{section}{S2. Search strategy, screening and sampling}
+
+\subsection*{S2.1 Sources and dates}
+Two bibliographic sources were searched on 1 December 2026, after the protocol (S1) was frozen. OpenAlex was queried through its public API (\texttt{title\_and\_abstract.search}; filters: publication years 1990--2026, document type article). Scopus was queried through institutional access (field TITLE-ABS-KEY; PUBYEAR $>$ 1989; DOCTYPE(ar)). Scopus was added because OpenAlex and Crossref lack abstracts for most Elsevier records, including this journal. Records were exported with citation information, abstracts and keywords. Five further records came from backward and forward citation tracking of the audit set (amendment A3). The search strings were not changed after the protocol was frozen.
+
+\subsection*{S2.2 Search strings}
+\small
+\begin{tabularx}{\textwidth}{@{}l>{\raggedright\arraybackslash}X@{}}
+\toprule
+Community & String \\
+\midrule
+\multicolumn{2}{@{}l}{\textit{OpenAlex (title and abstract)}}\\
+Radon (R) & \texttt{radon AND (map OR mapping OR "priority area" OR "priority areas" OR "prone area" OR "prone areas" OR "radon potential" OR "hazard index")} \\
+Terrestrial gamma (G) & \texttt{("terrestrial gamma" OR "gamma dose rate" OR "ambient dose rate" OR "absorbed dose rate in air" OR "external dose rate") AND (map OR mapping) AND NOT (Fukushima OR Chernobyl OR Chornobyl)} \\
+Post-accident (A) & \texttt{(Fukushima OR Chernobyl OR Chornobyl) AND (caesium OR cesium OR radiocesium OR radiocaesium OR "dose rate" OR "137Cs") AND (map OR mapping OR interpolation OR kriging OR "spatial distribution")} \\
+\multicolumn{2}{@{}l}{\textit{Scopus (advanced search)}}\\
+R & \texttt{TITLE-ABS-KEY(radon AND (map OR mapping OR "priority area*" OR "prone area*" OR "radon potential" OR "hazard index")) AND PUBYEAR > 1989 AND DOCTYPE(ar)} \\
+G & \texttt{TITLE-ABS-KEY(("terrestrial gamma" OR "gamma dose rate" OR "ambient dose rate" OR "absorbed dose rate in air" OR "external dose rate") AND (map OR mapping)) AND NOT TITLE-ABS-KEY(fukushima OR chernobyl OR chornobyl) AND PUBYEAR > 1989 AND DOCTYPE(ar)} \\
+A & \texttt{TITLE-ABS-KEY((fukushima OR chernobyl OR chornobyl) AND (caesium OR cesium OR radiocesium OR radiocaesium OR "dose rate" OR "137Cs") AND (map OR mapping OR interpolation OR kriging OR "spatial distribution")) AND PUBYEAR > 1989 AND DOCTYPE(ar)} \\
+\bottomrule
+\end{tabularx}
+\normalsize
+
+\subsection*{S2.3 Identification}
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+ & R & G & A & Total \\
+\midrule
+OpenAlex & 2,253 & 295 & 425 & 2,973 \\
+Scopus (exported) & 2,055 & 251 & 439 & 2,745 \\
+\midrule
+Unique after merging and de-duplication$^{a}$ & 2,801 & 282 & 577 & 3,660 \\
+\bottomrule
+\end{tabular}\\[2pt]
+\footnotesize $^{a}$Each record was assigned to one community. The Scopus results page showed 307 G records; the export returned 251.
+\end{center}
+
+\subsection*{S2.4 Title and abstract pre-screen}
+The pre-screen was rule-based and AI-assisted, with a reason code for every exclusion. Records without an abstract were passed to full-text checking. Of 3,660 unique records, 1,253 were excluded: radon transform or imaging (not environmental radon), 445; no map, 374; not in English, 192; radon in water only, 131; review, 27; marine, 56; model-only, 26; other, 2. In total 2,407 were retained (2,274 included and 133 without an abstract).
+
+The rules were validated against blind judgements by two expert AI personas (radon and terrestrial gamma; post-accident caesium). This validation was AI-based, not human; human verification was applied at the coding stage (Section~2.4 of the main text).
+\begin{center}\small
+\begin{tabular}{@{}llccc@{}}
+\toprule
+Round & Sample & Agreement & $\kappa$ & Sensitivity \\
+\midrule
+1 (tuning) & 50 (25 passed, 25 excluded; seed 20261201) & 0.68 & 0.36 & 12/15 \\
+2 (fresh) & 50, disjoint (seed 20261202) & 0.76 & 0.52 & 14/15 \\
+Final rules, both sets & 100 & -- & -- & 30/30 \\
+\bottomrule
+\end{tabular}
+\end{center}
+Rule changes after round 1: radon potential, index, risk or hazard wording counted as mapping; the OpenAlex language tag was ignored unless confirmed by Scopus or a non-Latin title; radon records had to mention an environmental radon context; terrestrial-gamma records had to mention gamma or dose rate. After round 2 a health-outcome exclusion rule was removed because it caused the only miss. The pre-screen is tuned for sensitivity: precision with the final rules was 30/54, and ineligible records were removed at full-text eligibility.
+
+\subsection*{S2.5 Sampling streams and assessment of map purpose}
+Map purpose (D0) was first judged at abstract level in three streams (amendment A1), then confirmed in full text.
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Stream & Assessed & Ineligible & Eligible or uncertain & Decision candidates \\
+\midrule
+This journal (census) & 240 & 88 & 152 & 44 (R 36, A 8) \\
+Other journals, A (seeded triage) & 372 & 155 & 217 & 32 \\
+Other journals, R (random sample of 20) & 20 & 0 & 20 & 9 \\
+\bottomrule
+\end{tabular}
+\end{center}
+\begin{itemize}
+\item Decision candidates (85) were all assessed in full text; 9 could not be retrieved (A 6, R 3).
+\item The abstract-level non-decision records of this journal (70) were all re-assessed in full text (amendment A3).
+\item An audit of 40 abstract-level non-decision records from other journals (targeted 15, random 20, citation tracking 5) estimated the false-negative rate of the abstract-level judgement; 5 could not be retrieved.
+\item First-pass full-text assessment found 72 decision maps (57 candidates, 3 from the audit, 12 from the census). After exclusion at coding (3), eligibility re-screening under amendment A4 ($-10$), adjudication ($-5$, $+3$) and the A4 clause-(ii) scan ($+1$), 58 decision maps remained (radon 36; post-accident 22: Chernobyl 11, Fukushima 11). The flow is shown in Fig.~1 of the main text.
+\end{itemize}
+All seeds, record lists and per-record decisions are in the repository (folder \texttt{search/}).
