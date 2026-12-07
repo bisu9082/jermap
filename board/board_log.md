@@ -885,3 +885,11 @@ Round 1: E1 R2 (example must be flagged illustrative), E2 R2 (Elsevier template 
 - Worked example: σ=0.10 log-normal; P(wrong class) 0.17 at r=1.10, 0.31 at r=1.05; ≥5% bands 0.195–0.271 and 3.22–4.48 μSv/h; systematic-bias caveat.
 Fixes applied. Round 2: E1 A, E2 A, E3 A, X1 R1 (optional: area fraction once Box 1 data exist), X2 A. Accepted.
 Next: Box 1 (needs JAEA data), minor fixes (§2.4 AI-only pooled set, Table S3, X1 sensitivity line, Table 1 caption), CRediT, gamma coding, S1/S2.
+
+## 2026-12-07 — Minor-fix bundle (§2.4 pooled sample, Table S3, X1 sensitivity, Table 1 caption)
+- New search/pooled_analysis.py reproduces pooled_results.json (weights R 54/35, A 66/42; stratified bootstrap 4000, seed 20261206). Main K/B Δ 0.107 (0.023–0.208); D3=3 Δ 0.203 (0.051–0.360).
+- X1 sensitivity (drop the single radon non-decision K/B): Δ 0.084 (0.016–0.169) → pooled_results_sens_dropRkb.json.
+- Table S3 (search/make_tableS3.py, manuscript/supplementary.tex): 38 ineligible (R 19, A 19); no own map 29, out of scope 5, model-only 2, not peer-reviewed 2; all unanimous. Fixed manuscript claim "38 did not produce a map of their own" (overstated).
+- §2.4 "Pooled sample" paragraph (2 AI coders + C3, two clarifications, no human verification). Table 1 caption states D0–D3 verified / D4–D6 descriptive.
+Round 1: E1 R1, E2 R1, E3 R1 (order S3 by reason category), X1 A, X2 R2 ("77 maps" → records). Fixed. Round 2: all A. Accepted.
+Next: CRediT (authors pending), Supplementary S1/S2 assembly, Box 1 (JAEA data), gamma coding (21 PDFs).
