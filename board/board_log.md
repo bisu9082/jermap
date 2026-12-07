@@ -799,3 +799,16 @@
 - Primary (if #30 = K, #8 = B): R 6/36, A 1/22, Δ 0.12 [−0.07, 0.28] → inconclusive. Robust: every pre-listed scenario (#8→C, #30 not K, S04 or #26 as decision, both) remains inconclusive (Δ 0.08–0.17; all lower bounds < 0, all upper bounds > 0.20).
 - Verifier 2 questions: #58 (FLEXPART + observations) = fusion → include per S1; S35 included but non-decision (no effect); #63 judged on substitute paper, excluded by all.
 - Remaining: strict-rule (clause i) sensitivity needs clause tags for all decision maps; false-negative scenario; D3=3 secondary; Chernobyl/Fukushima, pre/post 2011, journal sensitivity.
+
+## 2026-12-07 — PI confirmed #30 = K, #8 = B. Final decision set and all pre-specified analyses
+- Final decision maps 58 (R 36; A 22: CH 11, FK 11). search/final_decision_set.csv; flow in search/prisma_final.md.
+- Clause tags (blind agents, 58 maps): clause i 20, clause ii 38 (search/clause_tags.csv). Of 7 K/B maps, 2 (#30, J50) rest on clause i; #8 and #20/21/24/25 on clause ii.
+- Results (search/results_primary_secondary.csv):
+  - Primary K/B: R 6/36, A 1/22, Δ 0.12 [−0.07, 0.28] inconclusive.
+  - D3=3: 11/36 vs 3/22, Δ 0.17 [−0.06, 0.36] inconclusive.
+  - CH vs FK (within A): 0/11 vs 1/11.
+  - Period: ≤2011 0/3 vs 0/7; >2011 6/33 vs 1/15, Δ 0.12 [−0.14, 0.29].
+  - Journal: JER 6/32 vs 1/7; other 0/4 vs 0/15.
+  - Strict D0 (clause i): 2/11 vs 0/9, Δ 0.18 [−0.15, 0.48].
+  - FN scenario (A3; missed non-JER A maps carry audited K/B share 1/18): point 6/36 vs 2/44, Δ 0.12 [−0.02, 0.28]; upper FN 6/36 vs 5/100, Δ 0.12 [0.01, 0.27] — all inconclusive.
+- Fix: FN scenario corrected (non-JER R random sample was fully checked in full text → no missed R maps).

@@ -1,0 +1,11 @@
+﻿analysis,R_x,R_n,A_x,A_n,delta,lo,hi,verdict
+Primary: K/B among decision maps,6,36,1,22,0.121,-0.072,0.278,inconclusive
+Secondary: exceedance probability (D3=3),11,36,3,22,0.169,-0.064,0.355,inconclusive
+"Secondary: Chernobyl vs Fukushima (within A; R columns = Chernobyl, A columns = Fukushima)",0,11,1,11,-0.091,-0.377,0.178,not supported
+Secondary: published <=2011,0,3,0,7,0.0,-0.354,0.561,inconclusive
+Secondary: published >2011,6,33,1,15,0.115,-0.135,0.286,inconclusive
+Sensitivity: this journal only,6,32,1,7,0.045,-0.339,0.248,inconclusive
+Sensitivity: other journals only,0,4,0,15,0.0,-0.204,0.49,inconclusive
+Sensitivity: strict D0 (clause i only),2,11,0,9,0.182,-0.145,0.477,inconclusive
+Sensitivity: FN scenario (point FN rate),6,36,2,44,0.121,-0.016,0.277,inconclusive
+Sensitivity: FN scenario (upper FN rate),6,36,5,100,0.117,0.009,0.272,inconclusive
