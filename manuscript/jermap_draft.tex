@@ -2,6 +2,7 @@
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
 \usepackage{amsmath}
+\usepackage{graphicx}
 \usepackage{booktabs,tabularx,array}
 \usepackage{xurl}
 \usepackage[hidelinks]{hyperref}
@@ -88,7 +89,13 @@ To estimate how often abstract-level screening missed decision-oriented maps, a 
 \item 20 records drawn at random;
 \item 5 records from citation tracking.
 \end{itemize}
-The resulting false-negative rate is reported for each community. The primary contrast is re-estimated under a scenario in which the maps missed in other journals carry the share of classification-error reporting observed among audited maps. Studies that quantify classification error at a threshold but produce no map of their own are not part of the primary estimand. They are reported in the pooled analysis and discussed in Section~\ref{sec:results}. \pending{PRISMA counts}
+The resulting false-negative rate is reported for each community. The primary contrast is re-estimated under a scenario in which the maps missed in other journals carry the share of classification-error reporting observed among audited maps. Studies that quantify classification error at a threshold but produce no map of their own are not part of the primary estimand. They are reported in the pooled analysis and discussed in Section~\ref{sec:results}. Figure~\ref{fig:prisma} shows the flow of records.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figs/prisma.pdf}
+\caption{Flow of records (PRISMA 2020). Records were screened by rule at title and abstract level, then sampled in three streams (amendment A1): a census of this journal, seeded triage of post-accident records from other journals, and a random sample of radon records from other journals. Map purpose (D0) was judged in full text for all decision candidates, for all of this journal's records judged non-decision from the abstract (amendment A3), and for an audit of 40 non-decision records. After three-coder verification and adjudication (amendment A4), 58 decision-oriented maps entered the primary analysis. Three studies that quantify classification error without a decision use or a map of their own are reported separately.}\label{fig:prisma}
+\end{figure}
 
 \subsection{Coding scheme}
 Each study was coded on the items in Table~\ref{tab:coding}. Item D0 separates maps made to support a threshold decision from maps made for dose assessment, trend analysis or process studies. The primary comparison is restricted to D0 = decision, so that accident maps are not penalised for purposes they were never meant to serve.

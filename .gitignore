@@ -12,3 +12,6 @@ search/jer_pool.json
 search/nonjer_A_pool.json
 search/nonjer_R_order.json
 search/gdrive_listing.json
+manuscript/figs/*.aux
+manuscript/figs/*.log
+manuscript/figs/*_png-*.png
