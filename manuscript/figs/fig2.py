@@ -28,7 +28,8 @@ groups=[('Radon\ndecision',[r for r in dec if r['community']=='R']),
         ('Chernobyl\ndecision',[r for r in dec if r['accident_sub']=='CH']),
         ('Fukushima\ndecision',[r for r in dec if r['community']=='A' and r['accident_sub']=='FK']),
         ('Radon\nnon-decision*',[r for r in nd if r['community']=='R']),
-        ('Accident\nnon-decision*',[r for r in nd if r['community']=='A'])]
+        ('Accident\nnon-decision*',[r for r in nd if r['community']=='A']),
+        ('Gamma',[r for r in csv.DictReader(open(S+'gamma_codes.csv',encoding='utf-8-sig')) if r['ELIG']=='include'])]
 OI={'blue':'#0072B2','orange':'#E69F00','green':'#009E73','verm':'#D55E00','sky':'#56B4E9','grey':'#999999','yellow':'#F0E442','purple':'#CC79A7'}
 fig=plt.figure(figsize=(190/25.4,120/25.4))
 gs=GridSpec(2,2,width_ratios=[1.25,1],height_ratios=[1,1],wspace=1.05,hspace=0.95,left=0.285,right=0.985,top=0.86,bottom=0.17)
@@ -73,12 +74,12 @@ def stack(axx,key,cats,colors,names,title,letter):
     axx.legend(fontsize=5.6,frameon=False,loc='lower left',bbox_to_anchor=(-0.02,1.0),ncol=2,handlelength=1,columnspacing=0.8)
     axx.text(-0.80,1.40,letter,transform=axx.transAxes,fontweight='bold',fontsize=9)
     axx.text(-0.70,1.40,title,transform=axx.transAxes,fontsize=7,fontweight='bold')
-short=['Radon, decision','Chernobyl, decision','Fukushima, decision','Radon, non-dec.†','Accident, non-dec.†']
+short=['Radon, decision','Chernobyl, decision','Fukushima, decision','Radon, non-dec.†','Accident, non-dec.†','Terr. gamma‡']
 groups=[(sh,g) for sh,(l,g) in zip(short,groups)]
 bx=fig.add_subplot(gs[0,1]); cx=fig.add_subplot(gs[1,1])
 stack(bx,'D2',['N','C','K','B'],[OI['grey'],OI['sky'],OI['orange'],OI['verm']],['N none','C continuous','K classification','B both'],'Evaluation metric (D2)','b')
 stack(cx,'D3',['0','1','2','3'],['#DDDDDD',OI['sky'],OI['blue'],OI['purple']],['0 none','1 global','2 per-location','3 exceedance prob.'],'Uncertainty display (D3)','c')
-fig.text(0.62,0.045,'† random sample of eligible non-decision maps (unweighted shares)',fontsize=5.6,color='0.3')
+fig.text(0.62,0.045,'† random sample of eligible non-decision maps (unweighted shares)\n‡ full-text census of terrestrial gamma maps in this journal (none decision-oriented)',fontsize=5.6,color='0.3',va='bottom')
 # align panel a: label on the panel-b label line, top just below it, bottom with panel c; widen gap to b/c
 bp=bx.get_position(); cp=cx.get_position(); yb=bp.y0+1.40*bp.height
 ap=ax.get_position(); gap=0.025

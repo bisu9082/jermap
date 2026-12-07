@@ -903,3 +903,10 @@ Next: CRediT (authors pending), Supplementary S1/S2 assembly, Box 1 (JAEA data),
   Round 1: X1 R2 (block-size sensitivity), X2 R1 (decay note), E1 R1, E2 R1 (data attribution), E3 R1. Fixed. Round 2: X1 R1, others A.
 - Gamma full texts: ScienceDirect via browser hit a bot check (not bypassed); Downloads has none of the 21 PIIs. OA retrieved: G19 (arXiv preprint version only). HAL (G18) behind an anti-bot page; G20/G21 OA but blocked from workspace. 20/21 still needed from the team.
 - Fig 3 relayout (user): a full-height left (ratio 1.31:1, 190x118 mm), b short method labels, c same width as b; caption defines abbreviations.
+
+## 2026-12-07 — Terrestrial gamma coding (21 JER records)
+- Texts: 20 publisher PDFs (team, JER.zip) + g19 arXiv preprint. Blind RIDs Q01–Q21 (seed 20261208). C1, C2 independent; C3 on 13 records with any disagreement.
+- AI–AI agreement (21): ELIG 21, D0 16, D1 17, D2 20, F1 17, D3 16.
+- Final: 19 eligible (g14, g16 excluded: no spatial prediction). D0 decision 0; D2 C 7 / N 12 / K,B 0; D3 0:8 1:7 2:3 3:1 (g18). Three-way splits → PI: g13 D0 (process/other/dose), g03 F1 (C3 excluded g03 as legacy waste site; majority include).
+- Fig 2 b/c: gamma row added; §5.3 paragraph; §2.4 and limitations mention gamma AI-only coding.
+- Panel: X1 R1 (state AI-only), E3 A, X2 R1 (g03 is anthropogenic site contamination — note in S-table later), E1 A, E2 A.
