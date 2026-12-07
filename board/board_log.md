@@ -878,3 +878,10 @@
 - Methods pending "agreement table" → Table 4 reference.
 - R1: E1 M no limitations section anywhere → added (required for a hypothesis-testing review); X1 m state that inconclusive ≠ equivalence → added; X2 m "several" former-Soviet → "three" (from retrieval log); E2 A; E3 A.
 - R2: all A/R1 → accepted. Remaining PENDING: Chernobyl zoning source (§4.2), worked example (§4.4), Box 1, AI statement, GitHub/Zenodo.
+
+## 2026-12-07 — AI statement, Chernobyl zoning source, §4.4 worked example
+Round 1: E1 R2 (example must be flagged illustrative), E2 R2 (Elsevier template wording "in order to"), E3 R1, X1 R2 (define Φ; per-location vs area), X2 R1 (10% is a mean-ratio departure, used only as order of magnitude).
+- Zoning: Kashparov et al. 2022 (DOI verified via doi.org). Abstract gives zone names and criteria (137Cs/90Sr density, annual dose) but no numeric kBq/m² values → numbers not stated in text.
+- Worked example: σ=0.10 log-normal; P(wrong class) 0.17 at r=1.10, 0.31 at r=1.05; ≥5% bands 0.195–0.271 and 3.22–4.48 μSv/h; systematic-bias caveat.
+Fixes applied. Round 2: E1 A, E2 A, E3 A, X1 R1 (optional: area fraction once Box 1 data exist), X2 A. Accepted.
+Next: Box 1 (needs JAEA data), minor fixes (§2.4 AI-only pooled set, Table S3, X1 sensitivity line, Table 1 caption), CRediT, gamma coding, S1/S2.
