@@ -812,3 +812,10 @@
   - Strict D0 (clause i): 2/11 vs 0/9, Δ 0.18 [−0.15, 0.48].
   - FN scenario (A3; missed non-JER A maps carry audited K/B share 1/18): point 6/36 vs 2/44, Δ 0.12 [−0.02, 0.28]; upper FN 6/36 vs 5/100, Δ 0.12 [0.01, 0.27] — all inconclusive.
 - Fix: FN scenario corrected (non-JER R random sample was fully checked in full text → no missed R maps).
+
+## 2026-12-07 — Panel v3 (personas/panel_v3.md) · Fig. 1 PRISMA review, rounds 1–2
+- Round 1 (rev3) scores: E1 R1, E2 R2, E3 R1, X1 R2, X2 R1.
+  - Major: no duplicates-removed count; rule-based screen not labelled as automation tool; no sought/not-retrieved/assessed structure; primary analysis set confused with included studies; R/A split missing at nodes; unsampled records unaccounted.
+- Rev4: PRISMA 2020 two-column identification; duplicates 2,114; automation tool 1,253; not sampled 1,775; sought 206 / not retrieved 14 (R 3, A 11) / assessed 192 (R 100, A 92); not decision-oriented 120; R/A at every node; adjudication split (−10 R8/A2, −5 R2/A3, +4 R3/A1); gamma footnote; caption defines R/A, refers to Table 2. Width 154 mm; ≈9.9 pt at 190 mm (two-column figure required).
+- Round 2 scores: all R1 or A. Remaining: E2 — two-column production note; X1 — pre-specified pooled (all-purpose) analysis and gamma ≥15 coding (A1) not yet done → must be done or reported as deviation.
+- Consensus sequencing: (1) pooled-analysis coding set (random non-decision fill + gamma 15; D2/D3 first pass + blind recode) → (2) Fig. 2 results → (3) results text/abstract.

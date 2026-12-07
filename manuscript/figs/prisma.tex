@@ -1,51 +1,58 @@
 \documentclass[tikz,border=4pt]{standalone}
 \usepackage[T1]{fontenc}\usepackage{lmodern}\usepackage{array}
-\usetikzlibrary{positioning,arrows.meta,calc,fit}
+\usetikzlibrary{positioning,arrows.meta,calc}
 \newcommand{\n}{\textit{n}\,=\,}
 \begin{document}\sffamily\footnotesize\hyphenpenalty=10000\exhyphenpenalty=10000
 \begin{tikzpicture}[
   box/.style={draw,rounded corners=1.5pt,align=center,text width=#1,inner sep=4pt,fill=white},
-  box/.default=6.2cm,
+  box/.default=6.6cm,
   ex/.style={draw,rounded corners=1.5pt,align=left,text width=#1,inner sep=4pt,fill=gray!10},
-  ex/.default=6.0cm,
+  ex/.default=6.2cm,
+  hd/.style={draw=blue!45,fill=blue!12,rounded corners=1.5pt,align=center,text width=#1,inner sep=3pt,font=\sffamily\bfseries\footnotesize},
   arr/.style={-{Stealth[length=2mm]},thick},
-  node distance=10mm and 7mm]
-\node[box] (id) {Records identified\\OpenAlex \n2,973 \quad Scopus \n2,801};
-\node[box,below=of id] (uniq) {Unique records after de-duplication \n3,660\\radon 2,801 \textperiodcentered{} gamma 282 \textperiodcentered{} post-accident 577};
-\node[ex,right=of uniq] (exta) {Excluded at title/abstract \n1,253\\radon transform or imaging 445; no map 374; non-English 192; radon in water only 131; marine 56; review 27; model only 26; other 2};
-\node[box,below=of uniq] (ret) {Records retained \n2,407\\(2,274 included; 133 without abstract)};
-\node[box=11.6cm,below=of ret] (samp) {\textbf{Sampling and eligibility from abstract} (amendment A1)\\[2pt]
-\begin{tabular}{@{}>{\raggedright}p{2.6cm}>{\centering}p{2.4cm}>{\centering}p{2.9cm}>{\centering\arraybackslash}p{2.4cm}@{}}
+  node distance=8mm and 7mm]
+% headers
+\node[hd=6.6cm] (h1) {Identification via databases};
+\node[hd=6.2cm,right=7mm of h1] (h2) {Identification via other methods};
+\node[box,below=3mm of h1] (id) {Records identified\\OpenAlex \n2,973 \quad Scopus \n2,801};
+\node[box=6.2cm,below=3mm of h2] (oth) {Citation searching \n5};
+\node[box,below=12mm of id] (scr) {Records screened \n3,660\\radon 2,801 \textperiodcentered{} gamma 282 \textperiodcentered{} post-accident 577};
+\coordinate (mid) at ($(id.south)!0.5!(scr.north)$);
+\node[ex,anchor=west] (dup) at ($(mid)+(4.0cm,0)$) {Duplicates removed before screening \n2,114};
+\node[box,below=of scr] (ret) {Records retained \n2,407\\(2,274 with abstract; 133 without)};
+\node[ex,right=of ret] (auto) {Marked ineligible by automation tool \n1,253 (rule-based; validated on 50 records)\\radon transform or imaging 445; no map 374; non-English 192; radon in water only 131; marine 56; review 27; model only 26; other 2};
+\node[box=13.8cm,below=of ret.south west,anchor=north west] (samp) {\textbf{Assessed from abstract (eligibility, map purpose) \n632} (A1) \quad\textperiodcentered\quad not sampled (stopping rule) \n1,775\\[2pt]
+\begin{tabular}{@{}>{\raggedright}p{3.0cm}>{\centering}p{2.9cm}>{\centering}p{3.4cm}>{\centering\arraybackslash}p{3.2cm}@{}}
  & This journal (census) & Other journals, post-accident & Other journals, radon\\
 \hline
 Assessed & 240 & 372 (seeded order) & 20 (random)\\
 Ineligible & 88 & 155 & 0\\
 Decision candidates & 44 & 32 & 9\\
-Non-decision & 87 (+ 21 gamma) & 185 & 11\\
+Non-decision & 87 (+ 21 gamma$^{a}$) & 185 & 11\\
 \end{tabular}};
-\node[box=8.2cm,below=of samp] (ft) {\textbf{Full-text assessment of map purpose (D0)}\\
-decision candidates 85 \textperiodcentered{} random radon non-decision 11\\
-census of this journal's non-decision records 70 (A3)\\
-audit of non-decision records 40 (targeted 15; random 20; citation 5)};
-\node[ex=3.0cm,right=5mm of ft] (nr) {Full text not retrieved \n14};
-\node[box,below=of ft] (dec1) {Decision-oriented maps, first pass \n72\\(candidates 57; audit 3; census 12)};
-\node[ex,right=of dec1] (ex1) {Excluded at coding \n3\\(no radioactivity map of their own)};
-\node[box,below=of dec1] (dec2) {Included after first-pass coding \n69};
-\node[ex,right=of dec2] (ex2) {Three-coder verification, adjudication (A4)\\
-no own map product $-$10 (2 to methods set)\\
-re-classified as non-decision $-$5\\
-added as decision-oriented $+$4};
-\node[box,below=of dec2,very thick] (fin) {\textbf{Decision-oriented maps analysed \n58}\\radon 36 \textperiodcentered{} post-accident 22\\(Chernobyl 11; Fukushima 11)};
-\node[ex,right=of fin] (meth) {Methods set (A3 item 4): classification error quantified without decision use or own map \n3};
-\node[ex=3.0cm,above=3mm of nr] (oth) {Other sources (citation tracking) \n5};
+\node[box,below=of samp.south west,anchor=north west] (sought) {Reports sought for retrieval \n206\\candidates 85 \textperiodcentered{} random radon non-decision 11\\census of this journal's non-decision 70 (A3)\\audit of non-decision 40 (incl. 5 from citation searching)};
+\node[ex,right=of sought] (nr) {Reports not retrieved \n14 (R 3; A 11)};
+\node[box,below=of sought] (asd) {Reports assessed for map purpose (D0) \n192\\radon 100 \textperiodcentered{} post-accident 92};
+\node[ex,right=of asd] (nd) {Not decision-oriented \n120 (R 56; A 64)\\dose, trend, process or other purpose};
+\node[box,below=of asd] (dec1) {Decision-oriented, first pass \n72\\radon 44 \textperiodcentered{} post-accident 28};
+\node[ex,right=of dec1] (ex1) {Excluded at coding \n3 (R 1; A 2): no radioactivity map of their own};
+\node[box,below=12mm of dec1] (dec2) {After first-pass coding \n69\\radon 43 \textperiodcentered{} post-accident 26};
+\node[ex,right=of dec2] (ex2) {Three-coder adjudication (A4)\\
+no own map product $-$10 (R 8; A 2)\\
+purpose re-classified $-$5 (R 2; A 3)\\
+added from non-decision $+$4 (R 3; A 1)};
+\node[box,below=of dec2,very thick] (fin) {\textbf{Primary analysis set: decision-oriented maps \n58}\\radon 36 \textperiodcentered{} post-accident 22 (Chernobyl 11; Fukushima 11)};
+\node[ex,right=of fin] (meth) {Methods set (A3 item 4) \n3\\classification error quantified without decision use or own map (R 2; A 1)};
 % arrows
-\draw[arr] (id)--(uniq); \draw[arr] (uniq)--(exta); \draw[arr] (uniq)--(ret);
-\draw[arr] (ret.south)--(ret.south|-samp.north); \draw[arr] (ft.north|-samp.south)--(ft.north);
-\draw[arr] (oth.west)-|([xshift=-12mm]ft.north east); \draw[arr] (ft)--(nr); \draw[arr] (ft)--(dec1); \draw[arr] (dec1)--(ex1);
-\draw[arr] (dec1)--(dec2); \draw[arr] (dec2)--(ex2); \draw[arr] (dec2)--(fin); \draw[arr,dashed] (fin)--(meth);
+\draw[arr] (id)--(scr); \draw[arr] (mid)--(dup); \draw[arr] (scr)--(ret); \draw[arr] (ret)--(auto);
+\draw[arr] (ret.south)--(ret.south|-samp.north); \draw[arr] (sought.north|-samp.south)--(sought.north);
+\draw[arr] (oth.south) -- ++(0,-0.25) -| ([xshift=2mm]samp.north east) |- ([yshift=-3mm]samp.south east) -| ([xshift=-1.5cm]sought.north east);
+\draw[arr] (sought)--(nr); \draw[arr] (sought)--(asd); \draw[arr] (asd)--(nd); \draw[arr] (asd)--(dec1);
+\draw[arr] (dec1)--(ex1); \draw[arr] (dec1)--(dec2); \draw[arr] (dec2)--(ex2); \draw[arr] (dec2)--(fin);
+\draw[arr,dashed] (ex2.south) -- (meth.north);
 % stage bands
-\foreach \a/\b/\t in {id/ret/Identification and screening, samp/samp/Eligibility (abstract), ft/dec2/Full text and coding, fin/fin/Included}{
+\foreach \a/\b/\t in {id/ret/Identification and screening, samp/samp/Eligibility (abstract), sought/dec2/Full text and coding, fin/fin/Included}{
   \path let \p1=(\a.north), \p2=(\b.south) in node[draw=blue!45,fill=blue!10,rotate=90,minimum width=\y1-\y2,minimum height=0.5cm,anchor=south,font=\sffamily\bfseries\scriptsize]
-   at (-6.6cm,{(\y1+\y2)/2}) {\t};}
+   at (-3.75cm,{(\y1+\y2)/2}) {\t};}
 \end{tikzpicture}
 \end{document}
