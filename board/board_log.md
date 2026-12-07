@@ -790,3 +790,12 @@
 - Error found and fixed: the blind recoder's S04 text was the duplicate PDF (S03 content). Correct S04 text (journal HTML export) staged; S04 recoded by a fresh blind agent: include, process, D2 = B.
 - S04 three coders: D0 fp not (process) / verifier 1 decision (borderline; zonation for decontamination planning mentioned as application) / blind not (process); D2 = B by all. Majority: not decision → stays in A3 item 4 pooled set; not in primary estimand. (If decision: A K/B 2/23.)
 - Verifier 1 Track A now complete (n=20); agreement table updated (search/agreement_trackA_verifier1_interim.csv).
+
+## 2026-12-07 — Verifier 2 (이지희) returned; full three-coder adjudication
+- Verifier 2 sheet complete (Track A 19/19, Track B 26/26); formulas/dropdowns intact.
+- Track A pooled (n=39) D0: fp–hu 72%, κ 0.41 [0.12, 0.69], AC1 0.46; fp–ai κ 0.42, AC1 0.63; hu–ai κ 0.32; Fleiss 0.36, Krippendorff α 0.36. Excluding 11 Track A items also in the same verifier's Track B (first-pass codes visible): fp–hu κ 0.54, α 0.48. Verifier 1 κ 0.26; verifier 2 κ 0.57. D2 fp–hu 80%, κ 0.67; F1 100%; D1 and D3 poor (n ≤ 10).
+- Majority adjudication applied to all 80 (search/adjudicated_codes_verified80.csv). PI decisions retained (#28, #43 excluded; J50 K).
+- PI items: #30 (fp N, hu K, ai K) and #8 (COI; B by all three).
+- Primary (if #30 = K, #8 = B): R 6/36, A 1/22, Δ 0.12 [−0.07, 0.28] → inconclusive. Robust: every pre-listed scenario (#8→C, #30 not K, S04 or #26 as decision, both) remains inconclusive (Δ 0.08–0.17; all lower bounds < 0, all upper bounds > 0.20).
+- Verifier 2 questions: #58 (FLEXPART + observations) = fusion → include per S1; S35 included but non-decision (no effect); #63 judged on substitute paper, excluded by all.
+- Remaining: strict-rule (clause i) sensitivity needs clause tags for all decision maps; false-negative scenario; D3=3 secondary; Chernobyl/Fukushima, pre/post 2011, journal sensitivity.
