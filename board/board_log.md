@@ -851,3 +851,10 @@
 - Abstract (≈249 words) and 5 highlights (≤79 characters each).
 - R1: E1 M "pre-registered" overstates (frozen protocol sent to the journal, no registry) → "pre-specified"; E2 m "three coders" must say AI-assisted first pass → fixed; E1 m checklist items in abstract match Table checklist items 1–3 → OK; X1 A; X2 A; E3 m awkward "amendments produced" → rephrased.
 - R2: all A/R1 → accepted.
+
+## 2026-12-07 — §3/§4 aligned with results, rounds 1–2
+- §3: "three practices follow" → "characterise the methodological literature"; new paragraph with coded reach in decision maps (D1=2 27/36, D3=3 11/36, K/B 6/36, no validation 16/27, spatial CV 1/27).
+- §4.1: Fukushima decision maps 9/11 continuous only, 0 exceedance, 1 zone-vs-map confusion matrix. §4.2: all 3 post-accident exceedance maps are Chernobyl. §4.4: flight-line study quantifies classification error; correction layers 11/20, propagation once.
+- Bug fixed: duplicate BibTeX key friedmann2017 (correlation paper vs classification-uncertainty paper) → new key friedmann2017unc; §5 citation corrected.
+- R1: X2 M "were used for … decisions" overstates clause-(ii) maps → "made to support"; X1 m "about half" → "11 of 20"; E1 m duplication with §5 acceptable if brief and cross-referenced; E3 A; E2 A.
+- R2: all A/R1 → accepted.
