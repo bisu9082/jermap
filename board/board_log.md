@@ -910,3 +910,6 @@ Next: CRediT (authors pending), Supplementary S1/S2 assembly, Box 1 (JAEA data),
 - Final: 19 eligible (g14, g16 excluded: no spatial prediction). D0 decision 0; D2 C 7 / N 12 / K,B 0; D3 0:8 1:7 2:3 3:1 (g18). Three-way splits → PI: g13 D0 (process/other/dose), g03 F1 (C3 excluded g03 as legacy waste site; majority include).
 - Fig 2 b/c: gamma row added; §5.3 paragraph; §2.4 and limitations mention gamma AI-only coding.
 - Panel: X1 R1 (state AI-only), E3 A, X2 R1 (g03 is anthropogenic site contamination — note in S-table later), E1 A, E2 A.
+- PI-level splits delegated by Ku to the panel (2026-12-07 23:13):
+  - g13 D0: dose (X1 A, X2 A, E3 R1 "method comparison is secondary aim per 'In addition'"; E1/E2 A). Basis: stated aim = spatial risk distribution of AGDR; codebook "main purpose".
+  - g03 F1: N (whole-map height comparison + ratio map, no contour/boundary comparison). Eligibility kept (codebook wording: ambient gamma dose-rate map qualifies); X2 flagged anthropogenic legacy site → text sentence with leave-one-out share (C 6/18).

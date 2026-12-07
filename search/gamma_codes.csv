@@ -1,22 +1,22 @@
-id,rid,community,ELIG,D0,D1,D2,F1,D3,source
-g01,Q03,G,include,dose,0,N,N,1,publisher PDF
-g02,Q01,G,include,process,0,N,N,1,publisher PDF
-g03,Q15,G,include,dose,0,C,PI,1,publisher PDF
-g04,Q20,G,include,dose,0,N,N,0,publisher PDF
-g05,Q07,G,include,dose,1,N,N,2,publisher PDF
-g06,Q21,G,include,dose,1,N,N,0,publisher PDF
-g07,Q13,G,include,dose,0,C,N,1,publisher PDF
-g08,Q05,G,include,dose,0,N,N,0,publisher PDF
-g09,Q16,G,include,other,0,C,N,2,publisher PDF
-g10,Q09,G,include,process,0,N,Y,0,publisher PDF
-g11,Q14,G,include,dose,0,N,N,0,publisher PDF
-g12,Q04,G,include,process,0,C,Y,1,publisher PDF
-g13,Q08,G,include,PI,0,C,N,1,publisher PDF
-g14,Q10,G,exclude,,,N,,,publisher PDF
-g15,Q19,G,include,other,0,N,N,0,publisher PDF
-g16,Q11,G,exclude,,,N,,,publisher PDF
-g17,Q12,G,include,dose,1,N,N,0,publisher PDF
-g18,Q18,G,include,process,2,N,N,3,publisher PDF
-g19,Q02,G,include,dose,0,C,Y,2,arXiv preprint
-g20,Q06,G,include,process,0,C,Y,1,publisher PDF
-g21,Q17,G,include,dose,0,N,N,0,publisher PDF
+id,rid,community,ELIG,D0,D1,D2,F1,D3,source,note
+g01,Q03,G,include,dose,0,N,N,1,publisher PDF,
+g02,Q01,G,include,process,0,N,N,1,publisher PDF,
+g03,Q15,G,include,dose,0,C,N,1,publisher PDF,"F1 split resolved by panel: height-to-height comparison of whole maps, no contour/boundary comparison; on-site nuclear legacy facility (anthropogenic), eligible under codebook wording"
+g04,Q20,G,include,dose,0,N,N,0,publisher PDF,
+g05,Q07,G,include,dose,1,N,N,2,publisher PDF,
+g06,Q21,G,include,dose,1,N,N,0,publisher PDF,
+g07,Q13,G,include,dose,0,C,N,1,publisher PDF,
+g08,Q05,G,include,dose,0,N,N,0,publisher PDF,
+g09,Q16,G,include,other,0,C,N,2,publisher PDF,
+g10,Q09,G,include,process,0,N,Y,0,publisher PDF,
+g11,Q14,G,include,dose,0,N,N,0,publisher PDF,
+g12,Q04,G,include,process,0,C,Y,1,publisher PDF,
+g13,Q08,G,include,dose,0,C,N,1,publisher PDF,3-way D0 split resolved by panel: main stated aim = spatial distribution/risk of AGDR; method comparison secondary
+g14,Q10,G,exclude,,,N,,,publisher PDF,
+g15,Q19,G,include,other,0,N,N,0,publisher PDF,
+g16,Q11,G,exclude,,,N,,,publisher PDF,
+g17,Q12,G,include,dose,1,N,N,0,publisher PDF,
+g18,Q18,G,include,process,2,N,N,3,publisher PDF,
+g19,Q02,G,include,dose,0,C,Y,2,arXiv preprint,
+g20,Q06,G,include,process,0,C,Y,1,publisher PDF,
+g21,Q17,G,include,dose,0,N,N,0,publisher PDF,
