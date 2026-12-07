@@ -93,7 +93,7 @@ To estimate how often abstract-level screening missed decision-oriented maps, a 
 \end{itemize}
 The resulting false-negative rate is reported for each community. The primary contrast is re-estimated under a scenario in which the maps missed in other journals carry the share of classification-error reporting observed among audited maps. Studies that quantify classification error at a threshold but produce no map of their own are not part of the primary estimand. They are reported in the pooled analysis and discussed in Section~\ref{sec:results}. Figure~\ref{fig:prisma} shows the flow of records.
 
-\begin{figure}[p]
+\begin{figure}[!htbp]
 \centering
 \includegraphics[width=\textwidth,height=0.72\textheight,keepaspectratio]{figs/prisma.pdf}
 \caption{Flow of records (PRISMA 2020). R, radon; A, post-accident. The abstract-level sampling streams (amendment A1), the full-text census and audit (A3) and the three-coder adjudication (A4) are described in Section~\ref{sec:method} and Table~\ref{tab:amend}. $^{a}$Terrestrial gamma records are a descriptive bridge and do not enter the primary contrast.}\label{fig:prisma}
@@ -113,7 +113,7 @@ Code K requires a quantitative classification error at a stated threshold. Examp
 
 Items D0--D3 carry the hypothesis and were verified (Section~\ref{sec:verif}). Items D4--D6 were coded once and are reported as unverified descriptive data.
 
-\begin{table}[t]
+\begin{table}[!htbp]
 \centering\small
 \caption{Coding scheme applied to each mapping study. Operational rules are given in Supplementary S1 and amendment A4.}\label{tab:coding}
 \begin{tabularx}{\textwidth}{@{}l>{\raggedright\arraybackslash}X@{}}
@@ -165,7 +165,7 @@ In three Track A studies the first-pass codes were visible to a verifier through
 \subsection{Protocol amendments}
 Four dated amendments were made after the protocol was frozen. Each was approved by the corresponding author and committed to the project repository before the results it could affect were computed (Table~\ref{tab:amend}). Amendment A4 was approved after the first verifier's results were available. To guard against outcome-driven choices, the primary contrast is also reported under the strict D0 rule (clause i only), and agreement is reported against the original codebook.
 
-\begin{table}[t]
+\begin{table}[!htbp]
 \centering\small
 \caption{Protocol amendments after the protocol was frozen (1 December 2026).}\label{tab:amend}
 \begin{tabularx}{\textwidth}{@{}l l >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X@{}}
@@ -229,7 +229,7 @@ Before any interpolation, each measured value has passed through a chain of corr
 
 The same is true, with different layers, in radon mapping: seasonal correction, correction for measurement duration and floor level, and representativeness of sampled buildings \cite{petermann2024ehp,pantelic2019}. Table~\ref{tab:layers} aligns the two chains so that they can be coded with one scheme.
 
-\begin{table}[t]
+\begin{table}[!htbp]
 \centering\small
 \caption{Upstream correction layers in the two communities, aligned by function.}\label{tab:layers}
 \begin{tabularx}{\textwidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
@@ -248,7 +248,7 @@ Representativeness & Road, flight-line and access bias & Self-selected household
 \section{Testing the hypothesis}\label{sec:results}
 %==================================================================
 
-\begin{figure}[t]
+\begin{figure}[!htbp]
 \centering
 \includegraphics[width=\textwidth]{figs/fig2.pdf}
 \caption{Results of the hypothesis test.
@@ -266,7 +266,7 @@ The evaluation metric (D2) was coded more consistently:
 \item two independent AI coders agreed on 96\% of the 77 non-decision maps in the pooled sample ($\kappa = 0.90$).
 \end{itemize}
 
-\begin{table}[t]
+\begin{table}[!htbp]
 \centering\small
 \caption{Coder agreement. FP, first pass; H, human verifiers (two authors); AI, blind re-coder; $\kappa$, Cohen's kappa (95\% bootstrap CI); AC1, Gwet's AC1; $\alpha$, Krippendorff's alpha. D0 is coded as decision vs not decision.}\label{tab:agree}
 \resizebox{\textwidth}{!}{\begin{tabular}{@{}l l r c c c@{}}
@@ -341,14 +341,39 @@ Public Fukushima survey data will be mapped with several interpolators. Each map
 %==================================================================
 \section{Transfer in both directions}\label{sec:transfer}
 %==================================================================
+The results point to one gap in both communities. Methods that quantify classification error exist, but they seldom reach the maps used for decisions. Transfer between the communities is one way to close that gap. Each community also has practices the other lacks.
+
 \subsection{From radon to accident mapping}
-Three tools transfer directly. The first is exceedance-probability mapping, which has long been available in geostatistics \cite{goovaerts2001,diggle1998} and is routine in radon work \cite{petermann2021}. The second is classification accuracy assessment with confusion matrices and design-based estimates of error, as practised in land-cover mapping \cite{stehman1997,olofsson2014}. The third is validation that respects spatial structure, together with checks of whether predictions extend beyond the data \cite{roberts2017,valavi2019,meyer2021}. Where the purpose is to locate the boundary, sampling can be directed at it: adaptive surveys that reallocate effort to uncertain areas improve detection of hot zones at lower cost \cite{choi2027ane}.
+Three tools transfer directly.
+\begin{itemize}
+\item \textit{Exceedance-probability mapping.} It has long been available in geostatistics \cite{goovaerts2001,diggle1998} and is routine in radon work \cite{petermann2021}. Within the accident community it was used for Chernobyl territories, but in none of the Fukushima decision maps we coded. Part of this transfer is therefore a transfer within the accident community, from Chernobyl practice to Fukushima practice.
+\item \textit{Classification accuracy assessment.} Land-cover mapping uses confusion matrices and design-based estimates of error \cite{stehman1997,olofsson2014}. The one post-accident confusion matrix we found compared a designated zone with an interpolated map \cite{yasmint2026}. The same tabulation against independent measurements would give the misclassification rate of the map itself at 3.8 or 0.23~$\mu$Sv\,h$^{-1}$.
+\item \textit{Validation that respects spatial structure.} This includes checks of whether predictions extend beyond the data \cite{roberts2017,valavi2019,meyer2021}.
+\end{itemize}
+Where the purpose is to locate the boundary, sampling can also be directed at it. Adaptive surveys that reallocate effort to uncertain areas improve detection of hot zones at lower cost \cite{choi2027ane}. No decision map in either community used such a design.
 
 \subsection{From accident to radon mapping}
-Accident mapping has more experience with fusing heterogeneous platforms \cite{wainwright2017,sakuma2024,altfelder2024} and with fields that change over time \cite{saito2019,ecohalf2020}. Radon maps combine indoor, soil-gas and geological data of very different support, and seasonal and long-term variation is usually treated as a correction rather than modelled. Multi-platform fusion and explicit temporal models could therefore be useful in radon mapping. Studies of deposition drivers such as meteorology and geology \cite{bae2025jer} point the same way.
+Accident mapping has more experience in three areas:
+\begin{itemize}
+\item fusing heterogeneous platforms \cite{wainwright2017,sakuma2024,altfelder2024};
+\item modelling fields that change over time \cite{saito2019,ecohalf2020};
+\item handling the measurement chain.
+\end{itemize}
+Our coding reflects the last point. Post-accident decision maps more often applied an upstream correction (11 of 20, against 9 of 27 radon maps). They also more often validated against independent data (8 of 20, against 3 of 27).
+
+Radon maps combine indoor, soil-gas and geological data of very different support. Seasonal and long-term variation is usually treated as a correction rather than modelled. Multi-platform fusion, explicit temporal models and independent validation data could therefore strengthen radon priority-area maps. Studies of deposition drivers such as meteorology and geology point the same way \cite{bae2025jer}.
 
 \subsection{Limits of spatial cross-validation}
-Spatial cross-validation is not a complete answer. When a probability sample is available, design-based validation estimates map accuracy without the assumptions of model-based or blocked approaches \cite{wadoux2021,brus2011}. The appropriate design depends on whether the map is meant to classify, to estimate, or to describe change \cite{heuvelink2022}.
+Spatial cross-validation is not a complete answer, and it was rare in both communities: one decision map each. When a probability sample is available, design-based validation estimates map accuracy without the assumptions of model-based or blocked approaches \cite{wadoux2021,brus2011}. The independent survey data common in post-accident work could serve that role if they were collected by a probability design. The appropriate design depends on whether the map is meant to classify, to estimate, or to describe change \cite{heuvelink2022}.
+
+\subsection{From methods papers to decision maps}
+The clearest transfer needed runs within each community. It runs from the studies that quantify classification error to the maps that support decisions. Three examples show the tools already in place:
+\begin{itemize}
+\item the number of measurements needed to classify an area reliably \cite{friedmann2017unc};
+\item point-based verification of a priority-area tool \cite{nowak2026};
+\item the growth of classification error with airborne line spacing \cite{flightline2020}.
+\end{itemize}
+Decision maps rarely report the corresponding quantities. Reviewers and editors can close part of this gap by asking threshold-oriented maps for the items in Table~\ref{tab:checklist}.
 
 %==================================================================
 \section{A reporting checklist for threshold-oriented maps}\label{sec:checklist}
@@ -359,7 +384,7 @@ Items 4--6 address the sources of that error: validation design, upstream correc
 
 The checklist is meant for both communities. Radon decision maps meet items 1 and 3 more often than post-accident maps, but items 2 and 4--6 are no better reported. Post-accident maps lead only on the application of upstream corrections.
 
-\begin{table}[t]
+\begin{table}[!htbp]
 \centering\small
 \caption{Reporting checklist for threshold-oriented maps. The right-hand column gives the reporting observed in the 58 decision-oriented maps of this review (R, radon, $n = 36$; A, post-accident, $n = 22$). Validation, corrections and sampling are from the subset coded for those items (R 27, A 20). Items 7 and 8 were not coded.}\label{tab:checklist}
 \begin{tabularx}{\textwidth}{@{}r>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{4.6cm}@{}}

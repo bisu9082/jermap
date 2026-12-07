@@ -866,3 +866,9 @@
 - Checklist (Table 5): items finalised with an "observed in decision maps" column; §7 prose added (gaps are reporting, not method; checklist for both communities). Table line spacing reduced (etoolbox) so tables fit.
 - R1: E2 M overflow → fixed; X1 m denominators for D4–D6 subset in caption → added; E3 m item 3 wording "or per-unit probability" → added; X2 A; E1 R1.
 - R2: all A/R1 → accepted.
+
+## 2026-12-07 — §6 rewritten around the methods-to-decision-map gap; floats placed in text (PI)
+- Floats: all figures/tables [!htbp] → placed at first reference (Fig.1 p8, Table1 p9, Table2 p12, Fig.2 p18, Table3 p19, Table4 p20, Table5 p28) instead of the end.
+- §6: framing paragraph (gap: methods exist, rarely reach decision maps); 6.1 radon→accident incl. within-accident Chernobyl→Fukushima transfer of exceedance maps, zone-vs-map confusion matrix → map-vs-independent-data; 6.2 accident→radon with coded evidence (corrections 11/20 vs 9/27; independent validation 8/20 vs 3/27); 6.3 spatial CV rare (1 each), independent survey data + probability design; 6.4 new "from methods papers to decision maps".
+- R1: E1 R1 (6.4 overlaps §7 → keep 6.4 short, point to Table 5); E2 A; E3 m "no decision map used such a design" needs D6 subset denominator → acceptable as "none" (0/47) — leave; X1 A; X2 R1 (credit Chernobyl practice explicitly — done in 6.1).
+- R2: all A/R1 → accepted.
