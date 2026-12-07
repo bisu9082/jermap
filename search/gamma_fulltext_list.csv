@@ -1,0 +1,22 @@
+﻿no,year,title,elig_abs,d0_abs,jid
+G01,1994,Natural radionuclide distribution in soils of Cáceres (Spain): Dosimetry implications,U,dose,96
+G02,2003,Aerial measurements of artificial radionuclides in Germany in case of a nuclear accident,U,oth,98
+G03,2008,"On-site gamma dose rates at the Andreeva Bay shore technical base, northwest Russia",Y,dose,99
+G04,2008,"Radionuclide concentrations in soil and lifetime cancer risk due to gamma radioactivity in Kirklareli, Turkey",Y,dose,100
+G05,2009,"Radiological monitoring: terrestrial natural radionuclides in Kinta District, Perak, Malaysia",U,dose,101
+G06,2011,"Radiological maps for Trabzon, Turkey",Y,dose,102
+G07,2014,Indoor terrestrial gamma dose rate mapping in France: a case study using two different geostatistical models,Y,dose,104
+G08,2014,"Isodose mapping of terrestrial gamma radiation dose rate of Selangor state, Kuala Lumpur and Putrajaya, Malaysia",Y,oth,105
+G09,2015,"Dose rate estimates and spatial interpolation maps of outdoor gamma dose rate with geostatistical methods; A case study from Artvin, Turkey",Y,oth,106
+G10,2015,Terrestrial gamma radiation baseline mapping using ultra low density sampling methods,Y,oth,107
+G11,2016,Mapping natural radioactivity of soils in the eastern Canary Islands,Y,oth,108
+G12,2016,Verification of the radiometric map of the Czech Republic,Y,oth,109
+G13,2017,Spatial interpolation and radiological mapping of ambient gamma dose rate by using artificial neural networks and fuzzy logic methods,Y,dose,110
+G14,2017,Outdoor dose rate mapping in Kuwait,Y,oth,111
+G15,2018,"Spatial relationship between the field-measured ambient gamma dose equivalent rate and geological conditions in a granitic area, Velence Hills, Hungary: An application of digital spatial analysis methods",Y,dose,113
+G16,2020,"Mean ambient dose rate in various cities, inferred from Safecast data",U,oth,114
+G17,2020,"Spatial distribution, risk assessment and influence factors of terrestrial gamma radiation dose in China",Y,dose,117
+G18,2021,Factorial kriging for estimating and mapping the geochemical background from in situ gamma dose rate measurements downstream of a former uranium mine,Y,oth,118
+G19,2021,Bayesian spatial modelling of terrestrial radiation in Switzerland,Y,dose,119
+G20,2022,Harmonization and mapping of terrestrial gamma dose rate data in Belgium,Y,oth,120
+G21,2026,Sydney’s first terrestrial gamma-radiation map,Y,oth,121

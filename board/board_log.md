@@ -819,3 +819,9 @@
 - Rev4: PRISMA 2020 two-column identification; duplicates 2,114; automation tool 1,253; not sampled 1,775; sought 206 / not retrieved 14 (R 3, A 11) / assessed 192 (R 100, A 92); not decision-oriented 120; R/A at every node; adjudication split (−10 R8/A2, −5 R2/A3, +4 R3/A1); gamma footnote; caption defines R/A, refers to Table 2. Width 154 mm; ≈9.9 pt at 190 mm (two-column figure required).
 - Round 2 scores: all R1 or A. Remaining: E2 — two-column production note; X1 — pre-specified pooled (all-purpose) analysis and gamma ≥15 coding (A1) not yet done → must be done or reported as deviation.
 - Consensus sequencing: (1) pooled-analysis coding set (random non-decision fill + gamma 15; D2/D3 first pass + blind recode) → (2) Fig. 2 results → (3) results text/abstract.
+
+## 2026-12-07 — Task: pooled-analysis coding set (A1 random fill + gamma), plan review
+- Non-decision pool after adjudication: 120 full-text-assessed non-decision maps (R 54, A 66). A1 cap 150 − 58 decision = 92 slots → gamma 15 + random non-decision 77 (seed 20261201, proportional: R 35, A 42) (search/pooled_nondecision_sample.csv). Pooled estimate design-weighted (inverse sampling fraction per community).
+- Coding: two independent blind AI coders (anonymised IDs; codebook S1 + A4; items ELIG, D1, D2, F1, D3); disagreements to a third blind coder; reported as AI-only (A2: no human verification for this set).
+- Gamma: 21 JER gamma records eligible at abstract (search/gamma_fulltext_list.csv); full texts needed from the team (folder ~/Downloads/jermap_G, g01–g21).
+- Panel scores on plan: E1 A; E2 R1 (state AI-only coding as a limitation in Methods); E3 R1 (pre-specify weighting before results); X1 A after weighting added; X2 R1 (keep CH/FK separate in pooled descriptives).
