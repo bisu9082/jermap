@@ -33,8 +33,7 @@ ax.set_aspect('equal'); ax.set_anchor('N'); ax.set_xlim(X[:,0].min()-4, 22); ax.
 ax.set_xlabel('Easting from FDNPP (km)'); ax.set_ylabel('Northing from FDNPP (km)')
 ax.legend(title='Measured, µSv h$^{-1}$', loc='lower left', fontsize=6, title_fontsize=6.2, frameon=True,
           framealpha=0.9, edgecolor='none', handletextpad=0.2, borderpad=0.3, markerscale=1.6)
-ax.text(-0.16, 1.01, 'a', transform=ax.transAxes, fontweight='bold', fontsize=9)
-ax.text(0.0, 1.01, 'n = %d; 10 km grid = CV blocks' % len(z), transform=ax.transAxes, fontsize=6.3, color=MUTED)
+axA = ax
 
 # (b) three criteria, same methods
 sub = gs[1].subgridspec(1, 3, wspace=0.14)
@@ -57,9 +56,9 @@ for j, (k, lab, bk, xl) in enumerate(crit):
     a.set_xlabel(lab, fontsize=6.8)
     a.locator_params(axis='x', nbins=3)
     if j == 0:
-        a.text(-0.42, 1.08, 'b', transform=a.transAxes, fontweight='bold', fontsize=9)
+        a.text(-0.42, 1.08, 'b', transform=a.transAxes, fontweight='bold', fontsize=9, va='baseline')
         a.text(-0.15, 1.08, '● blocked CV, 95% CI   ○ random CV   number = rank',
-               transform=a.transAxes, fontsize=6.3, color=MUTED)
+               transform=a.transAxes, fontsize=6.3, color=MUTED, va='baseline')
 
 # (c) misclassification vs distance to the 0.23 threshold
 ax = fig.add_subplot(gs[2])
@@ -80,5 +79,13 @@ cnt = [((d >= edges[i]) & (d < edges[i + 1])).sum() for i in range(len(mid))]
 ax.text(-0.13, 1.04, 'c', transform=ax.transAxes, fontweight='bold', fontsize=9)
 ax.text(0.0, 1.04, 'Threshold 0.23 µSv h$^{-1}$; %d–%d locations per bin' % (min(cnt), max(cnt)), transform=ax.transAxes, fontsize=6.3, color=MUTED)
 
+# align panel a with the panel-b label line
+bpos = fig.axes[1].get_position(); yb = bpos.y0 + 1.08 * bpos.height
+p0 = axA.get_position()
+axA.set_position([p0.x0, 0.08, 0.5, yb - 0.022 - 0.08]); axA.set_anchor('NW')
+fig.canvas.draw(); pa = axA.get_position()
+fig.text(0.012, yb, 'a', fontweight='bold', fontsize=9, va='baseline')
+fig.text(pa.x0, yb, 'n = %d; 10 km grid = CV blocks' % len(z), fontsize=6.3, color=MUTED, va='baseline')
+print('a', [round(v, 3) for v in pa.bounds], 'yb', round(yb, 3))
 fig.savefig('../manuscript/figs/box1.pdf'); fig.savefig('box1.png', dpi=200)
 print(cnt)
