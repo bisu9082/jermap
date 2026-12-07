@@ -11,7 +11,7 @@ def row(label,key,group):
     r=res[key]; return (label,float(r['delta']),float(r['lo']),float(r['hi']),f"{r['R_x']}/{r['R_n']} vs {r['A_x']}/{r['A_n']}",group)
 rows=[
  row('Primary: classification error (K/B)','Primary: K/B among decision maps','P'),
- ('Study #8 recoded C (conflict of interest)',0.167,-0.006,0.319,'6/36 vs 0/22','S'),
+ ('Single post-accident K/B study recoded C',0.167,-0.006,0.319,'6/36 vs 0/22','S'),
  row('Strict D0 rule (clause i only)','Sensitivity: strict D0 (clause i only)','S'),
  row('This journal only','Sensitivity: this journal only','S'),
  row('Other journals only (no events)','Sensitivity: other journals only','S'),

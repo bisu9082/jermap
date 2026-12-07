@@ -35,15 +35,15 @@
             country={Republic of Korea}}
 
 \begin{abstract}
-Maps of environmental radioactivity are increasingly used to make threshold decisions: whether an area exceeds a radon reference level, whether an evacuation order can be lifted, and whether land should be remediated. Two mapping communities have developed largely apart. Radon mapping, driven by regulatory requirements to delineate priority areas, treats delineation as a classification problem, and recent work reports exceedance probabilities and spatially blocked validation. Post-accident radiocaesium mapping, built on much denser airborne, car-borne and walking surveys after Chernobyl and Fukushima, has mostly been evaluated as continuous estimation. This review tests the hypothesis that decision-oriented post-accident maps report misclassification near the decision threshold less often than radon maps do. We code about 90 mapping studies from the radon, terrestrial gamma and post-accident \Cs\ literatures against a pre-specified scheme. The scheme covers map purpose, stated threshold, metric type, uncertainty and exceedance-probability reporting, validation design, upstream measurement corrections and boundary-oriented sampling. \pending{coding results, one sentence with the observed difference and its 95\% confidence interval}. We then trace how upstream corrections, from detector response to dose-rate-to-deposition conversion, propagate into classification error near thresholds. We close with transfers in both directions and a reporting checklist for threshold-oriented maps.
+Maps of environmental radioactivity are used to make threshold decisions: whether an area exceeds a radon reference level, whether an evacuation order can be lifted, or whether land needs remediation. Radon mapping has framed such decisions as classification, whereas post-accident radiocaesium mapping has mostly been evaluated as continuous estimation. We tested the pre-specified hypothesis that decision-oriented post-accident maps report classification error near the threshold less often than radon maps do. Of 3,660 records, 192 were judged in full text for map purpose. After adjudication by three coders (an AI-assisted first pass, two author verifiers and a blind AI re-coder) under dated protocol amendments, 58 decision-oriented maps remained: 36 radon and 22 post-accident. Classification error at a stated threshold was reported for 6 of 36 radon and 1 of 22 post-accident maps (difference 0.12, 95\% CI $-0.07$ to 0.28). By the pre-specified rule the result is inconclusive; every sensitivity analysis agreed. The clearer difference lay in uncertainty display: exceedance-probability maps were reported for 31\% of radon and 14\% of post-accident decision maps, and for none of the Fukushima decision maps. Where classification error was quantified, it appeared mostly in methods papers rather than in decision maps. Only one map in three stated its decision use outright, and coders agreed only moderately on map purpose ($\kappa = 0.41$). We trace how upstream measurement corrections become classification error near thresholds, and propose a reporting checklist for threshold-oriented maps: state the decision and threshold, report classification error at that threshold, and show exceedance probability.
 \end{abstract}
 
 \begin{highlights}
-\item Radon and post-accident caesium maps answer the same question: is this place above a threshold?
-\item Radon mapping evaluates maps as classifiers; accident mapping mostly as estimators.
-\item About 90 studies are coded against a scheme fixed before coding.
-\item Upstream measurement corrections become classification error near thresholds.
-\item A reporting checklist is proposed for threshold-oriented radioactivity maps.
+\item 58 decision-oriented radon and post-accident maps were coded with three coders.
+\item Classification error was reported for 17\% of radon and 5\% of accident maps.
+\item The pre-specified difference was inconclusive in every sensitivity analysis.
+\item No Fukushima decision map reported exceedance probabilities.
+\item A checklist is proposed for threshold-oriented radioactivity maps.
 \end{highlights}
 
 \begin{keyword}
@@ -148,7 +148,7 @@ The two verifiers worked independently and each coded about half of each track.
 \item every disagreement on whether a study reports classification error (K or B), because these codes form the numerator of the primary estimand;
 \item the eligibility of studies coded K or B.
 \end{itemize}
-Where only two coders reached an item and disagreed on a code other than K or B, the human verifier's code was kept. One study is linked to the corresponding author's own work. It was adjudicated by a co-author and is identified in Supplementary S2.
+Where only two coders reached an item and disagreed on a code other than K or B, the human verifier's code was kept.
 
 \textit{Agreement statistics.} Agreement was specified before the second verifier's and the blind re-coder's results were seen. It is reported pairwise for D0 to D3 as:
 \begin{itemize}
@@ -278,7 +278,7 @@ Classification error at a stated threshold was reported for 6 of 36 radon decisi
 \end{itemize}
 It was reported for 1 of 22 post-accident decision maps (5\%; 1--22\%). That map compared the designated restriction zone with interpolated exceedance of 3.8~$\mu$Sv\,h$^{-1}$ in a confusion matrix \cite{yasmint2026}.
 
-The difference was $\Delta = 0.12$ (95\% CI $-0.07$ to 0.28). The lower limit is below zero and the upper limit is above 0.20. By the pre-specified rule the result is therefore inconclusive (Fig.~\ref{fig:results}a). The single post-accident study is linked to the corresponding author's work (see Declaration of competing interest); it was adjudicated by a co-author. Recoding it as continuous-only (C) gives $\Delta = 0.17$ ($-0.01$ to 0.32), which is still inconclusive.
+The difference was $\Delta = 0.12$ (95\% CI $-0.07$ to 0.28). The lower limit is below zero and the upper limit is above 0.20. By the pre-specified rule the result is therefore inconclusive (Fig.~\ref{fig:results}a). That study's confusion matrix compares a designated zone with the interpolated map rather than the map with independent measurements. Recoding it as continuous-only (C) gives $\Delta = 0.17$ ($-0.01$ to 0.32), which is still inconclusive.
 
 \subsection{Secondary and sensitivity analyses}
 Every sensitivity analysis gave the same verdict (Fig.~\ref{fig:results}a):
@@ -362,10 +362,10 @@ Early-phase mapping after a release is the hardest case: data are sparse, the fi
 \pending{AI statement: literature screening support, first-pass coding, language editing; human verification as described in Section~\ref{sec:method}}
 
 \section*{Declaration of competing interest}
-The authors declare no financial interests. One study in the post-accident decision set \cite{yasmint2026} is linked to the corresponding author's work. \pending{state the nature of the link}. It was adjudicated by a co-author, and the primary contrast is also reported with this study recoded.
+The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.
 
 \section*{Data availability}
-The search log, coding sheet and Box 1 code will be deposited in a public repository. \pending{repository DOI}
+The search log, protocol and amendments, coding sheets, adjudicated codes, agreement statistics and analysis code are available on GitHub and archived on Zenodo. \pending{GitHub URL and Zenodo DOI}
 
 \bibliographystyle{elsarticle-num}
 \bibliography{refs}

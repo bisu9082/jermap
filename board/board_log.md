@@ -844,3 +844,10 @@
 - Written: 5.1 decision maps and agreement (Table 4), 5.2 primary contrast, 5.3 secondary/sensitivity + D4–D6 descriptives, 5.4 where classification error is reported. 10 new references (Crossref-verified DOIs); BibTeX non-ASCII fixed.
 - R1 findings: E2 M D4–D6 descriptives missing (pre-specified, A2) → added; X1 m "always favoured radon" false for other-journals row → "never favoured post-accident maps"; E1 m COI sentence vague → points to new Declaration of competing interest (nature of link pending from PI); fact check vs full texts: #24 = κ + classification matrices, #25 = share correctly classified (fixed); Table 4 re-laid (separate agreement / κ columns).
 - R2 scores: E1 R1 (COI link text pending), E2 A, E3 A, X1 A, X2 R1 (§4 must reflect Chernobyl-only exceedance maps). Accepted.
+
+## 2026-12-07 — PI: no competing interests; data on GitHub + Zenodo (DOI later). Abstract and highlights
+- COI framing removed (Methods, §5, Fig. 2a label, Declaration: no competing interests). The #8 recoding scenario kept as a sensitivity analysis, justified by the zone-vs-map nature of its confusion matrix.
+- Data availability: GitHub + Zenodo (URL/DOI pending).
+- Abstract (≈249 words) and 5 highlights (≤79 characters each).
+- R1: E1 M "pre-registered" overstates (frozen protocol sent to the journal, no registry) → "pre-specified"; E2 m "three coders" must say AI-assisted first pass → fixed; E1 m checklist items in abstract match Table checklist items 1–3 → OK; X1 A; X2 A; E3 m awkward "amendments produced" → rephrased.
+- R2: all A/R1 → accepted.
