@@ -825,3 +825,12 @@
 - Coding: two independent blind AI coders (anonymised IDs; codebook S1 + A4; items ELIG, D1, D2, F1, D3); disagreements to a third blind coder; reported as AI-only (A2: no human verification for this set).
 - Gamma: 21 JER gamma records eligible at abstract (search/gamma_fulltext_list.csv); full texts needed from the team (folder ~/Downloads/jermap_G, g01–g21).
 - Panel scores on plan: E1 A; E2 R1 (state AI-only coding as a limitation in Methods); E3 R1 (pre-specify weighting before results); X1 A after weighting added; X2 R1 (keep CH/FK separate in pooled descriptives).
+
+## 2026-12-07 — Pooled-analysis coding (77 random non-decision) complete
+- Two blind AI coders: ELIG agreement 97% (κ 0.95), D2 96% (κ 0.90, AC1 0.95), D3 92% (weighted κ 0.86), D1 84% (κ 0.83), F1 86% (κ 0.72). 8 disagreements → third blind coder (clarification issued before C3: radon quantities in codebook are examples; radon-in-water-only excluded).
+- Result: 39/77 eligible (R 16, A 23); 38 excluded (no own map / existing map as input / points). One non-decision K/B map (#26, R, B). D3=3 among non-decision: R 5, A 2.
+- Pooled, design-weighted (inverse sampling fraction R 54/35, A 66/42), stratified bootstrap 4000 (seed 20261206):
+  - K/B: R 0.124, A 0.017, Δ 0.107 [0.02, 0.21];
+  - D3=3: R 0.308, A 0.106, Δ 0.203 [0.05, 0.36].
+  - Descriptive secondary analysis; not subject to the primary decision rule.
+- Gamma: awaiting full texts (21).
