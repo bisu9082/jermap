@@ -834,3 +834,8 @@
   - D3=3: R 0.308, A 0.106, Δ 0.203 [0.05, 0.36].
   - Descriptive secondary analysis; not subject to the primary decision rule.
 - Gamma: awaiting full texts (21).
+
+## 2026-12-07 — Fig. 2 (results), rounds 1–3
+- R1 (v1): legends of b/c clipped; x labels of b/c overlapping; count column colliding with panel b; threshold label over primary CI. Scores E2 R2, E3 R2, X1 R1, X2 R1, E1 R1.
+- R2 (v2): horizontal stacked bars, in-bar %, shared legend; remaining: y labels clipped in a, panel titles misplaced, b labels collide with counts. E2 R2 → fixed.
+- R3 (v3): group separators in a; in-bar text 6 pt; "no events" flag; panel letters aligned. Scores: E1 A, E2 R1 (check 6 pt minimum after scaling to 190 mm: figure is 190 mm native → OK), E3 A, X1 A, X2 R1 (keep CH/FK split in text). Accepted.
