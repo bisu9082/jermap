@@ -57,7 +57,6 @@ for s_ in ('top','right'): ax.spines[s_].set_visible(False)
 from matplotlib.lines import Line2D
 leg=[Line2D([],[],marker=mk[k],color=col[k],ls='-',lw=0.9,ms=4,label=l) for k,l in (('P','Primary'),('S','Sensitivity'),('2','Secondary'),('D','Pooled, design-weighted (descriptive)'))]
 fig.legend(handles=leg,loc='lower left',fontsize=6,frameon=False,ncol=4,bbox_to_anchor=(0.01,0.0))
-fig.text(0.005,0.955,'a',fontweight='bold',fontsize=9)
     
 def stack(axx,key,cats,colors,names,title,letter):
     ys=list(range(len(groups)))[::-1]
@@ -80,4 +79,10 @@ bx=fig.add_subplot(gs[0,1]); cx=fig.add_subplot(gs[1,1])
 stack(bx,'D2',['N','C','K','B'],[OI['grey'],OI['sky'],OI['orange'],OI['verm']],['N none','C continuous','K classification','B both'],'Evaluation metric (D2)','b')
 stack(cx,'D3',['0','1','2','3'],['#DDDDDD',OI['sky'],OI['blue'],OI['purple']],['0 none','1 global','2 per-location','3 exceedance prob.'],'Uncertainty display (D3)','c')
 fig.text(0.62,0.045,'† random sample of eligible non-decision maps (unweighted shares)',fontsize=5.6,color='0.3')
+# align panel a: label on the panel-b label line, top just below it, bottom with panel c; widen gap to b/c
+bp=bx.get_position(); cp=cx.get_position(); yb=bp.y0+1.40*bp.height
+ap=ax.get_position(); gap=0.025
+ax.set_position([ap.x0, cp.y0, ap.width-gap, (yb-0.085)-cp.y0])
+fig.text(0.005,yb,'a',fontweight='bold',fontsize=9)
+print('yb',round(yb,3),'a',[round(v,3) for v in ax.get_position().bounds])
 fig.savefig('fig2.pdf'); fig.savefig('fig2.png',dpi=200)
