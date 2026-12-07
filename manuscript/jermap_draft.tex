@@ -236,7 +236,85 @@ Representativeness & Road, flight-line and access bias & Self-selected household
 (a) Difference in proportion between radon and post-accident maps ($\Delta$, radon minus post-accident) with 95\% Newcombe hybrid intervals. Rows: the primary contrast (share of decision-oriented maps reporting classification error, D2 = K or B); sensitivity analyses; secondary analyses; and pooled all-purpose estimates. The pooled estimates combine decision maps with a random sample of eligible non-decision maps, weighted by the inverse sampling fraction, and carry stratified bootstrap intervals. The pooled estimates are descriptive. The shaded region marks $\Delta \geq 0.20$; the hypothesis is supported only if $\Delta \geq 0.20$ and the lower interval limit is above zero. Counts are radon vs post-accident ($x/n$).
 (b, c) Distribution of the evaluation metric (D2) and the uncertainty display (D3) by community and map purpose; numbers inside bars are percentages. $^{\dagger}$Random sample of eligible non-decision maps (unweighted shares).}\label{fig:results}
 \end{figure}
-\pending{Results of coding: counts by community and D0; share with D2 = K or B with 95\% CI; D3, D4, D5, D6 distributions; $\kappa$ per item. Figure: stacked bars by community. No values are reported until coding is complete.}
+\subsection{Decision-oriented maps and coder agreement}
+The primary analysis set comprised 58 decision-oriented maps: 36 radon maps and 22 post-accident maps (Chernobyl 11; Fukushima 11) (Fig.~\ref{fig:prisma}). Authors seldom stated a decision use outright. Only 20 of the 58 maps (34\%; 95\% CI 24--47\%) met clause (i), a stated purpose or use. The other 38 were decision-oriented under clause (ii) alone: the authors said that the map identified a named decision category, often in hedged terms.
+
+Map purpose (D0) proved hard to code reproducibly (Table~\ref{tab:agree}). In the blinded verification sample ($n = 39$), the first pass and the human verifiers agreed on 72\% of studies ($\kappa = 0.41$, 95\% CI 0.12--0.69; AC1 0.46). Agreement across all three coders was fair (Krippendorff's $\alpha = 0.36$). Agreement was higher in the 28 studies whose first-pass codes no verifier had seen ($\kappa = 0.54$; $\alpha = 0.48$). Most disagreements concerned eligibility (whether a study produced a map of its own) and the reading of hedged statements, not the purpose of maps that were clearly in scope.
+
+The evaluation metric (D2) was coded more consistently:
+\begin{itemize}
+\item first pass and human verifiers agreed on 8 of 10 decision maps ($\kappa = 0.67$);
+\item two independent AI coders agreed on 96\% of the 77 non-decision maps in the pooled sample ($\kappa = 0.90$).
+\end{itemize}
+
+\begin{table}[t]
+\centering\small
+\caption{Coder agreement. FP, first pass; H, human verifiers (two authors); AI, blind re-coder; $\kappa$, Cohen's kappa (95\% bootstrap CI); AC1, Gwet's AC1; $\alpha$, Krippendorff's alpha. D0 is coded as decision vs not decision.}\label{tab:agree}
+\resizebox{\textwidth}{!}{\begin{tabular}{@{}l l r c c c@{}}
+\toprule
+Item and set & Pair & $n$ & Agreement, \% (95\% CI) & $\kappa$ (95\% CI) & AC1 \\
+\midrule
+D0, verification sample & FP--H & 39 & 72 (56--83) & 0.41 (0.12--0.69) & 0.46 \\
+ & FP--AI & 39 & 77 (62--87) & 0.42 (0.14--0.70) & 0.63 \\
+ & H--AI & 39 & 69 (54--81) & 0.32 (0.09--0.56) & 0.48 \\
+ & three coders & 39 & -- & Fleiss 0.36; $\alpha$ 0.36 & -- \\
+D0, first-pass codes unseen & FP--H & 28 & 79 (60--90) & 0.54 (0.17--0.85) & 0.60 \\
+ & three coders & 28 & -- & Fleiss 0.47; $\alpha$ 0.48 & -- \\
+D2, decision maps & FP--H & 10 & 80 (49--94) & 0.67 (0.26--1.00) & 0.75 \\
+D2, pooled sample & AI--AI & 77 & 96 (89--99) & 0.90 (0.76--1.00) & 0.95 \\
+Eligibility, pooled sample & AI--AI & 77 & 97 (91--99) & 0.95 (0.87--1.00) & 0.95 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\subsection{Primary contrast}
+Classification error at a stated threshold was reported for 6 of 36 radon decision maps (17\%; 95\% CI 8--32\%):
+\begin{itemize}
+\item optimised binary classification for radon-prone areas \cite{bossew2014rpa,bossew2015rpa};
+\item geology-based radon potential evaluated with class-wise $\kappa$ and classification matrices \cite{watson2017};
+\item airborne-gamma radon potential evaluated by the share of areas correctly classified \cite{smethurst2017};
+\item a hit rate at the reference level \cite{sainz2017};
+\item a local misclassification probability for geogenic radon potential classes \cite{szabo2014}.
+\end{itemize}
+It was reported for 1 of 22 post-accident decision maps (5\%; 1--22\%). That map compared the designated restriction zone with interpolated exceedance of 3.8~$\mu$Sv\,h$^{-1}$ in a confusion matrix \cite{yasmint2026}.
+
+The difference was $\Delta = 0.12$ (95\% CI $-0.07$ to 0.28). The lower limit is below zero and the upper limit is above 0.20. By the pre-specified rule the result is therefore inconclusive (Fig.~\ref{fig:results}a). The single post-accident study is linked to the corresponding author's work (see Declaration of competing interest); it was adjudicated by a co-author. Recoding it as continuous-only (C) gives $\Delta = 0.17$ ($-0.01$ to 0.32), which is still inconclusive.
+
+\subsection{Secondary and sensitivity analyses}
+Every sensitivity analysis gave the same verdict (Fig.~\ref{fig:results}a):
+\begin{itemize}
+\item strict D0 rule (clause i only): $\Delta = 0.18$ ($-0.15$ to 0.48);
+\item this journal only: $\Delta = 0.05$ ($-0.34$ to 0.25);
+\item false-negative scenario for missed post-accident maps in other journals: $\Delta = 0.12$ ($-0.02$ to 0.28) at the point estimate of the false-negative rate and $\Delta = 0.12$ (0.01 to 0.27) at its upper limit.
+\end{itemize}
+Point estimates ranged from 0.00 to 0.18 and never favoured post-accident maps. None reached the 0.20 threshold with a lower limit above zero.
+
+The clearest difference lay in how uncertainty was displayed, not in classification error:
+\begin{itemize}
+\item exceedance-probability maps (D3 = 3) were reported for 11 of 36 radon decision maps (31\%) and 3 of 22 post-accident decision maps (14\%), $\Delta = 0.17$ ($-0.06$ to 0.36);
+\item all three post-accident exceedance-probability maps concerned Chernobyl; none of the 11 Fukushima decision maps reported one;
+\item a numerical threshold applied to the map's classes (D1 = 2) was stated for 27 of 36 radon maps (75\%) and 10 of 22 post-accident maps (45\%).
+\end{itemize}
+Fukushima decision maps were instead dominated by continuous validation: 9 of 11 reported continuous metrics only (Fig.~\ref{fig:results}b, c).
+
+The pooled analysis included non-decision maps, design-weighted. It showed the same pattern: classification error was reported for 12\% of radon maps and 2\% of post-accident maps ($\Delta = 0.11$; bootstrap 95\% CI 0.02--0.21). Exceedance-probability maps were reported for 31\% and 11\% ($\Delta = 0.20$; 0.05--0.36). These pooled estimates are descriptive and are not subject to the decision rule. Of the 77 sampled non-decision records, 38 did not produce a map of their own on full-text reading; Supplementary Table S3 lists them.
+
+The pre-2011 and Chernobyl-versus-Fukushima comparisons had too few events to estimate a difference. No decision map published before 2011 reported classification error. The one post-accident classification-error report came from Fukushima.
+
+Validation design, upstream corrections and sampling (items D4--D6) were coded once and are unverified descriptive data (amendment A2). They were available for 27 radon and 20 post-accident decision maps.
+\begin{itemize}
+\item \textit{Validation (D4).} No validation was reported for 16 of the 27 radon maps and 9 of the 20 post-accident maps. Independent data were the most common design in post-accident maps (8 of 20), against 3 of 27 radon maps. Spatial cross-validation was reported for one map in each community.
+\item \textit{Upstream corrections (D5).} At least one correction layer was applied in 11 of 20 post-accident maps and 9 of 27 radon maps. Propagating its uncertainty into the map was reported once, in a post-accident map, and never in a radon map.
+\item \textit{Sampling (D6).} No map in either community used boundary-oriented or adaptive sampling.
+\end{itemize}
+
+\subsection{Where classification error is reported}
+Classification error was quantified more often outside decision maps than inside them. Two radon studies quantified the probability of misclassifying areas, but neither produced a map of its own:
+\begin{itemize}
+\item a study of misclassification as a function of the number of measurements \cite{friedmann2017};
+\item a point-based verification of a multi-criteria tool \cite{nowak2026}.
+\end{itemize}
+On the post-accident side, the only quantification outside a decision map was a methods study of airborne flight-line spacing \cite{flightline2020}. It quantified classification error at a statistical threshold and showed how it grows with line spacing, but stated no decision use. A third radon study reported ordinal class success rates for a geogenic radon map that its authors did not present as a decision map \cite{kropat2017}. In both communities, then, the quantitative treatment of classification error sits mainly in methods papers, and least of all in post-accident decision maps.
 
 \subsection*{Box 1. Does the ranking of mapping methods change with the criterion?}
 Public Fukushima survey data will be mapped with several interpolators. Each map will be evaluated by $R^2$ under spatially blocked cross-validation, and by misclassification at the 0.23 and 3.8~$\mu$Sv\,h$^{-1}$ thresholds. The question is whether the ranking of methods changes. Validation will follow design-based principles where possible \cite{brus2011,wadoux2021}. \pending{Box results}
@@ -282,6 +360,9 @@ Early-phase mapping after a release is the hardest case: data are sparse, the fi
 
 \section*{Declaration of generative AI and AI-assisted technologies in the manuscript preparation process}
 \pending{AI statement: literature screening support, first-pass coding, language editing; human verification as described in Section~\ref{sec:method}}
+
+\section*{Declaration of competing interest}
+The authors declare no financial interests. One study in the post-accident decision set \cite{yasmint2026} is linked to the corresponding author's work. \pending{state the nature of the link}. It was adjudicated by a co-author, and the primary contrast is also reported with this study recoded.
 
 \section*{Data availability}
 The search log, coding sheet and Box 1 code will be deposited in a public repository. \pending{repository DOI}

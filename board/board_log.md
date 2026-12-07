@@ -839,3 +839,8 @@
 - R1 (v1): legends of b/c clipped; x labels of b/c overlapping; count column colliding with panel b; threshold label over primary CI. Scores E2 R2, E3 R2, X1 R1, X2 R1, E1 R1.
 - R2 (v2): horizontal stacked bars, in-bar %, shared legend; remaining: y labels clipped in a, panel titles misplaced, b labels collide with counts. E2 R2 → fixed.
 - R3 (v3): group separators in a; in-bar text 6 pt; "no events" flag; panel letters aligned. Scores: E1 A, E2 R1 (check 6 pt minimum after scaling to 190 mm: figure is 190 mm native → OK), E3 A, X1 A, X2 R1 (keep CH/FK split in text). Accepted.
+
+## 2026-12-07 — §5 Results text, rounds 1–2
+- Written: 5.1 decision maps and agreement (Table 4), 5.2 primary contrast, 5.3 secondary/sensitivity + D4–D6 descriptives, 5.4 where classification error is reported. 10 new references (Crossref-verified DOIs); BibTeX non-ASCII fixed.
+- R1 findings: E2 M D4–D6 descriptives missing (pre-specified, A2) → added; X1 m "always favoured radon" false for other-journals row → "never favoured post-accident maps"; E1 m COI sentence vague → points to new Declaration of competing interest (nature of link pending from PI); fact check vs full texts: #24 = κ + classification matrices, #25 = share correctly classified (fixed); Table 4 re-laid (separate agreement / κ columns).
+- R2 scores: E1 R1 (COI link text pending), E2 A, E3 A, X1 A, X2 R1 (§4 must reflect Chernobyl-only exceedance maps). Accepted.
