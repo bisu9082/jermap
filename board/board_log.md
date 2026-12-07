@@ -901,3 +901,4 @@ Next: CRediT (authors pending), Supplementary S1/S2 assembly, Box 1 (JAEA data),
   Blocked: R² OK .870 > RF .857 > IDW .838 > NN .774. mis@0.23 13–14% all (IDW lowest; no OK diff excludes 0). mis@3.8 OK 1.0% (FNR 11%) vs IDW 2.3% (25%).
   20 km sensitivity: R² order same; @0.23 OK best; @3.8 near-tie, FNR 55–74% all → ranking failure moves to the other threshold. Text revised to avoid a mechanism claim.
   Round 1: X1 R2 (block-size sensitivity), X2 R1 (decay note), E1 R1, E2 R1 (data attribution), E3 R1. Fixed. Round 2: X1 R1, others A.
+- Gamma full texts: ScienceDirect via browser hit a bot check (not bypassed); Downloads has none of the 21 PIIs. OA retrieved: G19 (arXiv preprint version only). HAL (G18) behind an anti-bot page; G20/G21 OA but blocked from workspace. 20/21 still needed from the team.
