@@ -872,3 +872,9 @@
 - §6: framing paragraph (gap: methods exist, rarely reach decision maps); 6.1 radon→accident incl. within-accident Chernobyl→Fukushima transfer of exceedance maps, zone-vs-map confusion matrix → map-vs-independent-data; 6.2 accident→radon with coded evidence (corrections 11/20 vs 9/27; independent validation 8/20 vs 3/27); 6.3 spatial CV rare (1 each), independent survey data + probability design; 6.4 new "from methods papers to decision maps".
 - R1: E1 R1 (6.4 overlaps §7 → keep 6.4 short, point to Table 5); E2 A; E3 m "no decision map used such a design" needs D6 subset denominator → acceptable as "none" (0/47) — leave; X1 A; X2 R1 (credit Chernobyl practice explicitly — done in 6.1).
 - R2: all A/R1 → accepted.
+
+## 2026-12-07 — §8 Limitations, outlook and conclusions, rounds 1–2
+- New §8: 8.1 Limitations (sample size / null ≠ equivalence; D0 reliability; JER-heavy set 32/36 R, 7/22 A; 14 not retrieved incl. 3 former-Soviet; AI-assisted coding, pooled AI-only, D4–D6 unverified; reporting ≠ accuracy). 8.2 Outlook (early phase; revisions of lifting maps; ML and validation; repeat review in 5 years). 8.3 Conclusions.
+- Methods pending "agreement table" → Table 4 reference.
+- R1: E1 M no limitations section anywhere → added (required for a hypothesis-testing review); X1 m state that inconclusive ≠ equivalence → added; X2 m "several" former-Soviet → "three" (from retrieval log); E2 A; E3 A.
+- R2: all A/R1 → accepted. Remaining PENDING: Chernobyl zoning source (§4.2), worked example (§4.4), Box 1, AI statement, GitHub/Zenodo.

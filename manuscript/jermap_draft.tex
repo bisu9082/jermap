@@ -160,7 +160,7 @@ Where only two coders reached an item and disagreed on a code other than K or B,
 \end{itemize}
 Across the three coders it is reported as Fleiss' $\kappa$ and Krippendorff's $\alpha$. Agreement between the first pass and the human verifiers is computed against the original codebook, before adjudication.
 
-In three Track A studies the first-pass codes were visible to a verifier through the Track B sheet. Agreement is reported with and without these three studies. \pending{agreement table}
+In three Track A studies the first-pass codes were visible to a verifier through the Track B sheet. Agreement is reported with and without these three studies. Agreement is reported in Table~\ref{tab:agree}.
 
 \subsection{Protocol amendments}
 Four dated amendments were made after the protocol was frozen. Each was approved by the corresponding author and committed to the project repository before the results it could affect were computed (Table~\ref{tab:amend}). Amendment A4 was approved after the first verifier's results were available. To guard against outcome-driven choices, the primary contrast is also reported under the strict D0 rule (clause i only), and agreement is reported against the original codebook.
@@ -404,9 +404,29 @@ The checklist is meant for both communities. Radon decision maps meet items 1 an
 \end{table}
 
 %==================================================================
-\section{Outlook}\label{sec:outlook}
+\section{Limitations, outlook and conclusions}\label{sec:outlook}
 %==================================================================
-Early-phase mapping after a release is the hardest case: data are sparse, the field changes quickly, and communications may be disrupted \cite{kang2026pne,kim2026jer}. Decisions on lifting protective measures continue for years after an accident \cite{sakuma2024,tomioka2020}. Machine-learning predictors are entering both communities \cite{petermann2020,petermann2024ehp}. They make the choice of validation design more, not less, important \cite{ploton2020,meyer2021}. \pending{concluding paragraph after results}
+\subsection{Limitations}
+\begin{itemize}
+\item \textit{Sample size.} The primary contrast rests on 58 maps, so its interval is wide. An inconclusive result is not evidence that the two communities report alike. It shows that a difference of the pre-specified size cannot be confirmed or excluded with the decision maps that exist.
+\item \textit{Reliability of map purpose.} Map purpose was hard to code reproducibly ($\kappa = 0.41$), and most decision maps qualified only through hedged statements. We addressed this with three-coder adjudication and a strict-rule sensitivity analysis. The difficulty itself is a finding about how decision use is reported.
+\item \textit{Source of the sample.} The decision set draws heavily on this journal: 32 of 36 radon maps and 7 of 22 post-accident maps. Post-accident maps from other journals were reached by seeded triage, and an audit estimated how many were missed.
+\item \textit{Missing full texts.} Fourteen full texts could not be retrieved, eleven of them post-accident, three of these from former-Soviet hydrometeorological journals. The Chernobyl subgroup may therefore be under-represented.
+\item \textit{AI-assisted coding.} The first pass and one of three coders were AI-assisted. Humans verified a random 20\% and adjudicated the classification-error codes. The pooled sample was coded by AI only, and validation design, corrections and sampling (D4--D6) were not verified.
+\item \textit{Reporting, not accuracy.} The review codes what was reported, not how accurate the maps are. A map that does not report classification error may still classify well. Its users cannot tell.
+\end{itemize}
+
+\subsection{Outlook}
+Early-phase mapping after a release is the hardest case. Data are sparse, the field changes quickly, and communications may be disrupted \cite{kang2026pne,kim2026jer}. Decisions on lifting protective measures continue for years after an accident \cite{sakuma2024,tomioka2020}, so the maps that support them are revised many times. Each revision is an opportunity to report misclassification at the threshold that matters for that decision.
+
+Machine-learning predictors are entering both communities \cite{petermann2020,petermann2024ehp}. They make the choice of validation design more important, not less \cite{ploton2020,meyer2021}. A predictor with a high $R^2$ can still misclassify the areas nearest the threshold.
+
+The checklist in Table~\ref{tab:checklist} is short enough to be applied by authors and reviewers. A repeat of this review in five years, using the same coding scheme, would show whether reporting has changed.
+
+\subsection{Conclusions}
+Radon and post-accident contamination maps answer the same question at each location: is this place above the threshold that triggers an action? In the maps used for such decisions, classification error at the threshold was rarely reported in either community. The pre-specified difference between the communities was inconclusive.
+
+What separates the communities more clearly is the display of exceedance probability, which radon maps and Chernobyl maps provide and Fukushima decision maps do not. The tools to report classification error already exist in the methods literature of both communities. The task now is to bring them into the maps on which decisions are made.
 
 \section*{Declaration of generative AI and AI-assisted technologies in the manuscript preparation process}
 \pending{AI statement: literature screening support, first-pass coding, language editing; human verification as described in Section~\ref{sec:method}}
