@@ -3,44 +3,44 @@ Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
 The top-level auxiliary file: jermap_draft.aux
 The style file: elsarticle-num.bst
 Database file #1: refs.bib
-You've used 88 entries,
+You've used 89 entries,
             2952 wiz_defined-function locations,
-            1231 strings with 28961 characters,
-and the built_in function-call counts, 30913 in all, are:
-= -- 2902
-> -- 1525
+            1236 strings with 29482 characters,
+and the built_in function-call counts, 31402 in all, are:
+= -- 2938
+> -- 1571
 < -- 1
-+ -- 567
-- -- 479
-* -- 2751
-:= -- 4510
-add.period$ -- 176
-call.type$ -- 88
-change.case$ -- 88
++ -- 583
+- -- 494
+* -- 2803
+:= -- 4591
+add.period$ -- 178
+call.type$ -- 89
+change.case$ -- 89
 chr.to.int$ -- 0
-cite$ -- 88
-duplicate$ -- 709
-empty$ -- 2941
-format.name$ -- 560
-if$ -- 7532
+cite$ -- 89
+duplicate$ -- 717
+empty$ -- 2975
+format.name$ -- 576
+if$ -- 7639
 int.to.chr$ -- 0
-int.to.str$ -- 88
-missing$ -- 87
-newline$ -- 360
-num.names$ -- 88
-pop$ -- 360
+int.to.str$ -- 89
+missing$ -- 88
+newline$ -- 364
+num.names$ -- 89
+pop$ -- 364
 preamble$ -- 1
 purify$ -- 0
 quote$ -- 0
-skip$ -- 1775
+skip$ -- 1795
 stack$ -- 0
-substring$ -- 1772
-swap$ -- 272
+substring$ -- 1797
+swap$ -- 275
 text.length$ -- 1
 text.prefix$ -- 0
 top$ -- 0
 type$ -- 0
 warning$ -- 0
-while$ -- 214
-width$ -- 90
-write$ -- 888
+while$ -- 217
+width$ -- 91
+write$ -- 898

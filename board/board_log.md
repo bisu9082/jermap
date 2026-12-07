@@ -893,3 +893,11 @@ Next: Box 1 (needs JAEA data), minor fixes (§2.4 AI-only pooled set, Table S3, 
 - §2.4 "Pooled sample" paragraph (2 AI coders + C3, two clarifications, no human verification). Table 1 caption states D0–D3 verified / D4–D6 descriptive.
 Round 1: E1 R1, E2 R1, E3 R1 (order S3 by reason category), X1 A, X2 R2 ("77 maps" → records). Fixed. Round 2: all A. Accepted.
 Next: CRediT (authors pending), Supplementary S1/S2 assembly, Box 1 (JAEA data), gamma coding (21 PDFs).
+
+## 2026-12-07 — Supplementary S1/S2 assembly, CRediT draft, Box 1
+- supplementary.pdf: S1 frozen codebook (pdfpages, unchanged), S1A amendments A1–A4 (pandoc from protocol/*.md), S2 search/screening/sampling (sources, strings, identification, pre-screen validation, streams), S3. Panel: E2 R1 (TOC), all A after fixes.
+- CRediT draft in manuscript (pending author confirmation).
+- Box 1: NRA emdb item 96 FY2011 (June–July 2011, n=2181, 1 m). NN/IDW/OK/RF; random vs 10 km blocked 5-fold; block bootstrap 2000.
+  Blocked: R² OK .870 > RF .857 > IDW .838 > NN .774. mis@0.23 13–14% all (IDW lowest; no OK diff excludes 0). mis@3.8 OK 1.0% (FNR 11%) vs IDW 2.3% (25%).
+  20 km sensitivity: R² order same; @0.23 OK best; @3.8 near-tie, FNR 55–74% all → ranking failure moves to the other threshold. Text revised to avoid a mechanism claim.
+  Round 1: X1 R2 (block-size sensitivity), X2 R1 (decay note), E1 R1, E2 R1 (data attribution), E3 R1. Fixed. Round 2: X1 R1, others A.
