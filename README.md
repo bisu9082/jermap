@@ -1,5 +1,7 @@
 # jermap
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25009468.svg)](https://doi.org/10.5281/zenodo.25009468)
+
 Research compendium for the review
 
 **Estimation or classification? What post-accident contamination mapping can learn from radon priority-area delineation**
@@ -23,4 +25,4 @@ cd search && python3 secondary_analyses.py && python3 pooled_analysis.py && pyth
 cd ../box1 && python3 box1_analysis.py && python3 box1_bootstrap.py && python3 box1_fig.py
 ```
 
-Licence: CC BY 4.0 for data and documentation; MIT for code (see `LICENSE`). Cite via `CITATION.cff` or the Zenodo DOI.
+Licence: CC BY 4.0 for data and documentation; MIT for code (see `LICENSE`). Cite as: Shin, M., Lee, J., Kang, K. (2026). jermap v1.0.0. Zenodo. https://doi.org/10.5281/zenodo.25009468

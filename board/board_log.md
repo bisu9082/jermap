@@ -940,3 +940,10 @@ Rounds: v1 X (axes hidden behind panel boxes, headings overflow) → v2 R2 (text
 Cover letter (submission/cover_letter.tex): hypothesis-testing review per JER article-type text, findings, JER relevance (32/36 radon maps from JER), double-anonymized files, Option C data, AI declaration, PRISMA, no competing interests, no specific funding (confirmed by Ku 2026-12-09).
 Panel: E1 A, E2 R1 (2 pages acceptable), E3 A, X1 A, X2 A.
 Next: item 5 freeze → GitHub release → Zenodo DOI (Ku) → final full read.
+
+## 2026-12-09 — Item 5: release, DOI, final read
+- GitHub release v1.0.0 (by Ku); Zenodo version DOI 10.5281/zenodo.25009468, concept DOI 10.5281/zenodo.25009467; metadata verified via Zenodo API (3 creators, CC BY 4.0, v1.0.0).
+- DOI inserted: full-version data statement, title page, CITATION.cff, README badge. Anonymized manuscript keeps "link withheld".
+- Final checks: 0 pending markers, 0 undefined refs, 0 overfull boxes (emergencystretch); abstract numbers cross-checked against body; supplementary cross-references S1–S4 present.
+- Panel final read: E1 A, E2 A (package complete for EM upload), E3 A, X1 A, X2 A. Ready to submit.
+- Co-author package: jermap_submission_v1.0.0.zip (full + anonymized PDFs, title page, highlights, GA tif/pdf/png, Figures 1–3, supplement, cover letter, standalone LaTeX source).

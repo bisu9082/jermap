@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use these materials, please cite them as below."
 title: "jermap: data, protocol and code for the review 'Estimation or classification? What post-accident contamination mapping can learn from radon priority-area delineation'"
 version: 1.0.0
+doi: 10.5281/zenodo.25009468
 date-released: 2026-12-09
 license: CC-BY-4.0
 authors:
