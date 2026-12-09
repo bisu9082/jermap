@@ -19,3 +19,4 @@
 \contentsline {subsubsection}{7. Agreement statistics (pre-specified before verifier 2 and blind recode results)}{7}{section*.20}%
 \contentsline {section}{S2. Search strategy, screening and sampling}{9}{section*.21}%
 \contentsline {section}{Table S3. Ineligible records in the pooled non-decision sample}{11}{section*.27}%
+\contentsline {section}{Table S4. PRISMA 2020 checklist}{14}{section*.28}%

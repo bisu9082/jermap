@@ -9,6 +9,8 @@ open('supplementary.tex','w').write(tex)
 # amendments A1-A4: markdown -> LaTeX (names romanised)
 import subprocess
 for a in ('A1','A2','A3','A4'):
-    md=open(f'../protocol/amendment_{a}.md',encoding='utf-8').read().replace('신명식, 이지희','M. Shin and J. Lee')
+    md=open(f'../protocol/amendment_{a}.md',encoding='utf-8').read().replace('신명식, 이지희','two co-authors')
+    import re as _re
+    md=_re.sub(r'(approved|Approved) by Ku Kang',r'\1 by the corresponding author',md).replace('Ku Kang','the corresponding author').replace('(M. Shin and J. Lee)','').replace('M. Shin and J. Lee','two co-authors')
     out=subprocess.run(['pandoc','-f','markdown','-t','latex','--shift-heading-level-by=1'],input=md,capture_output=True,text=True).stdout
     open(f'supp/amendment_{a}.tex','w').write(out)

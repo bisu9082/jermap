@@ -926,3 +926,10 @@ Next: item 2 reference expansion.
 - Placement: intro (ICRP 126/146, lifting orders, early RPA lognormal), §3 (national/European maps, geostat alternatives, verification of RPAs), §4.1–4.4 (Fukushima survey/trend, Chernobyl datasets, remediation, conversion coefficients, error propagation), §6 (contaminated-land exceedance/misclassification, accuracy assessment, spatial CV, adaptive sampling, design-based), Outlook.
 Round 1: E3 R2 — three claim–citation mismatches (Kemski/Miles "moved from" overgeneralised; Facchinelli not geostatistical; Næsset is weighted κ, not moving away from κ) → fixed. X1 R1, X2 A, E1 A, E2 R1 (bibtex & escaping, Heuvelink as @book) → fixed.
 Round 2: all A/R1. Accepted.
+
+## 2026-12-09 — Item 3: JER guide compliance + PRISMA checklist (S4)
+Guide read via Chrome (ScienceDirect). Requirements found: double-anonymized review (separate title page; anonymized manuscript/supplement), abstract ≤250, 1–7 keywords, highlights 3–5 ≤85 chars as separate file, graphical abstract encouraged (≥1328 px wide, readable at 13 cm), Harvard author–year references, Research data Option C (deposit + link at submission), funding statement required, CRediT, AI declaration, figures as separate files, LaTeX source + PDF.
+Changes: elsarticle-harv (bst from CTAN) + \citep; ICRP as corporate author; all-caps author names fixed; anonymized/full builds via \ifanon (jermap_draft.pdf anonymized, jermap_full.pdf for co-authors); supplement anonymized (amendment approvals → "the corresponding author"); submission/ title_page, highlights, Figure_1–3; S4 PRISMA 2020 checklist + Page et al. 2021 cited (151 refs); §2.2 search sources corrected (OpenAlex + Scopus; Crossref was not a search source).
+Round 1: E2 R2 (anonymization of supplement; separate files) → fixed; E1 R1 (search-source inconsistency MT vs S2) → fixed; X1 A; X2 A; E3 R1 (funding statement is a default — must be confirmed by authors).
+Round 2: E1 A, E2 R1 (funding confirmation + data link pending), E3 R1, X1 A, X2 A. Accepted.
+Next: item 4 graphical abstract + cover letter.

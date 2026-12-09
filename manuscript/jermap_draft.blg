@@ -1,46 +1,47 @@
 This is BibTeX, Version 0.99d (TeX Live 2023/Debian)
 Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
 The top-level auxiliary file: jermap_draft.aux
-The style file: elsarticle-num.bst
+The style file: elsarticle-harv.bst
 Database file #1: refs.bib
-You've used 150 entries,
-            2952 wiz_defined-function locations,
-            1600 strings with 43070 characters,
-and the built_in function-call counts, 51701 in all, are:
-= -- 4990
-> -- 2313
-< -- 1
-+ -- 871
-- -- 721
-* -- 4618
-:= -- 7396
-add.period$ -- 300
-call.type$ -- 150
-change.case$ -- 149
-chr.to.int$ -- 0
-cite$ -- 150
-duplicate$ -- 1195
-empty$ -- 5045
-format.name$ -- 854
-if$ -- 12675
-int.to.chr$ -- 0
-int.to.str$ -- 150
-missing$ -- 150
-newline$ -- 608
-num.names$ -- 150
-pop$ -- 612
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+You've used 151 entries,
+            2990 wiz_defined-function locations,
+            1565 strings with 43454 characters,
+and the built_in function-call counts, 119880 in all, are:
+= -- 8716
+> -- 6142
+< -- 39
++ -- 2353
+- -- 2190
+* -- 14515
+:= -- 17528
+add.period$ -- 598
+call.type$ -- 151
+change.case$ -- 1484
+chr.to.int$ -- 145
+cite$ -- 151
+duplicate$ -- 8196
+empty$ -- 7835
+format.name$ -- 2643
+if$ -- 21710
+int.to.chr$ -- 7
+int.to.str$ -- 1
+missing$ -- 1774
+newline$ -- 915
+num.names$ -- 604
+pop$ -- 2682
 preamble$ -- 1
-purify$ -- 0
+purify$ -- 1334
 quote$ -- 0
-skip$ -- 3011
+skip$ -- 2138
 stack$ -- 0
-substring$ -- 3093
-swap$ -- 457
+substring$ -- 4769
+swap$ -- 6800
 text.length$ -- 1
 text.prefix$ -- 0
 top$ -- 0
-type$ -- 0
+type$ -- 1356
 warning$ -- 0
-while$ -- 380
-width$ -- 153
-write$ -- 1507
+while$ -- 684
+width$ -- 0
+write$ -- 2418
