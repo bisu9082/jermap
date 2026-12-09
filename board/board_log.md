@@ -933,3 +933,10 @@ Changes: elsarticle-harv (bst from CTAN) + \citep; ICRP as corporate author; all
 Round 1: E2 R2 (anonymization of supplement; separate files) → fixed; E1 R1 (search-source inconsistency MT vs S2) → fixed; X1 A; X2 A; E3 R1 (funding statement is a default — must be confirmed by authors).
 Round 2: E1 A, E2 R1 (funding confirmation + data link pending), E3 R1, X1 A, X2 A. Accepted.
 Next: item 4 graphical abstract + cover letter.
+
+## 2026-12-09 — Item 4: graphical abstract + cover letter
+GA (figs/graphical_abstract.py → .pdf/.png/.tif, 17×9 cm, 2008 px wide; checked at 13 cm): 4 panels — schematic threshold/wrong-class zone; what decision maps report (K/B and exceedance probability with Wilson CIs, Δ and verdict); Box 1 misclassification vs measured/threshold; 5-item checklist. All numbers read from repository files.
+Rounds: v1 X (axes hidden behind panel boxes, headings overflow) → v2 R2 (text overflow p2/p4) → v3 R2 (Δ text collides with x-label) → v4 R1 (note overlaps curves) → v5 X1 R2 (CI method must match MT: Wilson, not Clopper–Pearson), X2 R1 ("near" undefined → "within 2×"), E1 R1 (unit on Box axis) → v6: all A/R1.
+Cover letter (submission/cover_letter.tex): hypothesis-testing review per JER article-type text, findings, JER relevance (32/36 radon maps from JER), double-anonymized files, Option C data, AI declaration, PRISMA, no competing interests, no specific funding (confirmed by Ku 2026-12-09).
+Panel: E1 A, E2 R1 (2 pages acceptable), E3 A, X1 A, X2 A.
+Next: item 5 freeze → GitHub release → Zenodo DOI (Ku) → final full read.
