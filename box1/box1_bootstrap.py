@@ -27,3 +27,20 @@ for k, best in (('R2', max), ('mis_0.23', min), ('mis_3.8', min)):
     out[f'pfirst|{k}'] = {m: round(win.count(m) / B, 3) for m in M}
 json.dump(out, open('box1_bootstrap.json', 'w'), indent=1)
 for k, v in out.items(): print(k, v)
+
+# near-threshold misclassification (within a factor of 2), block bootstrap CI
+near = {}
+for t in (0.23, 3.8):
+    lt = np.log10(t)
+    for m in M:
+        vals = []
+        rng2 = np.random.default_rng(20261209)
+        for _ in range(B):
+            idx = np.concatenate([groups[i] for i in rng2.integers(0, len(groups), len(groups))])
+            zt, zp = z[idx], pr[m][idx]; nr = np.abs(zt - lt) <= np.log10(2)
+            vals.append(((zt[nr] >= lt) != (zp[nr] >= lt)).mean())
+        nr = np.abs(z - lt) <= np.log10(2)
+        est = ((z[nr] >= lt) != (pr[m][nr] >= lt)).mean()
+        near[f'{t}|{m}'] = [round(float(est), 3)] + [round(float(np.percentile(vals, q)), 3) for q in (2.5, 97.5)]
+json.dump(near, open('box1_near_ci.json', 'w'), indent=1)
+print(near)

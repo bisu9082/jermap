@@ -913,3 +913,9 @@ Next: CRediT (authors pending), Supplementary S1/S2 assembly, Box 1 (JAEA data),
 - PI-level splits delegated by Ku to the panel (2026-12-07 23:13):
   - g13 D0: dose (X1 A, X2 A, E3 R1 "method comparison is secondary aim per 'In addition'"; E1/E2 A). Basis: stated aim = spatial risk distribution of AGDR; codebook "main purpose".
   - g03 F1: N (whole-map height comparison + ratio map, no contour/boundary comparison). Eligibility kept (codebook wording: ambient gamma dose-rate map qualifies); X2 flagged anthropogenic legacy site → text sentence with leave-one-out share (C 6/18).
+
+## 2026-12-09 — Item 1: consistency bundle
+Edits: abstract rewritten (234 words; Box 1 + gamma), highlights (≤83 chars), conclusions (gamma + Box 1), limitations (single 2011 demo dataset), §4.4↔Box 1 cross-ref, Box 1 near-threshold CIs (box1_near_ci.json; also corrected "10–19%" → "12–19%" at 3.8), Table 4 gamma AI–AI rows (agreement_gamma.py; D3 quadratic-weighted), CRediT pending removed (co-authors: no comments).
+Round 1: X1 R2 — "best-R² interpolator was not the best classifier" overstates (at 0.23 no pairwise difference excluded 0; at 20 km 3.8 a tie) → reworded to "higher R² brought no detectable reduction in misclassification at 0.23"; highlight scoped to 0.23. E1 R1, E2 A, E3 A, X2 A.
+Round 2: all A/R1 (X1 R1: keep the CI wording). Accepted.
+Next: item 2 reference expansion.
