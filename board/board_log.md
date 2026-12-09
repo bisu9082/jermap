@@ -919,3 +919,10 @@ Edits: abstract rewritten (234 words; Box 1 + gamma), highlights (≤83 chars), 
 Round 1: X1 R2 — "best-R² interpolator was not the best classifier" overstates (at 0.23 no pairwise difference excluded 0; at 20 km 3.8 a tie) → reworded to "higher R² brought no detectable reduction in misclassification at 0.23"; highlight scoped to 0.23. E1 R1, E2 A, E3 A, X2 A.
 Round 2: all A/R1 (X1 R1: keep the CI wording). Accepted.
 Next: item 2 reference expansion.
+
+## 2026-12-09 — Item 2: reference expansion (89 → 150)
+- 61 new references, every DOI resolved via Crossref (title/author checked); memory-recalled DOIs that resolved to unrelated papers were discarded. Duplicates checked by DOI and title.
+- Own work: added You et al. 2027 NET (EPD high-dose-rate correction) in §4.4; existing 6 own papers kept across §3–§6/Outlook (bae2025jer, choi2027ane, kang2026pne, kim2026jer, you2026rpc, you2027ari). Not added: dosimeter-assignment (personal dosimetry, off-topic), shielding/ARI/butyl rubber (unrelated).
+- Placement: intro (ICRP 126/146, lifting orders, early RPA lognormal), §3 (national/European maps, geostat alternatives, verification of RPAs), §4.1–4.4 (Fukushima survey/trend, Chernobyl datasets, remediation, conversion coefficients, error propagation), §6 (contaminated-land exceedance/misclassification, accuracy assessment, spatial CV, adaptive sampling, design-based), Outlook.
+Round 1: E3 R2 — three claim–citation mismatches (Kemski/Miles "moved from" overgeneralised; Facchinelli not geostatistical; Næsset is weighted κ, not moving away from κ) → fixed. X1 R1, X2 A, E1 A, E2 R1 (bibtex & escaping, Heuvelink as @book) → fixed.
+Round 2: all A/R1. Accepted.

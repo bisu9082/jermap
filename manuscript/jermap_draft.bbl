@@ -1,9 +1,17 @@
-\begin{thebibliography}{10}
+\begin{thebibliography}{100}
 \expandafter\ifx\csname url\endcsname\relax
   \def\url#1{\texttt{#1}}\fi
 \expandafter\ifx\csname urlprefix\endcsname\relax\def\urlprefix{URL }\fi
 \expandafter\ifx\csname href\endcsname\relax
   \def\href#1#2{#2} \def\path#1{#1}\fi
+
+\bibitem{icrp126}
+J.-F. Lecomte, S.~Solomon, J.~Takala, T.~Jung, P.~Strand, C.~Murith,
+  S.~Kiselev, W.~Zhuo, F.~Shannoun, A.~Janssens, {ICRP Publication 126:
+  Radiological Protection against Radon Exposure}, Annals of the ICRP 43~(3)
+  (2014) 5--73.
+\newblock \href {https://doi.org/10.1177/0146645314542212}
+  {\path{doi:10.1177/0146645314542212}}.
 
 \bibitem{bossew2018}
 P.~Bossew, {Radon priority areas - definition, estimation and uncertainty},
@@ -17,6 +25,14 @@ M.~B. Hughes, J.~Elío, Q.~G. Crowley, {A user’s guide to radon priority
   (2022).
 \newblock \href {https://doi.org/10.35815/radon.v3.7586}
   {\path{doi:10.35815/radon.v3.7586}}.
+
+\bibitem{icrp146}
+M.~Kai, T.~Homma, J.~Lochard, T.~Schneider, J.~Lecomte, A.~Nisbet,
+  S.~Shinkarev, V.~Averin, T.~Lazo, {ICRP Publication 146: Radiological
+  Protection of People and the Environment in the Event of a Large Nuclear
+  Accident}, Annals of the ICRP 49~(4) (2020) 11--135.
+\newblock \href {https://doi.org/10.1177/0146645320952659}
+  {\path{doi:10.1177/0146645320952659}}.
 
 \bibitem{saito2019}
 K.~Saito, S.~Mikami, M.~Andoh, N.~Matsuda, S.~Kinase, S.~Tsuda, T.~Yoshida,
@@ -44,6 +60,26 @@ K.~Hirose, P.~P. Povinec, {Ten years of investigations of Fukushima
   (2022) 106929.
 \newblock \href {https://doi.org/10.1016/j.jenvrad.2022.106929}
   {\path{doi:10.1016/j.jenvrad.2022.106929}}.
+
+\bibitem{kobashi2024}
+Y.~Kobashi, A.~Hasegawa, S.~Yamashita, {Continuing Steady Challenges Involved
+  in the Lifting of Evacuation Orders after the Fukushima Daiichi Nuclear Power
+  Plant Accident}, Health Physics 126~(4) (2024) 175--181.
+\newblock \href {https://doi.org/10.1097/hp.0000000000001782}
+  {\path{doi:10.1097/hp.0000000000001782}}.
+
+\bibitem{miles1998}
+J.~Miles, {Mapping Radon-prone Areas by Lognormal Modeling of House Radon
+  Data}, Health Physics 74~(3) (1998) 370--378.
+\newblock \href {https://doi.org/10.1097/00004032-199803000-00010}
+  {\path{doi:10.1097/00004032-199803000-00010}}.
+
+\bibitem{borgoni2009}
+R.~Borgoni, P.~Quatto, G.~Soma, D.~de~Bartolo, {A geostatistical approach to
+  define guidelines for radon prone area identification}, Statistical Methods
+  and Applications 19~(2) (2009) 255--276.
+\newblock \href {https://doi.org/10.1007/s10260-009-0128-x}
+  {\path{doi:10.1007/s10260-009-0128-x}}.
 
 \bibitem{petermann2021}
 E.~Petermann, P.~Bossew, {Mapping indoor radon hazard in Germany: The geogenic
@@ -107,6 +143,14 @@ M.~Andoh, S.~Mikami, S.~Tsuda, T.~Yoshida, N.~Matsuda, K.~Saito, {Decreasing
 \newblock \href {https://doi.org/10.1016/j.jenvrad.2018.07.009}
   {\path{doi:10.1016/j.jenvrad.2018.07.009}}.
 
+\bibitem{andoh2018walk}
+M.~Andoh, H.~Yamamoto, T.~Kanno, K.~Saito, {Measurement of ambient dose
+  equivalent rates by walk survey around Fukushima Dai-ichi Nuclear Power Plant
+  using KURAMA-II until 2016}, Journal of Environmental Radioactivity 190-191
+  (2018) 111--121.
+\newblock \href {https://doi.org/10.1016/j.jenvrad.2018.04.025}
+  {\path{doi:10.1016/j.jenvrad.2018.04.025}}.
+
 \bibitem{sanada2016}
 Y.~Sanada, T.~Orita, T.~Torii, {Temporal variation of dose rate distribution
   around the Fukushima Daiichi nuclear power station using unmanned
@@ -114,12 +158,28 @@ Y.~Sanada, T.~Orita, T.~Torii, {Temporal variation of dose rate distribution
 \newblock \href {https://doi.org/10.1016/j.apradiso.2016.09.008}
   {\path{doi:10.1016/j.apradiso.2016.09.008}}.
 
+\bibitem{sanada2018}
+Y.~Sanada, Y.~Urabe, M.~Sasaki, K.~Ochi, T.~Torii, {Evaluation of ecological
+  half-life of dose rate based on airborne radiation monitoring following the
+  Fukushima Dai-ichi nuclear power plant accident}, Journal of Environmental
+  Radioactivity 192 (2018) 417--425.
+\newblock \href {https://doi.org/10.1016/j.jenvrad.2018.07.016}
+  {\path{doi:10.1016/j.jenvrad.2018.07.016}}.
+
 \bibitem{sanada2023}
 Y.~Sanada, M.~Sasaki, H.~Kurikami, F.~Nagao, S.~Mikami, {Radiation Distribution
   Around Fukushima Daiichi Nuclear Power Station Decade After the Accident},
   Journal of Nuclear Fuel Cycle and Waste Technology(JNFCWT) 21 (2023) 95--114.
 \newblock \href {https://doi.org/10.7733/jnfcwt.2023.006}
   {\path{doi:10.7733/jnfcwt.2023.006}}.
+
+\bibitem{mikami2015b}
+S.~Mikami, T.~Maeyama, Y.~Hoshide, R.~Sakamoto, S.~Sato, N.~Okuda, T.~Sato,
+  H.~Takemiya, K.~Saito, {The air dose rate around the Fukushima Dai-ichi
+  Nuclear Power Plant: its spatial characteristics and temporal changes until
+  December 2012}, Journal of Environmental Radioactivity 139 (2015) 250--259.
+\newblock \href {https://doi.org/10.1016/j.jenvrad.2014.08.020}
+  {\path{doi:10.1016/j.jenvrad.2014.08.020}}.
 
 \bibitem{wainwright2017}
 H.~M. Wainwright, A.~Seki, J.~Chen, K.~Saito, {A multiscale Bayesian data
@@ -144,6 +204,13 @@ R.~Hayano, M.~Miyazaki, {Comparison of the UNSCEAR isodose maps for annual
 \newblock \href {https://doi.org/10.1088/1361-6498/aaa57e}
   {\path{doi:10.1088/1361-6498/aaa57e}}.
 
+\bibitem{dubois2010}
+G.~Dubois, P.~Bossew, T.~Tollefsen, M.~De~Cort, {First steps towards a European
+  atlas of natural radiation: status of the European indoor radon map}, Journal
+  of Environmental Radioactivity 101~(10) (2010) 786--798.
+\newblock \href {https://doi.org/10.1016/j.jenvrad.2010.03.007}
+  {\path{doi:10.1016/j.jenvrad.2010.03.007}}.
+
 \bibitem{bossew2020}
 P.~Bossew, G.~Cinelli, G.~Ciotoli, Q.~G. Crowley, M.~De~Cort, J.~Elío~Medina,
   V.~Gruber, E.~Petermann, T.~Tollefsen, {Development of a Geogenic Radon
@@ -158,6 +225,18 @@ D.~Connor, P.~G. Martin, T.~B. Scott, {Airborne radiation mapping: overview and
   Remote Sensing 37 (2016) 5953--5987.
 \newblock \href {https://doi.org/10.1080/01431161.2016.1252474}
   {\path{doi:10.1080/01431161.2016.1252474}}.
+
+\bibitem{foody2002}
+G.~M. Foody, {Status of land cover classification accuracy assessment}, Remote
+  Sensing of Environment 80~(1) (2002) 185--201.
+\newblock \href {https://doi.org/10.1016/s0034-4257(01)00295-4}
+  {\path{doi:10.1016/s0034-4257(01)00295-4}}.
+
+\bibitem{stehman2019}
+S.~V. Stehman, G.~M. Foody, {Key issues in rigorous accuracy assessment of land
+  cover products}, Remote Sensing of Environment 231 (2019) 111199.
+\newblock \href {https://doi.org/10.1016/j.rse.2019.05.018}
+  {\path{doi:10.1016/j.rse.2019.05.018}}.
 
 \bibitem{li2014}
 J.~Li, A.~D. Heap, {Spatial interpolation methods applied in the environmental
@@ -174,6 +253,55 @@ D.~R. Roberts, V.~Bahn, S.~Ciuti, M.~S. Boyce, J.~Elith, G.~Guillera‐Arroita,
 \newblock \href {https://doi.org/10.1111/ecog.02881}
   {\path{doi:10.1111/ecog.02881}}.
 
+\bibitem{kemski2001}
+J.~Kemski, A.~Siehl, R.~Stegemann, M.~Valdivia-Manchego, {Mapping the geogenic
+  radon potential in Germany}, Science of The Total Environment 272~(1-3)
+  (2001) 217--230.
+\newblock \href {https://doi.org/10.1016/s0048-9697(01)00696-9}
+  {\path{doi:10.1016/s0048-9697(01)00696-9}}.
+
+\bibitem{miles2005}
+J.~C.~H. Miles, J.~D. Appleton, {Mapping variation in radon potential both
+  between and within geological units}, Journal of Radiological Protection
+  25~(3) (2005) 257--276.
+\newblock \href {https://doi.org/10.1088/0952-4746/25/3/003}
+  {\path{doi:10.1088/0952-4746/25/3/003}}.
+
+\bibitem{ielsch2010}
+G.~Ielsch, M.~Cushing, P.~Combes, M.~Cuney, {Mapping of the geogenic radon
+  potential in France to improve radon risk management: methodology and first
+  application to region Bourgogne}, Journal of Environmental Radioactivity
+  101~(10) (2010) 813--820.
+\newblock \href {https://doi.org/10.1016/j.jenvrad.2010.04.006}
+  {\path{doi:10.1016/j.jenvrad.2010.04.006}}.
+
+\bibitem{tollefsen2011}
+T.~Tollefsen, V.~Gruber, P.~Bossew, M.~De~Cort, {Status of the European indoor
+  radon map}, Radiation Protection Dosimetry 145~(2-3) (2011) 110--116.
+\newblock \href {https://doi.org/10.1093/rpd/ncr072}
+  {\path{doi:10.1093/rpd/ncr072}}.
+
+\bibitem{gruber2013}
+V.~Gruber, P.~Bossew, M.~De~Cort, T.~Tollefsen, {The European map of the
+  geogenic radon potential}, Journal of Radiological Protection 33~(1) (2013)
+  51--60.
+\newblock \href {https://doi.org/10.1088/0952-4746/33/1/51}
+  {\path{doi:10.1088/0952-4746/33/1/51}}.
+
+\bibitem{bossew2015atlas}
+P.~Bossew, T.~Tollefsen, G.~Cinelli, V.~Gruber, M.~De~Cort, {Status of the
+  European Atlas of Natural Radiation}, Radiation Protection Dosimetry
+  167~(1-3) (2015) 29--36.
+\newblock \href {https://doi.org/10.1093/rpd/ncv216}
+  {\path{doi:10.1093/rpd/ncv216}}.
+
+\bibitem{cinelli2019atlas}
+G.~Cinelli, T.~Tollefsen, P.~Bossew, V.~Gruber, K.~Bogucarskis, L.~De~Felice,
+  M.~De~Cort, {Digital version of the European Atlas of natural radiation},
+  Journal of Environmental Radioactivity 196 (2019) 240--252.
+\newblock \href {https://doi.org/10.1016/j.jenvrad.2018.02.008}
+  {\path{doi:10.1016/j.jenvrad.2018.02.008}}.
+
 \bibitem{petermann2024ehp}
 E.~Petermann, P.~Bossew, J.~Kemski, V.~Gruber, N.~Suhr, B.~Hoffmann,
   {Development of a High-Resolution Indoor Radon Map Using a New Machine
@@ -181,6 +309,29 @@ E.~Petermann, P.~Bossew, J.~Kemski, V.~Gruber, N.~Suhr, B.~Hoffmann,
   Environmental Health Perspectives 132 (2024) 097009.
 \newblock \href {https://doi.org/10.1289/ehp14171}
   {\path{doi:10.1289/ehp14171}}.
+
+\bibitem{raspa2009}
+G.~Raspa, F.~Salvi, G.~Torri, {Probability mapping of indoor radon-prone areas
+  using disjunctive kriging}, Radiation Protection Dosimetry 138~(1) (2009)
+  3--19.
+\newblock \href {https://doi.org/10.1093/rpd/ncp180}
+  {\path{doi:10.1093/rpd/ncp180}}.
+
+\bibitem{pasztor2016}
+L.~P{\'a}sztor, K.~Z. Szab{\'o}, G.~Szatm{\'a}ri, A.~Laborczi,
+  {\'A}.~Horv{\'a}th, {Mapping geogenic radon potential by regression kriging},
+  Science of The Total Environment 544 (2016) 883--891.
+\newblock \href {https://doi.org/10.1016/j.scitotenv.2015.11.175}
+  {\path{doi:10.1016/j.scitotenv.2015.11.175}}.
+
+\bibitem{ciotoli2017}
+G.~Ciotoli, M.~Voltaggio, P.~Tuccimei, M.~Soligo, A.~Pasculli, S.~Beaubien,
+  S.~Bigi, {Geographically weighted regression and geostatistical techniques to
+  construct the geogenic radon potential map of the Lazio region: A
+  methodological proposal for the European Atlas of Natural Radiation}, Journal
+  of Environmental Radioactivity 166 (2017) 355--375.
+\newblock \href {https://doi.org/10.1016/j.jenvrad.2016.05.010}
+  {\path{doi:10.1016/j.jenvrad.2016.05.010}}.
 
 \bibitem{giustini2019}
 F.~Giustini, G.~Ciotoli, A.~Rinaldini, L.~Ruggiero, M.~Voltaggio, {Mapping the
@@ -197,6 +348,28 @@ F.~Loffredo, A.~Scala, M.~Serra, M.~Quarto, {Radon risk mapping: A new
 \newblock \href {https://doi.org/10.1016/j.jenvrad.2021.106612}
   {\path{doi:10.1016/j.jenvrad.2021.106612}}.
 
+\bibitem{salvi2023}
+F.~Salvi, {Mapping the fraction of dwellings exceeding radon level thresholds
+  in the Lazio region, central Italy}, Radiation Protection Dosimetry 199~(11)
+  (2023) 1202--1207.
+\newblock \href {https://doi.org/10.1093/rpd/ncad167}
+  {\path{doi:10.1093/rpd/ncad167}}.
+
+\bibitem{elio2020}
+J.~El{\'i}o, Q.~Crowley, R.~Scanlon, J.~Hodgson, S.~Long, M.~Cooper,
+  V.~Gallagher, {Application of airborne radiometric surveys for large-scale
+  geogenic radon potential classification}, Journal of the European Radon
+  Association (2020).
+\newblock \href {https://doi.org/10.35815/radon.v1.4358}
+  {\path{doi:10.35815/radon.v1.4358}}.
+
+\bibitem{cafaro2014}
+C.~Cafaro, P.~Bossew, C.~Giovani, M.~Garavaglia, {Definition of radon prone
+  areas in Friuli Venezia Giulia region, Italy, using geostatistical tools},
+  Journal of Environmental Radioactivity 138 (2014) 208--219.
+\newblock \href {https://doi.org/10.1016/j.jenvrad.2014.09.003}
+  {\path{doi:10.1016/j.jenvrad.2014.09.003}}.
+
 \bibitem{kaygorodov2026}
 E.~I. Kaygorodov, P.~S. Miklyaev, T.~B. Petrova, {A new approach to assessing
   and mapping geogenic radon hazard}, Journal of Environmental Radioactivity
@@ -211,6 +384,13 @@ P.~Ploton, F.~Mortier, M.~Réjou-Méchain, N.~Barbier, N.~Picard, V.~Rossi,
   large-scale ecological mapping models}, Nature Communications 11 (2020) 4540.
 \newblock \href {https://doi.org/10.1038/s41467-020-18321-y}
   {\path{doi:10.1038/s41467-020-18321-y}}.
+
+\bibitem{meyer2022}
+H.~Meyer, E.~Pebesma, {Machine learning-based global maps of ecological
+  variables and the challenge of assessing them}, Nature Communications 13~(1)
+  (2022) 2208.
+\newblock \href {https://doi.org/10.1038/s41467-022-29838-9}
+  {\path{doi:10.1038/s41467-022-29838-9}}.
 
 \bibitem{elio2019}
 J.~Elío, G.~Cinelli, P.~Bossew, J.~L. Gutiérrez-Villanueva, T.~Tollefsen,
@@ -240,6 +420,36 @@ H.~Friedmann, A.~Baumgartner, M.~Bernreiter, J.~Gräser, V.~Gruber, F.~Kabrt,
   correlation}, Journal of Environmental Radioactivity 166 (2017) 382--389.
 \newblock \href {https://doi.org/10.1016/j.jenvrad.2016.04.028}
   {\path{doi:10.1016/j.jenvrad.2016.04.028}}.
+
+\bibitem{banrion2022}
+M.~Banr{\'i}on, J.~El{\'i}o, Q.~Crowley, {Using geogenic radon potential to
+  assess radon priority area designation, a case study around Castleisland, Co.
+  Kerry, Ireland}, Journal of Environmental Radioactivity 251-252 (2022)
+  106956.
+\newblock \href {https://doi.org/10.1016/j.jenvrad.2022.106956}
+  {\path{doi:10.1016/j.jenvrad.2022.106956}}.
+
+\bibitem{brandysova2024}
+A.~Brand{\'y}sov{\'a}, K.~Hol{\'y}, M.~Bulko, M.~M{\"u}llerov{\'a},
+  T.~Eckertov{\'a}, J.~Masarik, {Prediction of the radon priority areas in the
+  Slovak Republic and its experimental verification}, Journal of the European
+  Radon Association (2024).
+\newblock \href {https://doi.org/10.35815/radon.v5.10375}
+  {\path{doi:10.35815/radon.v5.10375}}.
+
+\bibitem{park2022rpd}
+J.~Park, Y.-J. Kim, B.-U. Chang, K.~P. Kim, {DETAILED INDOOR RADON SURVEY IN
+  DWELLINGS OF PROVISIONAL RADON-PRONE AREAS IN KOREA}, Radiation Protection
+  Dosimetry 198~(8) (2022) 472--481.
+\newblock \href {https://doi.org/10.1093/rpd/ncac085}
+  {\path{doi:10.1093/rpd/ncac085}}.
+
+\bibitem{daraktchieva2026}
+Z.~Daraktchieva, A.~Ferreira, D.~Rees, R.~Lawley, {Making the Radon Potential
+  Map of Great BritainAn Insight Into the Methodology}, Indoor Air 2026~(1)
+  (2026) 1075725.
+\newblock \href {https://doi.org/10.1155/ina/1075725}
+  {\path{doi:10.1155/ina/1075725}}.
 
 \bibitem{pantelic2019}
 G.~Pantelić, I.~Čeliković, M.~Živanović, I.~Vukanac, J.~K. Nikolić,
@@ -308,6 +518,23 @@ M.~Tanigaki, {Development and Operation of a Carborne Survey System, KURAMA},
 \newblock \href {https://doi.org/10.1007/978-4-431-55848-4_10}
   {\path{doi:10.1007/978-4-431-55848-4_10}}.
 
+\bibitem{tsuda2015}
+S.~Tsuda, T.~Yoshida, M.~Tsutsumi, K.~Saito, {Characteristics and verification
+  of a car-borne survey system for dose rates in air: KURAMA-II}, Journal of
+  Environmental Radioactivity 139 (2015) 260--265.
+\newblock \href {https://doi.org/10.1016/j.jenvrad.2014.02.028}
+  {\path{doi:10.1016/j.jenvrad.2014.02.028}}.
+
+\bibitem{saito2015}
+K.~Saito, I.~Tanihata, M.~Fujiwara, T.~Saito, S.~Shimoura, T.~Otsuka, Y.~Onda,
+  M.~Hoshi, Y.~Ikeuchi, F.~Takahashi, N.~Kinouchi, J.~Saegusa, A.~Seki,
+  H.~Takemiya, T.~Shibata, {Detailed deposition density maps constructed by
+  large-scale soil sampling for gamma-ray emitting radioactive nuclides from
+  the Fukushima Dai-ichi Nuclear Power Plant accident}, Journal of
+  Environmental Radioactivity 139 (2015) 308--319.
+\newblock \href {https://doi.org/10.1016/j.jenvrad.2014.02.014}
+  {\path{doi:10.1016/j.jenvrad.2014.02.014}}.
+
 \bibitem{mikami2015}
 S.~Mikami, T.~Maeyama, Y.~Hoshide, R.~Sakamoto, S.~Sato, N.~Okuda,
   S.~Demongeot, R.~Gurriaran, Y.~Uwamino, H.~Kato, M.~Fujiwara, T.~Sato,
@@ -333,6 +560,42 @@ D.~Sun, H.~M. Wainwright, C.~A. Oroza, A.~Seki, S.~Mikami, H.~Takemiya,
   Radioactivity 220-221 (2020) 106281.
 \newblock \href {https://doi.org/10.1016/j.jenvrad.2020.106281}
   {\path{doi:10.1016/j.jenvrad.2020.106281}}.
+
+\bibitem{ishihara2014}
+M.~Ishihara, {Time Variation and Strength Distribution of Air Dose Rate in
+  Fukushima}, Health Physics 106~(5) (2014) 558--564.
+\newblock \href {https://doi.org/10.1097/hp.0000000000000043}
+  {\path{doi:10.1097/hp.0000000000000043}}.
+
+\bibitem{wainwright2018}
+H.~M. Wainwright, A.~Seki, S.~Mikami, K.~Saito, {Characterizing regional-scale
+  temporal evolution of air dose rates after the Fukushima Daiichi Nuclear
+  Power Plant accident}, Journal of Environmental Radioactivity 189 (2018)
+  213--220.
+\newblock \href {https://doi.org/10.1016/j.jenvrad.2018.04.006}
+  {\path{doi:10.1016/j.jenvrad.2018.04.006}}.
+
+\bibitem{yoshimura2020}
+K.~Yoshimura, J.~Saegusa, Y.~Sanada, {Initial decrease in the ambient dose
+  equivalent rate after the Fukushima accident and its difference from
+  Chernobyl}, Scientific Reports 10~(1) (2020) 3859.
+\newblock \href {https://doi.org/10.1038/s41598-020-60847-0}
+  {\path{doi:10.1038/s41598-020-60847-0}}.
+
+\bibitem{kato2018}
+H.~Kato, Y.~Onda, T.~Yamaguchi, {Temporal changes of the ambient dose rate in
+  the forest environments of Fukushima Prefecture following the Fukushima
+  reactor accident}, Journal of Environmental Radioactivity 193-194 (2018)
+  20--26.
+\newblock \href {https://doi.org/10.1016/j.jenvrad.2018.08.009}
+  {\path{doi:10.1016/j.jenvrad.2018.08.009}}.
+
+\bibitem{sato2019}
+T.~Sato, M.~Andoh, M.~Sato, K.~Saito, {External dose evaluation based on
+  detailed air dose rate measurements in living environments}, Journal of
+  Environmental Radioactivity 210 (2019) 105973.
+\newblock \href {https://doi.org/10.1016/j.jenvrad.2019.05.005}
+  {\path{doi:10.1016/j.jenvrad.2019.05.005}}.
 
 \bibitem{you2026rpc}
 H.~You, W.~Bak, G.~Choi, M.~Shin, J.~Yoo, J.~Kim, K.~Kang, {Field evaluation of
@@ -405,6 +668,21 @@ V.~Kashparov, S.~Lundin, S.~Zvarych, V.~Yoshchenko, S.~Levchuk, Y.~Khomutinin,
 \newblock \href {https://doi.org/10.1016/s0048-9697(03)00336-x}
   {\path{doi:10.1016/s0048-9697(03)00336-x}}.
 
+\bibitem{kashparov2018essd}
+V.~Kashparov, S.~Levchuk, M.~Zhurba, V.~Protsak, Y.~Khomutinin, N.~A.
+  Beresford, J.~S. Chaplow, {Spatial datasets of radionuclide contamination in
+  the Ukrainian Chernobyl Exclusion Zone}, Earth System Science Data 10~(1)
+  (2018) 339--353.
+\newblock \href {https://doi.org/10.5194/essd-10-339-2018}
+  {\path{doi:10.5194/essd-10-339-2018}}.
+
+\bibitem{facchinelli2002}
+A.~Facchinelli, M.~Magnoni, L.~Gallini, E.~Bonifacio, {137Cs Contamination from
+  Chernobyl of Soils in Piemonte (North-West Italy): Spatial Distribution and
+  Deposition Model}, Water, Air, and Soil Pollution 134~(1-4) (2002) 339--350.
+\newblock \href {https://doi.org/10.1023/a:1014135717747}
+  {\path{doi:10.1023/a:1014135717747}}.
+
 \bibitem{evangeliou2016db}
 N.~Evangeliou, T.~Hamburger, N.~Talerko, S.~Zibtsev, Y.~Bondar, A.~Stohl,
   Y.~Balkanski, T.~A. Mousseau, A.~P. Møller, {Reconstructing the Chernobyl
@@ -459,6 +737,12 @@ N.~Matsuda, S.~Mikami, S.~Shimoura, J.~Takahashi, M.~Nakano, K.~Shimada,
 \newblock \href {https://doi.org/10.1016/j.jenvrad.2014.10.001}
   {\path{doi:10.1016/j.jenvrad.2014.10.001}}.
 
+\bibitem{velasco2021}
+H.~Velasco, {Temporal Attenuation of Gamma Dose Rate in Air Due to Radiocesium
+  Downward Mobility in Soil}, Health Physics 120~(2) (2021) 163--170.
+\newblock \href {https://doi.org/10.1097/hp.0000000000001294}
+  {\path{doi:10.1097/hp.0000000000001294}}.
+
 \bibitem{evrard2015}
 O.~Evrard, J.~P. Laceby, H.~Lepage, Y.~Onda, O.~Cerdan, S.~Ayrault,
   {Radiocesium transfer from hillslopes to the Pacific Ocean after the
@@ -473,6 +757,29 @@ L.~Cui, Y.~Taira, M.~Matsuo, M.~Orita, Y.~Yamada, N.~Takamura, {Environmental
   Prefecture}, Scientific Reports 10 (2020) 10165.
 \newblock \href {https://doi.org/10.1038/s41598-020-66726-y}
   {\path{doi:10.1038/s41598-020-66726-y}}.
+
+\bibitem{yasutaka2013}
+T.~Yasutaka, W.~Naito, J.~Nakanishi, {Cost and Effectiveness of Decontamination
+  Strategies in Radiation Contaminated Areas in Fukushima in Regard to External
+  Radiation Dose}, PLoS ONE 8~(9) (2013) e75308.
+\newblock \href {https://doi.org/10.1371/journal.pone.0075308}
+  {\path{doi:10.1371/journal.pone.0075308}}.
+
+\bibitem{malins2016}
+A.~Malins, H.~Kurikami, A.~Kitamura, M.~Machida, {Effect of Remediation
+  Parameters on in-Air Ambient Dose Equivalent Rates When Remediating Open
+  Sites with Radiocesium-contaminated Soil}, Health Physics 111~(4) (2016)
+  357--366.
+\newblock \href {https://doi.org/10.1097/hp.0000000000000552}
+  {\path{doi:10.1097/hp.0000000000000552}}.
+
+\bibitem{nakama2019}
+S.~Nakama, K.~Yoshimura, K.~Fujiwara, H.~Ishikawa, K.~Iijima, {Temporal
+  decrease in air dose rate in the sub-urban area affected by the Fukushima
+  Dai-ichi Nuclear Power Plant accident during four years after decontamination
+  works}, Journal of Environmental Radioactivity 208-209 (2019) 106013.
+\newblock \href {https://doi.org/10.1016/j.jenvrad.2019.106013}
+  {\path{doi:10.1016/j.jenvrad.2019.106013}}.
 
 \bibitem{evangeliou2016}
 N.~Evangeliou, S.~Zibtsev, V.~Myroniuk, M.~Zhurba, T.~Hamburger, A.~Stohl,
@@ -525,12 +832,40 @@ H.~Kim, M.~Shin, K.~Kang, {A spatiotemporally corrected radiological
 \newblock \href {https://doi.org/10.1016/j.jenvrad.2026.108185}
   {\path{doi:10.1016/j.jenvrad.2026.108185}}.
 
+\bibitem{saito2014}
+K.~Saito, N.~Petoussi-Henss, {Ambient dose equivalent conversion coefficients
+  for radionuclides exponentially distributed in the ground}, Journal of
+  Nuclear Science and Technology 51~(10) (2014) 1274--1287.
+\newblock \href {https://doi.org/10.1080/00223131.2014.919885}
+  {\path{doi:10.1080/00223131.2014.919885}}.
+
+\bibitem{bochud2016}
+F.~O. Bochud, J.-P. Laedermann, S.~Baechler, C.~Bailat, {CONVERTING SPECIFIC
+  ACTIVITY INTO AMBIENT DOSE EQUIVALENT: UPDATED COEFFICIENTS FORIN SITUGAMMA
+  SPECTROMETRY}, Radiation Protection Dosimetry (2016).
+\newblock \href {https://doi.org/10.1093/rpd/ncw130}
+  {\path{doi:10.1093/rpd/ncw130}}.
+
+\bibitem{you2027net}
+H.~You, M.~Shin, W.~Bak, G.~Choi, J.~Yoo, J.~Kim, K.~Kang, {High dose-rate
+  response and individual correction of commercial electronic personal
+  dosimeters for nuclear emergency radiation protection}, Nuclear Engineering
+  and Technology 59~(3) (2027) 104811.
+\newblock \href {https://doi.org/10.1016/j.net.2026.104811}
+  {\path{doi:10.1016/j.net.2026.104811}}.
+
 \bibitem{flightline2020}
 P.~Masoudi, M.~Le~Coz, M.-A. Gonze, C.~Cazala, {Estimation of fukushima
   radio-cesium deposits by airborne surveys: Sensitivity to the flight-line
   spacing}, Journal of Environmental Radioactivity 222 (2020) 106318.
 \newblock \href {https://doi.org/10.1016/j.jenvrad.2020.106318}
   {\path{doi:10.1016/j.jenvrad.2020.106318}}.
+
+\bibitem{heuvelink1998}
+G.~B. Heuvelink, {Error Propagation in Environmental Modelling with GIS},
+  Taylor \& Francis, London, 1998.
+\newblock \href {https://doi.org/10.4324/9780203016114}
+  {\path{doi:10.4324/9780203016114}}.
 
 \bibitem{bossew2015rpa}
 P.~Bossew, Estimation of radon prone areas through binary classification, part
@@ -586,16 +921,6 @@ G.~Kropat, F.~Bochud, C.~Murith, M.~Palacios~(Gruson), S.~Baechler, Modeling of
 \newblock \href {https://doi.org/10.1016/j.jenvrad.2016.06.007}
   {\path{doi:10.1016/j.jenvrad.2016.06.007}}.
 
-\bibitem{saito2015}
-K.~Saito, I.~Tanihata, M.~Fujiwara, T.~Saito, S.~Shimoura, T.~Otsuka, Y.~Onda,
-  M.~Hoshi, Y.~Ikeuchi, F.~Takahashi, N.~Kinouchi, J.~Saegusa, A.~Seki,
-  H.~Takemiya, T.~Shibata, {Detailed deposition density maps constructed by
-  large-scale soil sampling for gamma-ray emitting radioactive nuclides from
-  the Fukushima Dai-ichi Nuclear Power Plant accident}, Journal of
-  Environmental Radioactivity 139 (2015) 308--319.
-\newblock \href {https://doi.org/10.1016/j.jenvrad.2014.02.014}
-  {\path{doi:10.1016/j.jenvrad.2014.02.014}}.
-
 \bibitem{brus2011}
 D.~Brus, B.~Kempen, G.~Heuvelink, {Sampling for validation of digital soil
   maps}, European Journal of Soil Science 62 (2011) 394--407.
@@ -622,6 +947,47 @@ P.~J. Diggle, J.~A. Tawn, R.~A. Moyeed, {Model-Based Geostatistics}, Journal of
 \newblock \href {https://doi.org/10.1111/1467-9876.00113}
   {\path{doi:10.1111/1467-9876.00113}}.
 
+\bibitem{lindgren2011}
+F.~Lindgren, H.~Rue, J.~Lindstr{\"o}m, {An Explicit Link between Gaussian
+  Fields and Gaussian Markov Random Fields: The Stochastic Partial Differential
+  Equation Approach}, Journal of the Royal Statistical Society Series B:
+  Statistical Methodology 73~(4) (2011) 423--498.
+\newblock \href {https://doi.org/10.1111/j.1467-9868.2011.00777.x}
+  {\path{doi:10.1111/j.1467-9868.2011.00777.x}}.
+
+\bibitem{pebesma2004}
+E.~J. Pebesma, {Multivariable geostatistics in S: the gstat package}, Computers
+  \& Geosciences 30~(7) (2004) 683--691.
+\newblock \href {https://doi.org/10.1016/j.cageo.2004.03.012}
+  {\path{doi:10.1016/j.cageo.2004.03.012}}.
+
+\bibitem{juang1998}
+K.-W. Juang, D.-Y. Lee, {Simple Indicator Kriging for Estimating the
+  Probability of Incorrectly Delineating Hazardous Areas in a Contaminated
+  Site}, Environmental Science \& Technology 32~(17) (1998) 2487--2493.
+\newblock \href {https://doi.org/10.1021/es9706007}
+  {\path{doi:10.1021/es9706007}}.
+
+\bibitem{juang2000}
+K.~Juang, D.~Lee, {Comparison of Three Nonparametric Kriging Methods for
+  Delineating HeavyMetal Contaminated Soils}, Journal of Environmental Quality
+  29~(1) (2000) 197--205.
+\newblock \href {https://doi.org/10.2134/jeq2000.00472425002900010025x}
+  {\path{doi:10.2134/jeq2000.00472425002900010025x}}.
+
+\bibitem{vanmeirvenne2001}
+M.~Van~Meirvenne, P.~Goovaerts, {Evaluating the probability of exceeding a
+  site-specific soil cadmium contamination threshold}, Geoderma 102~(1-2)
+  (2001) 75--100.
+\newblock \href {https://doi.org/10.1016/s0016-7061(00)00105-1}
+  {\path{doi:10.1016/s0016-7061(00)00105-1}}.
+
+\bibitem{congalton1991}
+R.~G. Congalton, {A review of assessing the accuracy of classifications of
+  remotely sensed data}, Remote Sensing of Environment 37~(1) (1991) 35--46.
+\newblock \href {https://doi.org/10.1016/0034-4257(91)90048-b}
+  {\path{doi:10.1016/0034-4257(91)90048-b}}.
+
 \bibitem{stehman1997}
 S.~V. Stehman, {Selecting and interpreting measures of thematic classification
   accuracy}, Remote Sensing of Environment 62 (1997) 77--89.
@@ -634,6 +1000,27 @@ P.~Olofsson, G.~M. Foody, M.~Herold, S.~V. Stehman, C.~E. Woodcock, M.~A.
   change}, Remote Sensing of Environment 148 (2014) 42--57.
 \newblock \href {https://doi.org/10.1016/j.rse.2014.02.015}
   {\path{doi:10.1016/j.rse.2014.02.015}}.
+
+\bibitem{naesset1996}
+E.~N{\ae}sset, {Use of the weighted Kappa coefficient in classification error
+  assessment of thematic maps}, International journal of geographical
+  information systems 10~(5) (1996) 591--603.
+\newblock \href {https://doi.org/10.1080/02693799608902099}
+  {\path{doi:10.1080/02693799608902099}}.
+
+\bibitem{pontius2011}
+R.~G. Pontius, M.~Millones, {Death to Kappa: birth of quantity disagreement and
+  allocation disagreement for accuracy assessment}, International Journal of
+  Remote Sensing 32~(15) (2011) 4407--4429.
+\newblock \href {https://doi.org/10.1080/01431161.2011.552923}
+  {\path{doi:10.1080/01431161.2011.552923}}.
+
+\bibitem{foody2020}
+G.~M. Foody, {Explaining the unsuitability of the kappa coefficient in the
+  assessment and comparison of the accuracy of thematic maps obtained by image
+  classification}, Remote Sensing of Environment 239 (2020) 111630.
+\newblock \href {https://doi.org/10.1016/j.rse.2019.111630}
+  {\path{doi:10.1016/j.rse.2019.111630}}.
 
 \bibitem{valavi2019}
 R.~Valavi, J.~Elith, J.~J. Lahoz‐Monfort, G.~Guillera‐Arroita, {blockCV: An
@@ -650,12 +1037,42 @@ H.~Meyer, E.~Pebesma, {Predicting into unknown space? Estimating the area of
 \newblock \href {https://doi.org/10.1111/2041-210x.13650}
   {\path{doi:10.1111/2041-210x.13650}}.
 
+\bibitem{debruin2022}
+S.~de~Bruin, D.~J. Brus, G.~B. Heuvelink, T.~van Ebbenhorst~Tengbergen,
+  A.~M.-C. Wadoux, {Dealing with clustered samples for assessing map accuracy
+  by cross-validation}, Ecological Informatics 69 (2022) 101665.
+\newblock \href {https://doi.org/10.1016/j.ecoinf.2022.101665}
+  {\path{doi:10.1016/j.ecoinf.2022.101665}}.
+
+\bibitem{linnenbrink2024}
+J.~Linnenbrink, C.~Mila, M.~Ludwig, H.~Meyer, {kNNDM CV: k -fold
+  nearest-neighbour distance matching cross-validation for map accuracy
+  estimation}, Geoscientific Model Development 17~(15) (2024) 5897--5912.
+\newblock \href {https://doi.org/10.5194/gmd-17-5897-2024}
+  {\path{doi:10.5194/gmd-17-5897-2024}}.
+
 \bibitem{choi2027ane}
 W.~Choi, M.~Shin, K.~Kang, {Adaptive radiation surveying with residual Gaussian
   process regression: Trade-offs between survey effort and Hot-zone detection,
   with field validation}, Annals of Nuclear Energy 243 (2027) 113032.
 \newblock \href {https://doi.org/10.1016/j.anucene.2026.113032}
   {\path{doi:10.1016/j.anucene.2026.113032}}.
+
+\bibitem{juang2005}
+K.-W. Juang, D.-Y. Lee, Y.-L. Teng, {Adaptive sampling based on the cumulative
+  distribution function of order statistics to delineate heavy-metal
+  contaminated soils using kriging}, Environmental Pollution 138~(2) (2005)
+  268--277.
+\newblock \href {https://doi.org/10.1016/j.envpol.2005.04.003}
+  {\path{doi:10.1016/j.envpol.2005.04.003}}.
+
+\bibitem{juang2008}
+K.-W. Juang, W.-J. Liao, T.-L. Liu, L.~Tsui, D.-Y. Lee, {Additional sampling
+  based on regulation threshold and kriging variance to reduce the probability
+  of false delineation in a contaminated site}, Science of The Total
+  Environment 389~(1) (2008) 20--28.
+\newblock \href {https://doi.org/10.1016/j.scitotenv.2007.08.025}
+  {\path{doi:10.1016/j.scitotenv.2007.08.025}}.
 
 \bibitem{bae2025jer}
 S.~Bae, Y.~Lee, S.~Lee, K.-D. Byun, K.~Kang, {Environmental drivers of Be-7 and
@@ -664,6 +1081,13 @@ S.~Bae, Y.~Lee, S.~Lee, K.-D. Byun, K.~Kang, {Environmental drivers of Be-7 and
   107725.
 \newblock \href {https://doi.org/10.1016/j.jenvrad.2025.107725}
   {\path{doi:10.1016/j.jenvrad.2025.107725}}.
+
+\bibitem{brus1997}
+D.~Brus, J.~de~Gruijter, {Random sampling or geostatistical modelling? Choosing
+  between design-based and model-based sampling strategies for soil (with
+  discussion)}, Geoderma 80~(1-2) (1997) 1--44.
+\newblock \href {https://doi.org/10.1016/s0016-7061(97)00072-4}
+  {\path{doi:10.1016/s0016-7061(97)00072-4}}.
 
 \bibitem{heuvelink2022}
 G.~B. Heuvelink, R.~Webster, {Spatial statistics and soil mapping: A blossoming
@@ -678,5 +1102,19 @@ M.~Shin, K.~Kang, {Resilient, offline decision support for radiological hazard
   106446.
 \newblock \href {https://doi.org/10.1016/j.pnucene.2026.106446}
   {\path{doi:10.1016/j.pnucene.2026.106446}}.
+
+\bibitem{raskob2018}
+W.~Raskob, T.~Almahayni, N.~A. Beresford, {Radioecology in CONFIDENCE: Dealing
+  with uncertainties relevant for decision making}, Journal of Environmental
+  Radioactivity 192 (2018) 399--404.
+\newblock \href {https://doi.org/10.1016/j.jenvrad.2018.07.017}
+  {\path{doi:10.1016/j.jenvrad.2018.07.017}}.
+
+\bibitem{hengl2018}
+T.~Hengl, M.~Nussbaum, M.~N. Wright, G.~B. Heuvelink, B.~Gr{\"a}ler, {Random
+  forest as a generic framework for predictive modeling of spatial and
+  spatio-temporal variables}, PeerJ 6 (2018) e5518.
+\newblock \href {https://doi.org/10.7717/peerj.5518}
+  {\path{doi:10.7717/peerj.5518}}.
 
 \end{thebibliography}
