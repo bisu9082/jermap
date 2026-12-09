@@ -1,0 +1,15 @@
+{
+  "title": "jermap: data, protocol and code for the review 'Estimation or classification? What post-accident contamination mapping can learn from radon priority-area delineation'",
+  "upload_type": "dataset",
+  "description": "<p>Research compendium for a pre-specified, hypothesis-testing review of how decision-oriented radon and post-accident radiocaesium maps report classification error at decision thresholds.</p><p>Contents: frozen coding protocol (codebook v2.0) and dated amendments A1–A4; search strings and identification counts; screening, sampling and eligibility records; first-pass, verification and adjudicated codes; coder-agreement statistics; analysis code for the primary, secondary, sensitivity and design-weighted pooled analyses; the Box 1 demonstration with public Fukushima air dose-rate data (Nuclear Regulation Authority database, item 96, FY2011) and its cross-validation code; figure scripts.</p><p>Full texts of the reviewed articles are not included.</p>",
+  "creators": [
+    {"name": "Shin, Myeongsik", "affiliation": "CBRN Defense Research Institute, Seoul, Republic of Korea"},
+    {"name": "Lee, Jihee", "affiliation": "CBRN Defense Command, Seoul, Republic of Korea"},
+    {"name": "Kang, Ku", "affiliation": "CBRN Defense Research Institute, Seoul, Republic of Korea", "orcid": "0000-0001-8739-218X"}
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": ["radon priority areas", "caesium-137", "contamination mapping", "misclassification", "exceedance probability", "spatial cross-validation", "systematic review"],
+  "language": "eng",
+  "version": "1.0.0"
+}

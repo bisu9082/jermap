@@ -1,0 +1,13 @@
+# excluded from release archives (Zenodo snapshot); kept in the repository history
+board/ export-ignore
+personas/ export-ignore
+proposal/ export-ignore
+manuscript/submission/ export-ignore
+manuscript/*.pdf export-ignore
+manuscript/*.aux export-ignore
+manuscript/*.log export-ignore
+manuscript/*.bbl export-ignore
+manuscript/*.blg export-ignore
+manuscript/*.out export-ignore
+manuscript/*.spl export-ignore
+manuscript/supplementary.pdf -export-ignore

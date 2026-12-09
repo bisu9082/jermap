@@ -1,17 +1,26 @@
-# jermap — JER review
+# jermap
+
+Research compendium for the review
 
 **Estimation or classification? What post-accident contamination mapping can learn from radon priority-area delineation**
+Myeongsik Shin, Jihee Lee, Ku Kang (submitted to the *Journal of Environmental Radioactivity*).
 
-Target: Journal of Environmental Radioactivity (review article). Handling editor: AE for Special Issues and Reviews (proposal accepted 2026-11-30).
+The review tests a pre-specified hypothesis: decision-oriented post-accident radiocaesium maps report classification error at the decision threshold less often than radon priority-area maps. The protocol was frozen on 1 December 2026, before any study was coded.
 
 | Folder | Content |
 |---|---|
-| `protocol/` | Supplementary S1 codebook v2.0 (frozen 2026-12-01, sha256 in `S1_codebook.sha256`), coding sheet template |
-| `search/` | Search strings, raw query results, PRISMA counts |
-| `manuscript/` | LaTeX source (elsarticle), compiled drafts |
-| `references/` | DOI-verified BibTeX |
-| `board/` | Editor/expert panel decision log |
-| `personas/` | Panel definitions |
-| `proposal/` | Proposal sent to the Editor-in-Chief |
+| `protocol/` | Codebook v2.0 (frozen; SHA-256 in `S1_codebook.sha256`) and dated amendments A1–A4 |
+| `search/` | Search strings, identification counts, screening and sampling records, coding sheets, adjudicated codes, agreement statistics, analysis scripts (`secondary_analyses.py`, `agreement_stats.py`, `pooled_analysis.py`, `make_tableS3.py`, `agreement_gamma.py`) |
+| `box1/` | Public Fukushima demonstration: NRA data (item 96, FY2011), cross-validation, block bootstrap and figure scripts |
+| `manuscript/` | LaTeX source, bibliography (all DOIs verified), figure scripts (`figs/`), supplementary material |
+| `references/` | BibTeX export |
 
-Protocol changes after freezing are recorded in the deviation log of S1.
+Full texts of the reviewed articles are not included (copyright). Record identifiers in the coding files map to DOIs in `search/records_final.csv` and the full-text lists.
+
+Reproduce the main numbers:
+```
+cd search && python3 secondary_analyses.py && python3 pooled_analysis.py && python3 agreement_stats.py
+cd ../box1 && python3 box1_analysis.py && python3 box1_bootstrap.py && python3 box1_fig.py
+```
+
+Licence: CC BY 4.0 for data and documentation; MIT for code (see `LICENSE`). Cite via `CITATION.cff` or the Zenodo DOI.
