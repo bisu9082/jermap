@@ -3,7 +3,7 @@ message: "If you use these materials, please cite them as below."
 title: "jermap: data, protocol and code for the review 'Estimation or classification? What post-accident contamination mapping can learn from radon priority-area delineation'"
 version: 1.1.0
 doi: 10.5281/zenodo.25009467
-date-released: 2026-12-09
+date-released: 2026-12-12
 license: CC-BY-4.0
 authors:
   - family-names: Shin
@@ -17,3 +17,13 @@ authors:
     affiliation: "CBRN Defense Research Institute"
     orcid: "https://orcid.org/0000-0001-8739-218X"
 repository-code: "https://github.com/bisu9082/jermap"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25009467
+    description: "Concept DOI (all versions; resolves to the latest)"
+  - type: doi
+    value: 10.5281/zenodo.25110156
+    description: "Version 1.1.0"
+  - type: doi
+    value: 10.5281/zenodo.25009468
+    description: "Version 1.0.0"
