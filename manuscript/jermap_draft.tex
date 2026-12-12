@@ -15,6 +15,10 @@
 \newcommand{\Cs}{$^{137}$Cs}
 \newcommand{\pending}[1]{\textcolor{red}{\textbf{[PENDING: #1]}}}
 \setlength{\emergencystretch}{1.5em}
+\makeatletter % number the title page as well (pages numbered consecutively)
+\def\ps@pprintTitle{\let\@oddhead\@empty\let\@evenhead\@empty
+ \def\@oddfoot{\hfil\thepage\hfil}\let\@evenfoot\@oddfoot}
+\makeatother
 \journal{Journal of Environmental Radioactivity}
 \biboptions{authoryear}
 \newif\ifanon\anontrue % anonymized build (double-anonymized review)
@@ -33,17 +37,17 @@
 \cortext[cor1]{Corresponding author. ORCID 0000-0001-8739-218X}
 \fntext[eq]{These authors contributed equally to this work.}
 \affiliation[cdri]{organization={CBRN Defense Research Institute},
-            city={Seoul},
-            postcode={06796},
-            country={Republic of Korea}}
+ city={Seoul},
+ postcode={06796},
+ country={Republic of Korea}}
 \affiliation[cmd]{organization={CBRN Defense Command},
-            city={Seoul},
-            country={Republic of Korea}}
+ city={Seoul},
+ country={Republic of Korea}}
 
 \fi
 
 \begin{abstract}
-Maps of environmental radioactivity support threshold decisions: whether an area exceeds a radon reference level, whether an evacuation order can be lifted, or whether land needs remediation. Radon mapping has framed such decisions as classification, whereas post-accident radiocaesium mapping has mostly been evaluated as continuous estimation. We tested the pre-specified hypothesis that decision-oriented post-accident maps report classification error near the threshold less often than radon maps do. Of 3,660 records, 192 were judged in full text for map purpose. After three-coder adjudication under dated protocol amendments, 58 decision-oriented maps remained: 36 radon and 22 post-accident. Classification error was reported for 6 of 36 radon and 1 of 22 post-accident maps (difference 0.12, 95\% CI $-0.07$ to 0.28). By the pre-specified rule the result is inconclusive; every sensitivity analysis agreed. The clearer difference lay in uncertainty display: exceedance-probability maps were reported for 31\% of radon and 14\% of post-accident decision maps, and for no Fukushima decision map. None of 19 terrestrial gamma maps reported classification error. Coders agreed only moderately on map purpose ($\kappa = 0.41$). With public Fukushima survey data, a clearly higher $R^2$ brought no detectable reduction in misclassification at 0.23~$\mu$Sv\,h$^{-1}$, and every method misclassified about a quarter of locations near that threshold. We trace how measurement corrections become classification error near thresholds and propose a reporting checklist: state the decision and threshold, report classification error at that threshold, and show exceedance probability.
+Maps of environmental radioactivity support threshold decisions: whether an area exceeds a radon reference level, whether an evacuation order can be lifted, or whether land needs remediation. Radon mapping has framed such decisions as classification, whereas post-accident radiocaesium mapping has mostly been evaluated as continuous estimation. We tested the pre-specified hypothesis that decision-oriented post-accident maps report classification error near the threshold less often than radon maps do. Of 3,660 records, 192 were judged in full text for map purpose. After three-coder adjudication under dated protocol amendments, 58 decision-oriented maps remained: 36 radon and 22 post-accident. Classification error was reported for 6 of 36 radon and 1 of 22 post-accident maps (difference 0.12, 95\% CI $-0.07$ to 0.28). By the pre-specified rule the result is inconclusive; every sensitivity analysis agreed. Exceedance displays were reported for 31\% of radon and 14\% of post-accident decision maps (difference 0.17, 95\% CI $-0.06$ to 0.35); counting only model-based exceedance probability, the shares were 17\% and 14\%. None of 11 Fukushima decision maps showed either. None of 19 terrestrial gamma maps reported classification error. Coders agreed only moderately on map purpose ($\kappa = 0.41$). With public Fukushima survey data, a higher $R^2$ brought no detectable reduction in misclassification at 0.23~$\mu$Sv\,h$^{-1}$, and every method misclassified about a quarter of locations near that threshold. We trace how measurement corrections become classification error near thresholds and propose a reporting checklist: state the decision and threshold, report classification error at that threshold, and show exceedance probability.
 \end{abstract}
 
 \begin{highlights}
@@ -64,7 +68,22 @@ Radon priority areas \sep Caesium-137 \sep Contamination mapping \sep Misclassif
 %==================================================================
 \section{Maps that decide}\label{sec:intro}
 %==================================================================
-A map of environmental radioactivity is rarely an end in itself. In radon protection, maps are used to designate radon priority areas, where prevention and remediation are required by regulation \citep{icrp126,bossew2018,hughes2022}. After a nuclear accident, maps of ambient dose rate and \Cs\ deposition are used to decide where people may return, where remediation is needed and how exposure changes with time \citep{icrp146,saito2019,sakuma2024,hirose2022,kobashi2024}. In both settings the decisive question is binary at each location: is this place above the threshold that triggers an action?
+A map of environmental radioactivity is rarely an end in itself. In radon protection, maps are used to designate radon priority areas, where prevention and remediation are required by regulation \citep{icrp126,bossew2018,hughes2022}. After a nuclear accident, maps of ambient dose rate and \Cs\ deposition are used to decide where people may return, where remediation is needed and how exposure changes with time \citep{icrp146,saito2019,sakuma2024,hirose2022,kobashi2024}. In both settings the decisive question is binary at each location: is this place above the threshold that triggers an action? The thresholds differ in quantity and in the unit to which they are applied (Table~\ref{tab:thresholds}). A radon reference level applies to the annual mean concentration in a building, whereas priority areas are designated where a significant number of buildings are expected to exceed it \citep{euratom2013}. The Fukushima thresholds are air dose rates. The value of 0.23~$\mu$Sv\,h$^{-1}$ was derived from an additional dose of 1~mSv per year under stated occupancy assumptions and was used to designate areas for decontamination \citep{moe2024booklet}.
+
+\begin{table}[!htbp]
+\centering\small
+\caption{Examples of thresholds that radioactivity maps are used to apply. The list is illustrative, not exhaustive.}\label{tab:thresholds}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{3.2cm}>{\raggedright\arraybackslash}p{3.0cm}>{\raggedright\arraybackslash}X@{}}
+\toprule
+Threshold & Quantity & Use and unit to which it applies \\
+\midrule
+100~Bq\,m$^{-3}$ & Indoor radon, annual mean & Reference level proposed by WHO; where it cannot be met, not more than 300~Bq\,m$^{-3}$ \citep{who2009radon} \\
+300~Bq\,m$^{-3}$ & Indoor radon, annual mean & Upper bound for national reference levels in the EU; areas where the concentration in a significant number of buildings is expected to exceed the national reference level are to be identified \citep{euratom2013} \\
+0.23~$\mu$Sv\,h$^{-1}$ & Ambient dose rate at 1~m & Reference value for designating Intensive Contamination Survey Areas for decontamination after the Fukushima accident; 0.19~$\mu$Sv\,h$^{-1}$ additional (1~mSv per year with 8~h outdoors and 16~h indoors at a reduction factor of 0.4) plus 0.04~$\mu$Sv\,h$^{-1}$ natural background \citep{moe2024booklet} \\
+3.8~$\mu$Sv\,h$^{-1}$ & Ambient dose rate & Interim criterion for restricting outdoor activities at schools in Fukushima Prefecture; derived from 20~mSv per year, the upper end of the 1--20~mSv guide band, under the same occupancy assumptions \citep{mext2011school} \\
+\bottomrule
+\end{tabularx}
+\end{table}
 
 That shared question has been answered with different tools. Radon priority-area delineation has been framed explicitly as a classification problem whose reliability must be controlled statistically \citep{bossew2018}. Early radon-prone areas were already defined by the modelled share of homes above a reference level \citep{miles1998,borgoni2009}. Recent national radon maps report the probability that indoor concentrations exceed 100 or 300~Bq\,m$^{-3}$ \citep{petermann2021}, and use spatially blocked cross-validation to avoid optimistic performance estimates \citep{petermann2020}. Methods for delineating priority areas have been compared in a dedicated exercise \citep{gruber2021} and reviewed systematically \citep{rey2024}. Within that community, debate has moved on to whether hazard-based priority areas reduce collective risk at all \citep{petermann2022}, and to whether predictive maps overstate risk \citep{tejado2026}.
 
@@ -140,7 +159,7 @@ D6 Sampling design & 0 convenience; 1 regular or systematic; 2 boundary-oriented
 \subsection{Coder verification and adjudication}\label{sec:verif}
 First-pass coding was performed with the assistance of a large language model, as declared in the AI statement. It was then checked by three further steps.
 
-\textit{Human verification.} A stratified random 20\% of full-text D0 judgements ($n = 39$; seed 2026120502) was re-coded by two of the authors (M.S. and J.L.). The sample was stratified by first-pass decision status and community. The verifiers did not see the first-pass codes (Track A). They also adjudicated, with first-pass codes visible, three groups of studies (Track B):
+\textit{Human verification.} A stratified random 20\% of full-text D0 judgements ($n = 39$; seed 2026120502) was re-coded by two of the authors\ifanon\else\ (M.S. and J.L.)\fi. The sample was stratified by first-pass decision status and community. The verifiers did not see the first-pass codes (Track A). They also adjudicated, with first-pass codes visible, three groups of studies (Track B):
 \begin{itemize}
 \item all studies coded K or B;
 \item all studies with doubtful eligibility;
@@ -261,7 +280,7 @@ Representativeness & Road, flight-line and access bias & Self-selected household
 \includegraphics[width=\textwidth]{figs/fig2.pdf}
 \caption{Results of the hypothesis test.
 (a) Difference in proportion between radon and post-accident maps ($\Delta$, radon minus post-accident) with 95\% Newcombe hybrid intervals. Rows: the primary contrast (share of decision-oriented maps reporting classification error, D2 = K or B); sensitivity analyses; secondary analyses; and pooled all-purpose estimates. The pooled estimates combine decision maps with a random sample of eligible non-decision maps, weighted by the inverse sampling fraction, and carry stratified bootstrap intervals. The pooled estimates are descriptive. The shaded region marks $\Delta \geq 0.20$; the hypothesis is supported only if $\Delta \geq 0.20$ and the lower interval limit is above zero. Counts are radon vs post-accident ($x/n$).
-(b, c) Distribution of the evaluation metric (D2) and the uncertainty display (D3) by community and map purpose; numbers inside bars are percentages. $^{\dagger}$Random sample of eligible non-decision maps (unweighted shares). $^{\ddagger}$Full-text census of terrestrial gamma maps in this journal; descriptive bridge, not part of any contrast.}\label{fig:results}
+(b, c) Distribution of the evaluation metric (D2) and the uncertainty display (D3) by community and map purpose; numbers inside bars are percentages. D3 = 3 includes a mapped per-unit fraction above a reference level as well as model-based exceedance probability (Section~\ref{sec:results}). $^{\dagger}$Random sample of eligible non-decision maps (unweighted shares). $^{\ddagger}$Full-text census of terrestrial gamma maps in this journal; descriptive bridge, not part of any contrast.}\label{fig:results}
 \end{figure}
 \subsection{Decision-oriented maps and coder agreement}
 The primary analysis set comprised 58 decision-oriented maps: 36 radon maps and 22 post-accident maps (Chernobyl 11; Fukushima 11) (Fig.~\ref{fig:prisma}). Authors seldom stated a decision use outright. Only 20 of the 58 maps (34\%; 95\% CI 24--47\%) met clause (i), a stated purpose or use. The other 38 were decision-oriented under clause (ii) alone: the authors said that the map identified a named decision category, often in hedged terms.
@@ -309,7 +328,7 @@ Classification error at a stated threshold was reported for 6 of 36 radon decisi
 \end{itemize}
 It was reported for 1 of 22 post-accident decision maps (5\%; 1--22\%). That map compared the designated restriction zone with interpolated exceedance of 3.8~$\mu$Sv\,h$^{-1}$ in a confusion matrix \citep{yasmint2026}.
 
-The difference was $\Delta = 0.12$ (95\% CI $-0.07$ to 0.28). The lower limit is below zero and the upper limit is above 0.20. By the pre-specified rule the result is therefore inconclusive (Fig.~\ref{fig:results}a). That study's confusion matrix compares a designated zone with the interpolated map rather than the map with independent measurements. Recoding it as continuous-only (C) gives $\Delta = 0.17$ ($-0.01$ to 0.32), which is still inconclusive.
+The difference was $\Delta = 0.12$ (95\% CI $-0.07$ to 0.28). The lower limit is below zero and the upper limit is above 0.20. By the pre-specified rule the result is therefore inconclusive (Fig.~\ref{fig:results}a). That study's confusion matrix compares a designated zone with the interpolated map rather than the map with independent measurements. Recoding it as continuous-only (C) gives $\Delta = 0.17$ ($-0.01$ to 0.32), which is still inconclusive. The two communities also reached the decision set by different routes: 32 of the 36 radon maps came from the census of this journal, but only 7 of the 22 post-accident maps did. The contrast therefore mixes community with sampling route. The journal-only analysis below separates them only in part, because it rests on 7 post-accident maps.
 
 \subsection{Secondary and sensitivity analyses}
 Every sensitivity analysis gave the same verdict (Fig.~\ref{fig:results}a):
@@ -320,13 +339,13 @@ Every sensitivity analysis gave the same verdict (Fig.~\ref{fig:results}a):
 \end{itemize}
 Point estimates ranged from 0.00 to 0.18 and never favoured post-accident maps. None reached the 0.20 threshold with a lower limit above zero.
 
-The clearest difference lay in how uncertainty was displayed, not in classification error:
+The largest point difference lay in how uncertainty was displayed, not in classification error, although its interval also included zero:
 \begin{itemize}
-\item exceedance-probability maps (D3 = 3) were reported for 11 of 36 radon decision maps (31\%) and 3 of 22 post-accident decision maps (14\%), $\Delta = 0.17$ ($-0.06$ to 0.36);
+\item exceedance-probability maps (D3 = 3) were reported for 11 of 36 radon decision maps (31\%) and 3 of 22 post-accident decision maps (14\%), $\Delta = 0.17$ ($-0.06$ to 0.35);
 \item all three post-accident exceedance-probability maps concerned Chernobyl; none of the 11 Fukushima decision maps reported one;
 \item a numerical threshold applied to the map's classes (D1 = 2) was stated for 27 of 36 radon maps (75\%) and 10 of 22 post-accident maps (45\%).
 \end{itemize}
-Fukushima decision maps were instead dominated by continuous validation: 9 of 11 reported continuous metrics only (Fig.~\ref{fig:results}b, c).
+Fukushima decision maps were instead dominated by continuous validation: 9 of 11 reported continuous metrics only (Fig.~\ref{fig:results}b, c). Code D3 = 3 includes a mapped per-unit fraction above a reference level (Table~\ref{tab:coding}). A radon map whose mapped quantity is itself that fraction therefore qualifies by construction, and part of the difference in D3 may reflect what radon maps conventionally display rather than a separate uncertainty analysis. In a post-hoc check of the full texts, 5 of the 11 radon maps coded D3 = 3 displayed such a fraction, and 6 a model-based exceedance probability; all three post-accident maps showed a model-based probability (\texttt{search/d3\_type.csv}). Counting model-based probability only, the shares were 6 of 36 radon maps (17\%) and 3 of 22 post-accident maps (14\%), $\Delta = 0.03$ ($-0.19$ to 0.21). Most of the D3 difference thus reflects the radon convention of mapping the fraction above the reference level. That none of the Fukushima decision maps showed an exceedance probability of either kind is unaffected.
 
 The pooled analysis included non-decision maps, design-weighted. It showed the same pattern: classification error was reported for 12\% of radon maps and 2\% of post-accident maps ($\Delta = 0.11$; bootstrap 95\% CI 0.02--0.21). Exceedance-probability maps were reported for 31\% and 11\% ($\Delta = 0.20$; 0.05--0.36). These pooled estimates are descriptive and are not subject to the decision rule.
 
@@ -358,7 +377,7 @@ We used the ambient dose equivalent rates at 1~m measured in the first distribut
 \caption{Box 1 demonstration with public Fukushima data. (a) Ambient dose equivalent rate at 1~m, June--July 2011, by class; the grid shows the 10~km blocks used for cross-validation. (b) Four interpolators evaluated by three criteria: NN, nearest neighbour; IDW, inverse distance weighting; OK, ordinary kriging; RF, random forest. Filled points, blocked cross-validation with 95\% block-bootstrap intervals; open points, random cross-validation; numbers, rank under blocked cross-validation. (c) Share of locations misclassified at 0.23~$\mu$Sv\,h$^{-1}$ under blocked cross-validation, by ratio of the measured value to the threshold.}\label{fig:box1}
 \end{figure}
 
-Under blocked cross-validation, kriging ranked first by $R^2$ (0.87; 95\% CI 0.83--0.90) and was first in 96\% of bootstrap replicates (Fig.~\ref{fig:box1}b). At 3.8~$\mu$Sv\,h$^{-1}$ the ranking was the same: kriging misclassified 1.0\% of locations and missed 11\% of exceedances, against 2.3\% and 25\% for IDW. At 0.23~$\mu$Sv\,h$^{-1}$ the ranking did not hold. All four methods misclassified 13--14\% of locations, and no pairwise difference with kriging excluded zero. IDW, third by $R^2$, had the lowest misclassification and ranked first in 61\% of replicates. The $R^2$ gap between kriging and IDW (0.03; 0.02--0.05) therefore carried no detectable gain in classification at the lower threshold. Near that threshold, the error was large for every method: 24--26\% of locations within a factor of two of 0.23~$\mu$Sv\,h$^{-1}$ were misclassified, and 38--54\% of those just below it (Fig.~\ref{fig:box1}c). Random cross-validation raised every $R^2$ by 0.05--0.10 and lowered misclassification, which would have overstated the reliability of all four maps.
+Under blocked cross-validation, kriging ranked first by $R^2$ (0.87; 95\% CI 0.83--0.90) and was first in 96\% of bootstrap replicates (Fig.~\ref{fig:box1}b). At 3.8~$\mu$Sv\,h$^{-1}$ the ranking was the same: kriging misclassified 1.0\% of locations and missed 11\% of exceedances, against 2.3\% and 25\% for IDW. At 0.23~$\mu$Sv\,h$^{-1}$ the ranking did not hold. All four methods misclassified 13--14\% of locations, and no pairwise difference with kriging excluded zero. IDW, third by $R^2$, had the lowest misclassification and ranked first in 61\% of replicates. The $R^2$ gap between kriging and IDW (0.03; 0.02--0.05) therefore carried no detectable gain in classification at the lower threshold. Near that threshold, the error was large for every method: 24--26\% of locations within a factor of two of 0.23~$\mu$Sv\,h$^{-1}$ were misclassified, and 38--54\% of those in the bin just below it (Fig.~\ref{fig:box1}c). Random cross-validation raised every $R^2$ by 0.05--0.10 and lowered misclassification, which would have overstated the reliability of all four maps.
 
 The result depended on block size. With 20~km blocks, kriging again ranked first by $R^2$ (0.70) and was also first at 0.23~$\mu$Sv\,h$^{-1}$, but at 3.8~$\mu$Sv\,h$^{-1}$ nearest neighbour misclassified slightly fewer locations, and every method missed 55--74\% of exceedances, because the narrow high-dose plume fell inside held-out blocks. Under both block sizes, then, the $R^2$ ranking failed to identify the best classifier at one of the two thresholds, and the threshold at which it failed changed with the validation design. Within a factor of two of the threshold, every method misclassified about a quarter of locations at 0.23~$\mu$Sv\,h$^{-1}$ (24--26\%; block-bootstrap intervals 21--30\%) and 12--19\% at 3.8~$\mu$Sv\,h$^{-1}$ (intervals 6--28\%; 10~km blocks). $R^2$ did not reveal this, and only a threshold-specific measure showed how uncertain the zone boundary was. Values within the campaign were not decay-corrected; over its six weeks the change from physical decay is a few per cent, small against these errors. Validation of operational maps should, where possible, also follow design-based principles \citep{brus2011,wadoux2021}. The data and code are in the repository (folder \texttt{box1/}).
 
@@ -390,6 +409,9 @@ Radon maps combine indoor, soil-gas and geological data of very different suppor
 \subsection{Limits of spatial cross-validation}
 Spatial cross-validation is not a complete answer, and it was rare in both communities: one decision map each. When a probability sample is available, design-based validation estimates map accuracy without the assumptions of model-based or blocked approaches \citep{brus1997,wadoux2021,brus2011}. The independent survey data common in post-accident work could serve that role if they were collected by a probability design. The appropriate design depends on whether the map is meant to classify, to estimate, or to describe change \citep{heuvelink2022}.
 
+\subsection{The unit to which the threshold applies}
+A misclassification rate is defined for a unit: a location, a grid cell or an administrative area. Radon reference levels apply to buildings, but priority areas are designated for areas in which a significant number of buildings are expected to exceed the reference level \citep{euratom2013}. The Fukushima thresholds are air dose rates at a location, but the 0.23~$\mu$Sv\,h$^{-1}$ value was used to designate areas for decontamination \citep{moe2024booklet}. A map can classify most locations correctly and still assign an area to the wrong class, and the reverse. Box~1 reports misclassification at measurement locations; it does not give the rate for cells or areas. The unit should therefore be stated together with the classification error (Table~\ref{tab:checklist}, item 1).
+
 \subsection{From methods papers to decision maps}
 The clearest transfer needed runs within each community. It runs from the studies that quantify classification error to the maps that support decisions. Three examples show the tools already in place:
 \begin{itemize}
@@ -415,8 +437,8 @@ The checklist is meant for both communities. Radon decision maps meet items 1 an
 \toprule
 \# & Item & Observed in decision maps \\
 \midrule
-1 & State the decision the map supports and the numerical threshold applied to its classes. & Decision use stated outright: 20 of 58. Threshold stated: R 27/36, A 10/22. \\
-2 & Report classification error at that threshold (confusion matrix, misclassification rate, sensitivity and specificity or misassigned area), not only $R^2$ or RMSE. & R 6/36, A 1/22. \\
+1 & State the decision the map supports and the numerical threshold applied to its classes, and the unit (location, grid cell or area) to which the threshold is applied. & Decision use stated outright: 20 of 58. Threshold stated: R 27/36, A 10/22. Unit: not coded. \\
+2 & Report classification error at that threshold (confusion matrix, misclassification rate, sensitivity and specificity or misassigned area), not only $R^2$ or RMSE. Report missed exceedances (false negatives) and false alarms (false positives) separately, because their consequences for protection differ. & R 6/36, A 1/22. \\
 3 & Show an exceedance-probability map, or the per-unit probability of exceeding the threshold. & R 11/36, A 3/22 (Fukushima 0/11). \\
 4 & Validate with a design suited to the map's use (spatially blocked cross-validation, design-based sample or independent data) and justify it. & No validation: R 16/27, A 9/20. Spatial cross-validation: one map in each. \\
 5 & List upstream corrections and propagate their uncertainty into the mapped quantity. & Correction applied: R 9/27, A 11/20. Propagated: R 0, A 1. \\
@@ -438,6 +460,7 @@ The checklist is meant for both communities. Radon decision maps meet items 1 an
 \item \textit{Missing full texts.} Fourteen full texts could not be retrieved, eleven of them post-accident, three of these from former-Soviet hydrometeorological journals. The Chernobyl subgroup may therefore be under-represented.
 \item \textit{AI-assisted coding.} The first pass and one of three coders were AI-assisted. Humans verified a random 20\% and adjudicated the classification-error codes. The pooled sample and the terrestrial gamma records were coded by AI only, and validation design, corrections and sampling (D4--D6) were not verified.
 \item \textit{One demonstration data set.} Box~1 uses a single public survey, the first distribution survey of June--July 2011. Later decisions on decontamination and on lifting orders drew on other products, such as car-borne and airborne surveys, whose sampling and error structure differ. The box illustrates how rankings can change with the criterion; it does not estimate how often they change.
+\item \textit{Definition of exceedance display.} D3 = 3 counts a mapped per-unit fraction above a reference level, which is the usual mapped quantity in radon work. Counting model-based probability only reduced the difference from 0.17 to 0.03 (Section~\ref{sec:results}); this split was made after the results were known and by one coder.
 \item \textit{Reporting, not accuracy.} The review codes what was reported, not how accurate the maps are. A map that does not report classification error may still classify well. Its users cannot tell.
 \end{itemize}
 
@@ -451,7 +474,7 @@ The checklist in Table~\ref{tab:checklist} is short enough to be applied by auth
 \subsection{Conclusions}
 Radon and post-accident contamination maps answer the same question at each location: is this place above the threshold that triggers an action? In the maps used for such decisions, classification error at the threshold was rarely reported in either community. The pre-specified difference between the communities was inconclusive. Terrestrial gamma maps, which share the measurement chain of accident maps, reported no classification error either.
 
-What separates the communities more clearly is the display of exceedance probability, which radon maps and Chernobyl maps provide and Fukushima decision maps do not. The tools to report classification error already exist in the methods literature of both communities. Public Fukushima data show why this matters: a clearly higher $R^2$ did not reduce misclassification at the lower threshold, and about a quarter of locations near the lower threshold were misclassified by every method. The task now is to bring these tools into the maps on which decisions are made.
+The largest difference in point estimate, although not conclusive, lay in the display of exceedance, and most of it reflected the radon convention of mapping the fraction of buildings above the reference level. Model-based exceedance probability was reported about equally often by radon and Chernobyl maps, and by none of the Fukushima decision maps we coded. The tools to report classification error already exist in the methods literature of both communities. Public Fukushima data show why this matters: a higher $R^2$ did not reduce misclassification at the lower threshold, and about a quarter of locations near the lower threshold were misclassified by every method. The task now is to bring these tools into the maps on which decisions are made.
 
 \ifanon\else
 \section*{CRediT authorship contribution statement}
@@ -467,7 +490,7 @@ The authors declare that they have no known competing financial interests or per
 
 \fi
 \section*{Data availability}
-The search log, protocol and amendments, coding sheets, adjudicated codes, agreement statistics and analysis code are deposited in a public repository with a persistent identifier. \ifanon The link has been withheld from this anonymized version and is provided to the editor in the submission system.\else They are available at \url{https://github.com/bisu9082/jermap} and archived on Zenodo (version 1.0.0, \url{https://doi.org/10.5281/zenodo.25009468}).\fi
+The search log, protocol and amendments, coding sheets, adjudicated codes, agreement statistics and analysis code are deposited in a public repository with a persistent identifier. \ifanon The link has been withheld from this anonymized version and is provided to the editor in the submission system.\else They are available at \url{https://github.com/bisu9082/jermap} and archived on Zenodo (\url{https://doi.org/10.5281/zenodo.25009467}; this DOI resolves to the latest version).\fi
 
 \bibliographystyle{elsarticle-harv}
 \bibliography{refs}

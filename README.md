@@ -1,6 +1,6 @@
 # jermap
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25009468.svg)](https://doi.org/10.5281/zenodo.25009468)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25009467.svg)](https://doi.org/10.5281/zenodo.25009467)
 
 Research compendium for the review
 
@@ -12,7 +12,7 @@ The review tests a pre-specified hypothesis: decision-oriented post-accident rad
 | Folder | Content |
 |---|---|
 | `protocol/` | Codebook v2.0 (frozen; SHA-256 in `S1_codebook.sha256`) and dated amendments A1–A4 |
-| `search/` | Search strings, identification counts, screening and sampling records, coding sheets, adjudicated codes, agreement statistics, analysis scripts (`secondary_analyses.py`, `agreement_stats.py`, `pooled_analysis.py`, `make_tableS3.py`, `agreement_gamma.py`) |
+| `search/` | Search strings, identification counts, screening and sampling records, coding sheets, adjudicated codes, agreement statistics, analysis scripts (`secondary_analyses.py`, `agreement_stats.py`, `pooled_analysis.py`, `make_tableS3.py`, `agreement_gamma.py`, `d3_type_sensitivity.py` with `d3_type.csv` for the post-hoc split of exceedance displays into fraction and model-based maps) |
 | `box1/` | Public Fukushima demonstration: NRA data (item 96, FY2011), cross-validation, block bootstrap and figure scripts |
 | `manuscript/` | LaTeX source, bibliography (all DOIs verified), figure scripts (`figs/`), supplementary material |
 | `references/` | BibTeX export |
@@ -25,4 +25,8 @@ cd search && python3 secondary_analyses.py && python3 pooled_analysis.py && pyth
 cd ../box1 && python3 box1_analysis.py && python3 box1_bootstrap.py && python3 box1_fig.py
 ```
 
-Licence: CC BY 4.0 for data and documentation; MIT for code (see `LICENSE`). Cite as: Shin, M., Lee, J., Kang, K. (2026). jermap v1.0.0. Zenodo. https://doi.org/10.5281/zenodo.25009468
+Licence: CC BY 4.0 for data and documentation; MIT for code (see `LICENSE`). Cite as: Shin, M., Lee, J., Kang, K. (2026). jermap. Zenodo. https://doi.org/10.5281/zenodo.25009467 (concept DOI; resolves to the latest version)
+
+## Changes in v1.1.0
+- Manuscript revised with co-author corrections (threshold table, unit of the threshold, sampling-route confound, checklist items on unit and on false negatives/positives).
+- Added post-hoc sensitivity analysis of exceedance displays (`search/d3_type.csv`, `search/d3_type_sensitivity.py`).

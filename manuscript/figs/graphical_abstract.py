@@ -13,6 +13,7 @@ S = '/home/claude/jermap/search/'
 res = {r['analysis']: r for r in csv.DictReader(open(S + 'results_primary_secondary.csv', encoding='utf-8-sig'))}
 prim = res['Primary: K/B among decision maps']; exc = res['Secondary: exceedance probability (D3=3)']
 gam = [r for r in csv.DictReader(open(S + 'gamma_codes.csv')) if r['ELIG'] == 'include']
+d3t = list(csv.DictReader(open(S + 'd3_type.csv', encoding='utf-8')))
 P = np.load('/home/claude/jermap/box1/box1_preds.npz')
 
 W, H = 17 / 2.54, 9.0 / 2.54
@@ -58,7 +59,7 @@ ax2 = fig.add_axes([x2 + 0.082, 0.25, cw - 0.097, 0.35])
 rows = [('Class. error', [('Radon', int(prim['R_x']), int(prim['R_n']), R),
                                                ('Accident', int(prim['A_x']), int(prim['A_n']), A),
                                                ('Gamma', sum(r['D2'] in ('K', 'B') for r in gam), len(gam), G)]),
-        ('Exceed. prob.', [('Radon', int(exc['R_x']), int(exc['R_n']), R),
+        ('Exceed. prob. (model)', [('Radon', sum(1 for r in d3t if r['community'] == 'R' and r['type'] == 'model'), int(exc['R_n']), R),
                                           ('Chernobyl', 3, 11, A), ('Fukushima', 0, 11, A)])]
 yy = 0; ticks = []; labs = []
 for title, items in rows:
@@ -103,8 +104,8 @@ fig.text(x3 + 0.015, 0.060, '~25% wrong within 2×', fontsize=8.5, color=A, font
 
 # ---- panel 4: checklist
 x4 = cols[3]
-items = [('Decision', 'and threshold'),
-         ('Classification', 'error at it'),
+items = [('Decision', 'threshold and unit'),
+         ('Classification', 'error (FN and FP)'),
          ('Exceedance', 'probability'),
          ('Validation', 'spatially sound'),
          ('Correction', 'uncertainty')]

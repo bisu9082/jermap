@@ -4,44 +4,44 @@ The top-level auxiliary file: jermap_full.aux
 The style file: elsarticle-harv.bst
 Database file #1: refs.bib
 Reallocated singl_function (elt_size=4) to 100 items from 50.
-You've used 151 entries,
+You've used 155 entries,
             2990 wiz_defined-function locations,
-            1565 strings with 43452 characters,
-and the built_in function-call counts, 119880 in all, are:
-= -- 8716
-> -- 6142
-< -- 39
-+ -- 2353
-- -- 2190
-* -- 14515
-:= -- 17528
-add.period$ -- 598
-call.type$ -- 151
-change.case$ -- 1484
-chr.to.int$ -- 145
-cite$ -- 151
-duplicate$ -- 8196
-empty$ -- 7835
-format.name$ -- 2643
-if$ -- 21710
+            1584 strings with 44524 characters,
+and the built_in function-call counts, 121632 in all, are:
+= -- 8853
+> -- 6182
+< -- 43
++ -- 2369
+- -- 2202
+* -- 14663
+:= -- 17798
+add.period$ -- 611
+call.type$ -- 155
+change.case$ -- 1509
+chr.to.int$ -- 149
+cite$ -- 155
+duplicate$ -- 8349
+empty$ -- 7983
+format.name$ -- 2659
+if$ -- 22040
 int.to.chr$ -- 7
 int.to.str$ -- 1
-missing$ -- 1774
-newline$ -- 915
-num.names$ -- 604
-pop$ -- 2682
+missing$ -- 1799
+newline$ -- 936
+num.names$ -- 620
+pop$ -- 2741
 preamble$ -- 1
-purify$ -- 1334
+purify$ -- 1354
 quote$ -- 0
-skip$ -- 2138
+skip$ -- 2195
 stack$ -- 0
-substring$ -- 4769
-swap$ -- 6800
+substring$ -- 4817
+swap$ -- 6881
 text.length$ -- 1
 text.prefix$ -- 0
 top$ -- 0
-type$ -- 1356
+type$ -- 1389
 warning$ -- 0
-while$ -- 684
+while$ -- 696
 width$ -- 0
-write$ -- 2418
+write$ -- 2474

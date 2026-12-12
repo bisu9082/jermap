@@ -1,4 +1,4 @@
-\begin{thebibliography}{151}
+\begin{thebibliography}{155}
 \expandafter\ifx\csname natexlab\endcsname\relax\def\natexlab#1{#1}\fi
 \providecommand{\url}[1]{\texttt{#1}}
 \providecommand{\href}[2]{#2}
@@ -325,6 +325,15 @@
 \newblock \bibinfo{journal}{International Journal of Remote Sensing}
   \bibinfo{volume}{37}, \bibinfo{pages}{5953--5987}.
 \newblock \DOIprefix\doi{10.1080/01431161.2016.1252474}.
+%Type = Misc
+\bibitem[{{Council of the European Union}(2013)}]{euratom2013}
+\bibinfo{author}{{Council of the European Union}}, \bibinfo{year}{2013}.
+\newblock \bibinfo{title}{{Council Directive 2013/59/Euratom of 5 December 2013
+  laying down basic safety standards for protection against the dangers arising
+  from exposure to ionising radiation}}.
+\newblock \bibinfo{howpublished}{Official Journal of the European Union, L 13,
+  17 January 2014}.
+\newblock \URLprefix \url{http://data.europa.eu/eli/dir/2013/59/oj}.
 %Type = Article
 \bibitem[{Cui et~al.(2020)Cui, Taira, Matsuo, Orita, Yamada and
   Takamura}]{tomioka2020}
@@ -983,6 +992,26 @@
 \newblock \bibinfo{journal}{Journal of Radiological Protection}
   \bibinfo{volume}{25}, \bibinfo{pages}{257--276}.
 \newblock \DOIprefix\doi{10.1088/0952-4746/25/3/003}.
+%Type = Misc
+\bibitem[{{Ministry of Education, Culture, Sports, Science and Technology
+  (MEXT)}(2011)}]{mext2011school}
+\bibinfo{author}{{Ministry of Education, Culture, Sports, Science and
+  Technology (MEXT)}}, \bibinfo{year}{2011}.
+\newblock \bibinfo{title}{{Notification of interim policy regarding decisions
+  on whether to utilize school buildings and outdoor areas within Fukushima
+  Prefecture (No. 134, 19 April 2011)}}.
+\newblock \URLprefix
+  \url{https://www.mext.go.jp/en/incident/title01/detail01/sdetail01/sdetail01/1373045.htm}.
+  \bibinfo{note}{accessed 11 December 2026}.
+%Type = Misc
+\bibitem[{{Ministry of the Environment, Japan}(2024)}]{moe2024booklet}
+\bibinfo{author}{{Ministry of the Environment, Japan}}, \bibinfo{year}{2024}.
+\newblock \bibinfo{title}{{Additional exposure doses after an accident (example
+  of calculation). In: BOOKLET to Provide Basic Information Regarding Health
+  Effects of Radiation, 5th edition}}.
+\newblock \URLprefix
+  \url{https://www.env.go.jp/en/chemi/rhm/basic-info/2024/02-04-11.html}.
+  \bibinfo{note}{accessed 11 December 2026}.
 %Type = Article
 \bibitem[{Muhr et~al.(2026)Muhr, Seiler and Strobl}]{muhr2026}
 \bibinfo{author}{Muhr, A.}, \bibinfo{author}{Seiler, B.},
@@ -1588,6 +1617,13 @@
 \newblock \bibinfo{journal}{Journal of Environmental Radioactivity}
   \bibinfo{volume}{166}, \bibinfo{pages}{341--354}.
 \newblock \DOIprefix\doi{10.1016/j.jenvrad.2016.05.031}.
+%Type = Book
+\bibitem[{{World Health Organization}(2009)}]{who2009radon}
+\bibinfo{author}{{World Health Organization}}, \bibinfo{year}{2009}.
+\newblock \bibinfo{title}{{WHO Handbook on Indoor Radon: A Public Health
+  Perspective}}.
+\newblock \bibinfo{publisher}{World Health Organization},
+  \bibinfo{address}{Geneva}.
 %Type = Article
 \bibitem[{Yasmint et~al.(2026)Yasmint, Ishigaki and Yamamoto}]{yasmint2026}
 \bibinfo{author}{Yasmint, I.G.}, \bibinfo{author}{Ishigaki, Y.},

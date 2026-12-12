@@ -947,3 +947,13 @@ Next: item 5 freeze → GitHub release → Zenodo DOI (Ku) → final full read.
 - Final checks: 0 pending markers, 0 undefined refs, 0 overfull boxes (emergencystretch); abstract numbers cross-checked against body; supplementary cross-references S1–S4 present.
 - Panel final read: E1 A, E2 A (package complete for EM upload), E3 A, X1 A, X2 A. Ready to submit.
 - Co-author package: jermap_submission_v1.0.0.zip (full + anonymized PDFs, title page, highlights, GA tif/pdf/png, Figures 1–3, supplement, cover letter, standalone LaTeX source).
+
+## 2026-12-12 — Co-author corrections merged (v1.1.0)
+- Source: "main_revised by myeongsik.tex" (M. Shin, J. Lee). Revision marks removed; edits accepted except deletion of bae2025jer (restored per corresponding author).
+- Regulatory references without DOI kept as an exception (euratom2013, who2009radon, moe2024booklet, mext2011school).
+- D3 post-hoc split (search/d3_type.csv, d3_type_sensitivity.py): all D3=3 R 11/36 vs A 3/22, Δ 0.17 (−0.06 to 0.35); model-based only R 6/36 vs A 3/22, Δ 0.03 (−0.19 to 0.21). Abstract, §5.3, limitation, conclusion, Fig 2 caption, GA panel 2, cover letter updated. Upper bound corrected 0.36→0.35 (double rounding).
+- 3.8 µSv/h row: derivation from 20 mSv/y stated (20000/(365×14.4)=3.80).
+- Table renumbering propagated to S4 PRISMA checklist and supplementary template.
+- Data DOI switched to concept DOI 10.5281/zenodo.25009467; CITATION.cff/.zenodo.json → 1.1.0.
+- No author list or CRediT change found in co-author files.
+- Panel v3 re-evaluation: E1 A, E2 R1, E3 A, X1 R1, X2 A → consensus: ready once GitHub release v1.1.0 is made (Zenodo new version) before submission.
