@@ -958,3 +958,4 @@ Next: item 5 freeze → GitHub release → Zenodo DOI (Ku) → final full read.
 - No author list or CRediT change found in co-author files.
 - Panel v3 re-evaluation: E1 A, E2 R1, E3 A, X1 R1, X2 A → consensus: ready once GitHub release v1.1.0 is made (Zenodo new version) before submission.
 - Zenodo v1.1.0 version DOI 10.5281/zenodo.25110156 (released 2026-12-12); manuscript cites concept DOI 25009467.
+- 2026-12-12: cover letter addressed to EiC and AE Landsberger; prior proposal (28 Nov) and AE reply (30 Nov) cited; article type/continuous pagination noted.
