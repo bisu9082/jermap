@@ -963,3 +963,8 @@ Next: item 5 freeze → GitHub release → Zenodo DOI (Ku) → final full read.
 ## 2026-12-13 — Final author list
 - Authors: J. Lee (CBRN Defense Command; SNU Nuclear Engineering), M. Shin, J. Park, S. Lee, Y. Lee, K. Kang* (CDRI). Equal-contribution note removed. main.tex, CRediT, CITATION.cff, .zenodo.json (1.1.1), README synced. Cover letter (Landsberger version) restored over co-author upload.
 - Zenodo v1.1.1 version DOI 10.5281/zenodo.25142479 (2026-12-13).
+
+# 투고 완료 · 2026-12-13 13:26 KST
+- JER, Review Article, Elsevier new submission service. Authors 6 (Lee J., Shin M., Park J., Lee S., Lee Y., Kang K.*).
+- Files: highlights.docx, abstract.docx, anonymized PDF, title page docx, anonymized LaTeX source zip, GA, Figs 1-3, supplementary. Classifications: Radon, Cesium, Radiation Accident, GIS, Modelling. Data link: Zenodo concept DOI 10.5281/zenodo.25009467.
+- Manuscript number: pending (confirmation e-mail).
