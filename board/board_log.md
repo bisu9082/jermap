@@ -968,3 +968,7 @@ Next: item 5 freeze → GitHub release → Zenodo DOI (Ku) → final full read.
 - JER, Review Article, Elsevier new submission service. Authors 6 (Lee J., Shin M., Park J., Lee S., Lee Y., Kang K.*).
 - Files: highlights.docx, abstract.docx, anonymized PDF, title page docx, anonymized LaTeX source zip, GA, Figs 1-3, supplementary. Classifications: Radon, Cesium, Radiation Accident, GIS, Modelling. Data link: Zenodo concept DOI 10.5281/zenodo.25009467.
 - Manuscript number: pending (confirmation e-mail).
+
+# 2026-12-14
+- JENVRAD-D-26-01127 desk-rejected by EiC Sheppard (no comments; auto-assigned to Sheppard, not AE Landsberger; cover letter slot absent in new system).
+- Reply sent to Landsberger (cc Sheppard) in the 30 Nov proposal thread asking for reconsideration under Landsberger; submitted PDF attached. Hold Elsevier transfer offer until reply.
