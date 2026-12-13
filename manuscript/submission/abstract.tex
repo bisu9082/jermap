@@ -1,0 +1,36 @@
+\documentclass[review,12pt]{elsarticle}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{etoolbox}
+\AtBeginEnvironment{table}{\linespread{1.1}\selectfont}
+\usepackage{booktabs,tabularx,array}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+\usepackage{lineno}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}\cfoot{\thepage}\renewcommand{\headrulewidth}{0pt}
+\newcommand{\Cs}{$^{137}$Cs}
+\setlength{\emergencystretch}{1.5em}
+\makeatletter % number the title page as well (pages numbered consecutively)
+\def\ps@pprintTitle{\let\@oddhead\@empty\let\@evenhead\@empty
+ \def\@oddfoot{\hfil\thepage\hfil}\let\@evenfoot\@oddfoot}
+\makeatother
+\journal{Journal of Environmental Radioactivity}
+\biboptions{authoryear}
+
+\begin{document}
+\begin{frontmatter}
+
+\begin{abstract}
+Maps of environmental radioactivity support threshold decisions: whether an area exceeds a radon reference level, whether an evacuation order can be lifted, or whether land needs remediation. Radon mapping has framed such decisions as classification, whereas post-accident radiocaesium mapping has mostly been evaluated as continuous estimation. We tested the pre-specified hypothesis that decision-oriented post-accident maps report classification error near the threshold less often than radon maps do. Of 3,660 records, 192 were judged in full text for map purpose. After three-coder adjudication under dated protocol amendments, 58 decision-oriented maps remained: 36 radon and 22 post-accident. Classification error was reported for 6 of 36 radon and 1 of 22 post-accident maps (difference 0.12, 95\% CI $-0.07$ to 0.28). By the pre-specified rule the result is inconclusive; every sensitivity analysis agreed. Exceedance displays were reported for 31\% of radon and 14\% of post-accident decision maps (difference 0.17, 95\% CI $-0.06$ to 0.35); counting only model-based exceedance probability, the shares were 17\% and 14\%. None of 11 Fukushima decision maps showed either. None of 19 terrestrial gamma maps reported classification error. Coders agreed only moderately on map purpose ($\kappa = 0.41$). With public Fukushima survey data, a higher $R^2$ brought no detectable reduction in misclassification at 0.23~$\mu$Sv\,h$^{-1}$, and every method misclassified about a quarter of locations near that threshold. We trace how measurement corrections become classification error near thresholds and propose a reporting checklist: state the decision and threshold, report classification error at that threshold, and show exceedance probability.
+\end{abstract}
+
+
+\begin{keyword}
+Radon priority areas \sep Caesium-137 \sep Contamination mapping \sep Misclassification \sep Exceedance probability \sep Spatial cross-validation
+\end{keyword}
+\end{frontmatter}
+\end{document}

@@ -1,17 +1,27 @@
 cff-version: 1.2.0
 message: "If you use these materials, please cite them as below."
 title: "jermap: data, protocol and code for the review 'Estimation or classification? What post-accident contamination mapping can learn from radon priority-area delineation'"
-version: 1.1.0
+version: 1.1.1
 doi: 10.5281/zenodo.25009467
-date-released: 2026-12-12
+date-released: 2026-12-13
 license: CC-BY-4.0
 authors:
+  - family-names: Lee
+    given-names: Jihee
+    affiliation: "CBRN Defense Command; Department of Nuclear Engineering, Seoul National University"
   - family-names: Shin
     given-names: Myeongsik
     affiliation: "CBRN Defense Research Institute"
+    orcid: "https://orcid.org/0009-0005-1189-4366"
+  - family-names: Park
+    given-names: Jungmi
+    affiliation: "CBRN Defense Research Institute"
   - family-names: Lee
-    given-names: Jihee
-    affiliation: "CBRN Defense Command"
+    given-names: Sungmin
+    affiliation: "CBRN Defense Research Institute"
+  - family-names: Lee
+    given-names: Yejin
+    affiliation: "CBRN Defense Research Institute"
   - family-names: Kang
     given-names: Ku
     affiliation: "CBRN Defense Research Institute"
