@@ -1,0 +1,47 @@
+This is BibTeX, Version 0.99d (TeX Live 2023/Debian)
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: jermap_marked.aux
+The style file: elsarticle-harv.bst
+Database file #1: refs.bib
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+You've used 155 entries,
+            2990 wiz_defined-function locations,
+            1584 strings with 44528 characters,
+and the built_in function-call counts, 121632 in all, are:
+= -- 8853
+> -- 6182
+< -- 43
++ -- 2369
+- -- 2202
+* -- 14663
+:= -- 17798
+add.period$ -- 611
+call.type$ -- 155
+change.case$ -- 1509
+chr.to.int$ -- 149
+cite$ -- 155
+duplicate$ -- 8349
+empty$ -- 7983
+format.name$ -- 2659
+if$ -- 22040
+int.to.chr$ -- 7
+int.to.str$ -- 1
+missing$ -- 1799
+newline$ -- 936
+num.names$ -- 620
+pop$ -- 2741
+preamble$ -- 1
+purify$ -- 1354
+quote$ -- 0
+skip$ -- 2195
+stack$ -- 0
+substring$ -- 4817
+swap$ -- 6881
+text.length$ -- 1
+text.prefix$ -- 0
+top$ -- 0
+type$ -- 1389
+warning$ -- 0
+while$ -- 696
+width$ -- 0
+write$ -- 2474

@@ -2,27 +2,27 @@
 \usepackage[T1]{fontenc}\usepackage{lmodern}\usepackage{array}
 \usetikzlibrary{positioning,arrows.meta,calc}
 \newcommand{\n}{\textit{n}\,=\,}
-\begin{document}\sffamily\footnotesize\hyphenpenalty=10000\exhyphenpenalty=10000
+\begin{document}\sffamily\normalsize\hyphenpenalty=10000\exhyphenpenalty=10000
 \begin{tikzpicture}[
   box/.style={draw,rounded corners=1.5pt,align=center,text width=#1,inner sep=4pt,fill=white},
-  box/.default=6.6cm,
+  box/.default=8.25cm,
   ex/.style={draw,rounded corners=1.5pt,align=left,text width=#1,inner sep=4pt,fill=gray!10},
-  ex/.default=6.2cm,
-  hd/.style={draw=blue!45,fill=blue!12,rounded corners=1.5pt,align=center,text width=#1,inner sep=3pt,font=\sffamily\bfseries\footnotesize},
+  ex/.default=7.75cm,
+  hd/.style={draw=blue!45,fill=blue!12,rounded corners=1.5pt,align=center,text width=#1,inner sep=3pt,font=\sffamily\bfseries\normalsize},
   arr/.style={-{Stealth[length=2mm]},thick},
   node distance=8mm and 7mm]
 % headers
-\node[hd=6.6cm] (h1) {Identification via databases};
-\node[hd=6.2cm,right=7mm of h1] (h2) {Identification via other methods};
+\node[hd=8.25cm] (h1) {Identification via databases};
+\node[hd=7.75cm,right=7mm of h1] (h2) {Identification via other methods};
 \node[box,below=3mm of h1] (id) {Records identified\\OpenAlex \n2,973 \quad Scopus \n2,801};
-\node[box=6.2cm,below=3mm of h2] (oth) {Citation searching \n5};
+\node[box=7.75cm,below=3mm of h2] (oth) {Citation searching \n5};
 \node[box,below=8mm of id] (scr) {Records screened \n3,660\\radon 2,801 \textperiodcentered{} gamma 282 \textperiodcentered{} post-accident 577};
 \coordinate (mid) at ($(id.south)!0.5!(scr.north)$);
-\node[ex,anchor=west] (dup) at ($(mid)+(4.0cm,0)$) {Duplicates removed before screening \n2,114};
+\node[ex,anchor=west] (dup) at ($(mid)+(5.00cm,0)$) {Duplicates removed before screening \n2,114};
 \node[box,below=of scr] (ret) {Records retained \n2,407\\(2,274 with abstract; 133 without)};
 \node[ex,right=of ret] (auto) {Marked ineligible by automation tool \n1,253 (rule-based; validated on 50 records)\\radon transform or imaging 445; no map 374; non-English 192; radon in water only 131; marine 56; review 27; model only 26; other 2};
-\node[box=13.8cm,below=10mm of ret.south west,anchor=north west] (samp) {\textbf{Assessed from abstract (eligibility, map purpose) \n632} (A1) \quad\textperiodcentered\quad not sampled (stopping rule) \n1,775\\[2pt]
-\begin{tabular}{@{}>{\raggedright}p{3.0cm}>{\centering}p{2.9cm}>{\centering}p{3.4cm}>{\centering\arraybackslash}p{3.2cm}@{}}
+\node[box=17.25cm,below=10mm of ret.south west,anchor=north west] (samp) {\textbf{Assessed from abstract (eligibility, map purpose) \n632} (A1) \quad\textperiodcentered\quad not sampled (stopping rule) \n1,775\\[2pt]
+\begin{tabular}{@{}>{\raggedright}p{3.75cm}>{\centering}p{3.62cm}>{\centering}p{4.25cm}>{\centering\arraybackslash}p{4.00cm}@{}}
  & This journal (census) & Other journals, post-accident & Other journals, radon\\
 \hline
 Assessed & 240 & 372 (seeded order) & 20 (random)\\
@@ -46,13 +46,13 @@ added from non-decision $+$4 (R 3; A 1)};
 % arrows
 \draw[arr] (id)--(scr); \draw[arr] (mid)--(dup); \draw[arr] (scr)--(ret); \draw[arr] (ret)--(auto);
 \draw[arr] (ret.south)--(ret.south|-samp.north); \draw[arr] (sought.north|-samp.south)--(sought.north);
-\draw[arr] (oth.south) -- ++(0,-0.25) -| ([xshift=2mm]samp.north east) |- ([yshift=-3mm]samp.south east) -| ([xshift=-1.5cm]sought.north east);
+\draw[arr] (oth.south) -- ++(0,-0.25) -| ([xshift=2mm]samp.north east) |- ([yshift=-3mm]samp.south east) -| ([xshift=-1.88cm]sought.north east);
 \draw[arr] (sought)--(nr); \draw[arr] (sought)--(asd); \draw[arr] (asd)--(nd); \draw[arr] (asd)--(dec1);
 \draw[arr] (dec1)--(ex1); \draw[arr] (dec1)--(dec2); \draw[arr] (dec2)--(ex2); \draw[arr] (dec2)--(fin);
 \draw[arr,dashed] (ex2.south) -- (meth.north);
 % stage bands
 \foreach \a/\b/\t in {id/ret/Identification and screening, samp/samp/Eligibility (abstract), sought/dec2/Full text and coding, fin/fin/Included}{
-  \path let \p1=(\a.north), \p2=(\b.south) in node[draw=blue!45,fill=blue!10,rotate=90,minimum width=\y1-\y2,minimum height=0.5cm,anchor=south,font=\sffamily\bfseries\scriptsize]
-   at (-3.75cm,{(\y1+\y2)/2}) {\t};}
+  \path let \p1=(\a.north), \p2=(\b.south) in node[draw=blue!45,fill=blue!10,rotate=90,minimum width=\y1-\y2,minimum height=0.62cm,anchor=south,font=\sffamily\bfseries\small]
+   at (-4.69cm,{(\y1+\y2)/2}) {\t};}
 \end{tikzpicture}
 \end{document}

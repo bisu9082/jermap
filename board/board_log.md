@@ -972,3 +972,8 @@ Next: item 5 freeze → GitHub release → Zenodo DOI (Ku) → final full read.
 # 2026-12-14
 - JENVRAD-D-26-01127 desk-rejected by EiC Sheppard (no comments; auto-assigned to Sheppard, not AE Landsberger; cover letter slot absent in new system).
 - Reply sent to Landsberger (cc Sheppard) in the 30 Nov proposal thread asking for reconsideration under Landsberger; submitted PDF attached. Hold Elsevier transfer offer until reply.
+
+# 2026-12-21 R1 (minor revision, editor: figure fonts)
+- Decision 2026-12-20 (Landsberger): minor revision, due 2027-01-10; rejection rescinded 12/14.
+- All figures redrawn for 190 mm width, min text 9 pt (8 pt in review PDF at 155-168 mm). Former Fig 2 split into Fig 2 (forest) and Fig 3 (D2/D3); Box 1 now Fig 4. Citations, captions, S4 checklist updated. Single-spaced captions.
+- Response to editor, marked version (manual colour marks; latexdiff not used), anonymized source zip, Overleaf update.
