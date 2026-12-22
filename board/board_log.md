@@ -978,3 +978,6 @@ Next: item 5 freeze → GitHub release → Zenodo DOI (Ku) → final full read.
 - All figures redrawn for 190 mm width, min text 9 pt (8 pt in review PDF at 155-168 mm). Former Fig 2 split into Fig 2 (forest) and Fig 3 (D2/D3); Box 1 now Fig 4. Citations, captions, S4 checklist updated. Single-spaced captions.
 - Response to editor, marked version (manual colour marks; latexdiff not used), anonymized source zip, Overleaf update.
 - 2026-12-21 07:28 KST: R1 submitted (JENVRAD-D-26-01127R1). EM build checked: unmarked/marked text identical to local PDFs, 0 unresolved citations, 0 author strings, 4 figures embedded. Figure item filenames in EM not verified from the build PDF.
+
+# 2026-12-21 ACCEPTED
+- JENVRAD-D-26-01127R1 accepted by AE Landsberger (2026-12-21 21:52 KST), no further comments. Production ref JENR_108273. Next: publishing agreement, proofs; then add article DOI to README/CITATION.cff and Zenodo.
